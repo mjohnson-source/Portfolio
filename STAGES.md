@@ -4,6 +4,19 @@ This file works with PROJECT-BRIEF and EVIDENCE-ZETA (in `source-materials/`). T
 
 No site code is written before Stage 2 is approved.
 
+
+## Expedited plan (adopted 2026-12-08, at Morris's request)
+
+Stage 1 is complete. The remaining six stages run as three rounds, each ending in one review. Questions are batched into a single list per round instead of asked one at a time. Nothing in the stage content below is dropped; it is grouped.
+
+| Round | Covers | Morris reviews |
+|---|---|---|
+| 1. Design | Stage 2 | One review page: palette, two type pairings, accent or no accent, storyboards, widening circle sketch, moments of delight, stack, shot list. All choices made in one reply. **Gate: no site code before this is approved.** |
+| 2. Build | Stages 3, 4, 5 and 6 | A preview link of the whole site: foundation, résumé page and PDF, home page, the four case studies, and the Zeta chapter with its Evidence and method page. `evidence-check.md` is delivered with it and signed off before the Zeta chapter goes live. Images are due at the start of this round. |
+| 3. Launch | Stages 7 and 8 | Polish, measured accessibility and performance, domain connected, content guide, and the five-minute update test. |
+
+Images: send the headshot, photos and any newsletter issues once Round 1 is approved, at the start of Round 2. Late swaps are welcome until Round 3.
+
 ## Images at a glance
 
 | When | What Morris provides | What happens |
