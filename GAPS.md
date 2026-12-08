@@ -15,7 +15,7 @@ Open items the site needs from Morris. Each is asked in Stage 1, one at a time. 
 | 9 | Adults developed: confirm the wording (22 teachers coached and evaluated; 11 educators supervised and coached; 20 teacher candidates and 26 preservice teachers) | Proof at a glance | Confirmed, see FACTS.md |
 | 10 | Budget management, grants and contracts, fundraising, board work | Program director roles ask; added only if you confirm | Answered, see FACTS.md. Board and committee service left off the site at Morris's request |
 | 11 | Licenses and certifications | The résumé lists none | Answered, see FACTS.md. No licenses or certifications shown |
-| 12 | Awards, publications, presentations, speaking | Credentials and Writing sections render only if real | Open |
+| 12 | Awards, publications, presentations, speaking | Credentials and Writing sections render only if real | Writing: Lead Learner Newsletter, published on the site (see FACTS.md). Needed: the drafts to publish at launch, by the start of Stage 4. Open: awards, publications, presentations |
 | 13 | References or endorsements that may be quoted, with permission | "In their words" renders only if real | Open |
 | 14 | Consulting work that can be named | Contact welcomes consulting conversations | Open |
 | 15 | Image inventory: portrait, photographs, documents, frameworks you can share | Shot list in Stage 2 | Open |

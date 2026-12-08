@@ -75,3 +75,10 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 - Maryland State teaching license: lapsed. Left off the site at Morris's request.
 - Restorative practices: trained (40-hour train-the-trainer series, per the résumé), not a certificate program. The site calls it training, never a certification.
 - No other licenses or certifications.
+
+## Lead Learner Newsletter (decided 2026-12-08)
+
+- Morris writes the Lead Learner Newsletter, a regularly updated newsletter. It is drafted, not yet published anywhere.
+- Decision: publish it on the portfolio site itself (Option A). Each issue is one content file; the home page Writing section shows the latest three, with an archive page.
+- Before any issue is published, it is reviewed against the privacy rules (no student or teacher names, no confidential or internal school details), with changes flagged for Morris.
+- Subscriptions by email are not part of launch; possible later.
