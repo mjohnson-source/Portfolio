@@ -137,3 +137,16 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 5. The Architecture of Improvement (Zeta). Built last; draft-flagged and left out of the published build until Morris confirms permission to publish the data.
 
 Four studies at launch, plus Zeta once permission is confirmed.
+
+## Transition case study: Immaculate Conception into Brilla (answered 2026-12-08)
+
+Morris's account:
+- Immaculate Conception School (ICS) closed because the building was leased.
+- About 400 students needed a new school. All were placed in a new school. 80% enrolled with Brilla Charter Schools.
+- Morris scheduled and held parent coaching meetings on best-fit school options, and supported families deciding whether to enroll in the new charter school.
+- Morris held career coaching sessions for staff: résumés, cover letters, and finding openings.
+- Most teachers and support staff who sought employment with Brilla were hired. The remaining staff found new employment by August of that year.
+
+Notes:
+- The site uses "about 400" (the résumé's figure) and "80%" as given. It does not convert 80% into a student count.
+- Open: who leased the building (Brilla?), and the closing date (assumed June 2025, the end of Morris's principalship; to confirm).
