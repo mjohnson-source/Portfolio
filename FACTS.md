@@ -12,3 +12,8 @@ Answers Morris has given in Stage 1, in his words, plus anything the site adds t
 - Availability: immediately, flexible to the employer's start date and onboarding timeline
 
 Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Open to leadership roles across the Baltimore–Washington corridor, remote or hybrid, and available now."
+
+## Aged out of foster care (confirmed 2026-12-08)
+
+- Stated once on the site, in Morris's own voice, as the first line of the first-person narrative on the home page (the section that holds the widening circle).
+- Not in the opening, not repeated on the Mott Haven case study or elsewhere. It also stays on the résumé.
