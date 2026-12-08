@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Design Review</title>
+<meta name="claude:search" content="A design review page for a personal portfolio website. It shows a navy and cream colour system with one warm accent, two typeface pairings set as opening screens, storyboards for the home page, a case study and an evidence chapter, a concentric-ring career diagram, and a list of photographs to gather. Reviewers pick options and reply with their choices.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..800,0..100;1,9..144,300..800,0..100&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400..800&display=swap">
+<style>
+/* VOICE  a studio's design review: calm, precise, every choice visible and justified
+   IDEA   the commission brief made real: a navy suit over a cream shirt with a persimmon lining
+   PICTURE two full opening screens side by side, then the widening circle drawn large
+   COLOUR Midnight, Navy, Royal grounds; Cream and Crème paper; Persimmon once per screen
+   TYPE   Geist for the review's own chrome; each specimen carries its own pairing
+   LAYOUT chapters: Midnight opening, cream reading, navy close. Stacks below 760px */
+:root{color-scheme:light;
+--midnight:#0A1730;--navy:#12284A;--royal:#1E3E72;--cream:#F6EFE0;--creme:#EBE1CB;--mist:#AAB6C9;--dusk:#48546E;--pers:#F0703F;--persd:#AE3E16;
+--sans:"Geist",system-ui,sans-serif;--mono:"Geist Mono",ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--cream);color:var(--navy);font:17px/1.6 var(--sans);overflow-x:clip}
+.band{padding:clamp(40px,6vw,96px) max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+.night{background:var(--midnight);color:var(--cream)}
+.navy{background:var(--navy);color:var(--cream)}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;font-weight:600}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:12px}
+h3{font-size:20px;margin-bottom:6px}
+p{margin:0 0 1em;max-width:68ch}
+.lbl{font:500 13px/1.3 var(--mono);color:var(--dusk);margin:0 0 10px}
+.night .lbl,.navy .lbl{color:var(--mist)}
+.lead{font-size:19px;color:var(--dusk);max-width:62ch}
+.night .lead,.navy .lead{color:var(--mist)}
+hr{border:0;border-top:1px solid color-mix(in srgb,var(--navy) 18%,transparent);margin:40px 0}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid color-mix(in srgb,var(--navy) 14%,transparent);vertical-align:top}
+th{font:500 13px/1.3 var(--mono);color:var(--dusk)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+.ok{font-family:var(--mono);font-size:13px}
+.choices{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px;counter-reset:c}
+.choices li{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:12px;padding:16px 18px;background:var(--navy);border-left:3px solid var(--pers)}
+.choices b{color:var(--cream)}
+.choices span.k{font:500 15px/1.6 var(--mono);color:var(--pers)}
+.choices p{color:var(--mist);margin:4px 0 0;font-size:15.5px}
+
+/* palette */
+.sw{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:0;border:1px solid color-mix(in srgb,var(--navy) 18%,transparent)}
+.sw div{aspect-ratio:3/4;padding:10px;display:flex;flex-direction:column;justify-content:flex-end;font:500 12.5px/1.3 var(--mono)}
+.sw b{font-family:var(--sans);font-size:14px;font-weight:600}
+
+/* specimens */
+.spec{background:var(--midnight);color:var(--cream);padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;gap:18px;min-height:520px;position:relative}
+.spec .tag{font-size:13px;color:var(--mist)}
+.spec .name{font-size:clamp(40px,5.4vw,70px);line-height:.98;letter-spacing:-.025em}
+.spec .pos{font-size:clamp(18px,1.6vw,21px);line-height:1.4;color:var(--cream);max-width:34ch;margin:0}
+.spec .pos2{font-size:15.5px;line-height:1.5;color:var(--mist);max-width:42ch;margin:0}
+.spec .num{font-size:clamp(64px,8vw,104px);line-height:.9;letter-spacing:-.04em;margin-top:auto}
+.spec .numl{font-size:13px;color:var(--mist);max-width:30ch}
+.spec .act{display:flex;gap:10px;flex-wrap:wrap}
+.spec .act span{font-size:15px;padding:12px 16px;border:1px solid color-mix(in srgb,var(--cream) 40%,transparent)}
+.spec .act span.p{background:var(--pers);border-color:var(--pers);color:var(--midnight);font-weight:600}
+.A .name,.A .num{font-family:"Instrument Serif",serif;font-weight:400}
+.A .name i,.A .h i{font-family:"Instrument Serif",serif}
+.A{font-family:"Geist",sans-serif}
+.A .tag,.A .numl{font-family:"Geist Mono",monospace}
+.B .name,.B .num{font-family:"Fraunces",serif;font-variation-settings:"SOFT" 50,"opsz" 144;font-weight:400}
+.B{font-family:"Schibsted Grotesk",sans-serif}
+.B .tag,.B .numl{font-family:"JetBrains Mono",monospace}
+.B .name:hover{font-variation-settings:"SOFT" 100,"opsz" 144;font-weight:600;transition:font-weight .4s,font-variation-settings .4s}
+.spec .h{font-size:clamp(26px,2.6vw,34px);line-height:1.1;letter-spacing:-.02em;font-weight:500;margin:0}
+.A .h i{font-weight:400;font-size:1.12em}
+.B .h i{font-family:"Fraunces",serif;font-variation-settings:"SOFT" 100;font-weight:400}
+.noacc .act span.p{background:var(--cream);border-color:var(--cream)}
+.noacc .num em{color:var(--cream)}
+.num em{font-style:normal;color:var(--pers)}
+
+/* storyboard */
+.sb{display:grid;gap:10px;margin-top:20px}
+.fr{display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1.3fr);gap:18px;align-items:start;padding:14px 16px;border-left:6px solid}
+.fr .kind{font:500 13px/1.4 var(--mono)}
+.fr h3{font-size:17px;margin:0 0 4px}
+.fr p{font-size:15px;margin:0;color:inherit;opacity:.86}
+.fr .why{font-size:15px}
+.fr .why b{font-weight:600}
+.f-n{background:var(--midnight);color:var(--cream);border-color:var(--midnight)}
+.f-c{background:#fffaf0;color:var(--navy);border-color:var(--creme)}
+.f-v{background:var(--navy);color:var(--cream);border-color:var(--royal)}
+.f-n .why b,.f-v .why b{color:var(--pers)}
+.f-c .why b{color:var(--persd)}
+.seq{outline:2px solid var(--pers);outline-offset:-2px}
+
+/* circle */
+.circ{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.fig{position:relative;aspect-ratio:1;max-width:560px;width:100%}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.rings{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rings li{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:10px;font-size:15.5px;line-height:1.45;padding-bottom:10px;border-bottom:1px solid color-mix(in srgb,var(--cream) 14%,transparent)}
+.rings .k{font:500 14px/1.45 var(--mono);color:var(--mist)}
+.rings b{color:var(--cream);font-weight:600}
+.rings span.f{color:var(--mist)}
+.rings li:last-child .k,.rings li:last-child b{color:var(--pers)}
+
+.steps{counter-reset:s;list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px}
+.steps li{padding:12px 14px;background:#fffaf0;border-left:3px solid var(--royal);font-size:15.5px}
+.steps li b{font-weight:600}
+.steps li.s{border-left-color:var(--persd)}
+.note{font-size:14.5px;color:var(--dusk)}
+
+@media(max-width:760px){
+.grid2,.grid3,.circ{grid-template-columns:minmax(0,1fr)}
+.sw{grid-template-columns:repeat(3,minmax(0,1fr))}
+.fr{grid-template-columns:minmax(0,1fr);gap:6px}
+.spec{min-height:0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<section class="band night">
+  <div class="wrap">
+    <p class="lbl">Round 1 of 3 · design direction</p>
+    <h1 style="max-width:20ch">The look of the site, for you to approve before any of it is built.</h1>
+    <p class="lead" style="margin-top:18px">Everything you need to choose is on this page. At the end are five choices; reply with your answers in one message. Nothing here is the finished site. It is the system the site will be built from.</p>
+    <ol class="choices" aria-label="Your five choices">
+      <li><span class="k">1</span><div><b>Typeface pairing: A or B</b><p>Two opening screens, set with your name and positioning sentence.</p></div></li>
+      <li><span class="k">2</span><div><b>Persimmon accent: with or without</b><p>Shown side by side under the specimens.</p></div></li>
+      <li><span class="k">3</span><div><b>Zeta chapter order: evidence first, or chronological</b><p>My recommendation is evidence first.</p></div></li>
+      <li><span class="k">4</span><div><b>Moments of delight: keep my four, or swap</b></div></li>
+      <li><span class="k">5</span><div><b>Anything else to change</b><p>Storyboards, the circle, the shot list, the stack.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <p class="lbl">The idea</p>
+    <h2>A well-cut navy suit over a cream shirt, with a persimmon lining.</h2>
+    <p class="lead">The outside is restraint: deep grounds, a firm twelve-column grid, square corners, hairline rules instead of boxes. The lining shows in flashes: one vivid accent per screen, type that plays, a few interactions that earn a small smile.</p>
+    <div class="grid3" style="margin-top:32px">
+      <div><h3>Chapters, not stripes</h3><p class="note">Each page moves between grounds at most three times: Midnight to open, cream for the long reading, navy to close. The résumé page stays on cream, built to print.</p></div>
+      <div><h3>Three kinds of screen</h3><p class="note"><b>Statement screens:</b> one sentence and air. <b>Evidence sequences:</b> a graphic holds still while the story scrolls past and the graphic changes in step. <b>Reference blocks:</b> dense, still and scannable.</p></div>
+      <div><h3>Type is the event</h3><p class="note">Three typographic moves, repeated everywhere: one serif italic word inside a grotesk headline; oversized numerals that are the only large thing on screen; small monospace labels against big display lines.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <p class="lbl">Colour · your starting palette, kept as given</p>
+    <h2>Nine colours, every pairing measured.</h2>
+    <div class="sw" role="list" aria-label="Palette">
+      <div role="listitem" style="background:#0A1730;color:#F6EFE0"><b>Midnight</b>#0A1730</div>
+      <div role="listitem" style="background:#12284A;color:#F6EFE0"><b>Navy</b>#12284A</div>
+      <div role="listitem" style="background:#1E3E72;color:#F6EFE0"><b>Royal</b>#1E3E72</div>
+      <div role="listitem" style="background:#F6EFE0;color:#12284A"><b>Cream</b>#F6EFE0</div>
+      <div role="listitem" style="background:#EBE1CB;color:#12284A"><b>Crème</b>#EBE1CB</div>
+      <div role="listitem" style="background:#AAB6C9;color:#0A1730"><b>Mist</b>#AAB6C9</div>
+      <div role="listitem" style="background:#48546E;color:#F6EFE0"><b>Dusk</b>#48546E</div>
+      <div role="listitem" style="background:#F0703F;color:#0A1730"><b>Persimmon</b>#F0703F</div>
+      <div role="listitem" style="background:#AE3E16;color:#F6EFE0"><b>Pers. Deep</b>#AE3E16</div>
+    </div>
+    <div class="grid2" style="margin-top:28px">
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Text</th><th>On</th><th class="n" style="text-align:right">Ratio</th><th>Use</th></tr></thead>
+          <tbody>
+            <tr><td>Cream</td><td>Midnight</td><td class="n">15.57</td><td class="ok">all text</td></tr>
+            <tr><td>Cream</td><td>Navy</td><td class="n">12.84</td><td class="ok">all text</td></tr>
+            <tr><td>Mist</td><td>Midnight</td><td class="n">8.69</td><td class="ok">secondary text</td></tr>
+            <tr><td>Mist</td><td>Navy</td><td class="n">7.17</td><td class="ok">secondary text</td></tr>
+            <tr><td>Persimmon</td><td>Midnight</td><td class="n">6.02</td><td class="ok">accent text</td></tr>
+            <tr><td>Persimmon</td><td>Navy</td><td class="n">4.97</td><td class="ok">accent text</td></tr>
+            <tr><td>Royal</td><td>Midnight</td><td class="n">1.69</td><td class="ok">ground only</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Text</th><th>On</th><th class="n" style="text-align:right">Ratio</th><th>Use</th></tr></thead>
+          <tbody>
+            <tr><td>Navy</td><td>Cream</td><td class="n">12.84</td><td class="ok">headlines</td></tr>
+            <tr><td>Royal</td><td>Cream</td><td class="n">9.23</td><td class="ok">links, rules</td></tr>
+            <tr><td>Dusk</td><td>Cream</td><td class="n">6.62</td><td class="ok">secondary text</td></tr>
+            <tr><td>Dusk</td><td>Crème</td><td class="n">5.84</td><td class="ok">secondary text</td></tr>
+            <tr><td>Pers. Deep</td><td>Cream</td><td class="n">5.24</td><td class="ok">accent text</td></tr>
+            <tr><td>Pers. Deep</td><td>Crème</td><td class="n">4.62</td><td class="ok">accent, 16px+</td></tr>
+            <tr><td>Persimmon</td><td>Cream</td><td class="n">2.59</td><td class="ok">never</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="note" style="margin-top:16px">Your figures check out. One refinement: Royal is only 1.69 to 1 on Midnight, so on navy grounds it is used as a raised surface, never for text or lines that carry meaning. On cream, Royal is the link and rule colour. Persimmon Deep on Crème passes at 4.62, so accent text on Crème panels is held to 16px or larger.</p>
+  </div>
+</section>
+
+<section class="band night">
+  <div class="wrap">
+    <p class="lbl">Choice 1 · typeface pairing</p>
+    <h2>Two opening screens, set with your name and sentence.</h2>
+    <p class="lead">Both pairings are free to self-host under the SIL Open Font License. Hover the name in B to see its variable weight shift.</p>
+    <div class="grid2" style="margin-top:30px">
+      <div>
+        <div class="spec A">
+          <span class="tag">Baltimore–Washington · available now</span>
+          <div class="name">Morris <i>Johnson</i></div>
+          <p class="pos">I build support systems for children, youth and families, from classrooms and a school for children in foster care to a $2.5 million school of about 400 students and a network of schools.</p>
+          <p class="pos2">I turn evidence into plans, and plans into routines adults can sustain.</p>
+          <div class="act"><span class="p">Get in touch</span><span>Résumé</span></div>
+          <div class="num"><em>81%</em></div>
+          <span class="numl">Fewer major disciplinary incidents in one year, across a school of about 400 students.</span>
+        </div>
+        <h3 style="margin-top:18px">A · Instrument Serif, Geist, Geist Mono</h3>
+        <p class="note" style="color:var(--mist)">Sharper and more editorial. The serif is a single weight with a beautiful italic: it reads like a magazine feature. Geist is crisp and current. The most "made this year" of the two.</p>
+      </div>
+      <div>
+        <div class="spec B">
+          <span class="tag">Baltimore–Washington · available now</span>
+          <div class="name">Morris <i>Johnson</i></div>
+          <p class="pos">I build support systems for children, youth and families, from classrooms and a school for children in foster care to a $2.5 million school of about 400 students and a network of schools.</p>
+          <p class="pos2">I turn evidence into plans, and plans into routines adults can sustain.</p>
+          <div class="act"><span class="p">Get in touch</span><span>Résumé</span></div>
+          <div class="num"><em>81%</em></div>
+          <span class="numl">Fewer major disciplinary incidents in one year, across a school of about 400 students.</span>
+        </div>
+        <h3 style="margin-top:18px">B · Fraunces, Schibsted Grotesk, JetBrains Mono</h3>
+        <p class="note" style="color:var(--mist)">Warmer and weightier. Fraunces has a "soft" axis and a full weight range, so the type itself can move on hover. Schibsted is a firm, newspaper grotesk. More masculine weight; slightly less fresh.</p>
+      </div>
+    </div>
+    <p class="note" style="color:var(--mist);margin-top:18px">My recommendation is <b style="color:var(--cream)">A</b>. It is the calmer and more distinctive of the two, and its contrast between a light italic serif and a precise grotesk is exactly the "unexpected lining" the brief describes. Satoshi or General Sans could replace Geist later if you want a softer grotesk; both are also free to self-host.</p>
+
+    <hr style="border-top-color:rgba(246,239,224,.16)">
+    <p class="lbl">Choice 2 · the accent</p>
+    <div class="grid2">
+      <div>
+        <div class="spec A" style="min-height:0">
+          <div class="h">I lead the adults who <i>serve</i> children and families.</div>
+          <div class="act"><span class="p">Get in touch</span><span>Résumé</span></div>
+          <div class="num" style="margin-top:8px"><em>81%</em></div>
+        </div>
+        <h3 style="margin-top:14px">With persimmon</h3>
+        <p class="note" style="color:var(--mist)">One warm flash per screen: the main button, or the number a section is about.</p>
+      </div>
+      <div>
+        <div class="spec A noacc" style="min-height:0">
+          <div class="h">I lead the adults who <i>serve</i> children and families.</div>
+          <div class="act"><span class="p">Get in touch</span><span>Résumé</span></div>
+          <div class="num" style="margin-top:8px"><em>81%</em></div>
+        </div>
+        <h3 style="margin-top:14px">Navy and cream only</h3>
+        <p class="note" style="color:var(--mist)">Quieter and more formal. Emphasis comes only from type and scale.</p>
+      </div>
+    </div>
+    <p class="note" style="color:var(--mist);margin-top:14px">My recommendation is <b style="color:var(--cream)">with persimmon</b>. Without it the site is handsome but could pass for a law firm, which the brief rules out.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <p class="lbl">Storyboard · home page</p>
+    <h2>Eleven sections, three chapters, two scroll sequences.</h2>
+    <p class="lead">Sequences are outlined in persimmon. Each sequence finishes the sentence the brief asks for. Everything else is still.</p>
+    <div class="sb">
+      <div class="fr f-n"><span class="kind">01 · statement</span><div><h3>Opening</h3><p>Name, positioning sentence, "Baltimore–Washington, available now," Get in touch and Résumé. One composed reveal on load.</p></div><div class="why">The headshot, if supplied, sits small and square beside the name, in the navy duotone.</div></div>
+      <div class="fr f-n seq"><span class="kind">02 · sequence</span><div><h3>Proof at a glance</h3><p>Four results, each an oversized numeral with what, where and when: 81% fewer major incidents; 15% proficiency rise; after-school about 80 to about 120 (drawn as two bars); Grade 8 full-credit writing 37.2% to 51.1%, labelled "short cycle".</p></div><div class="why">This shows a hiring reader that I can <b>move outcomes that matter, and say exactly what was measured.</b></div></div>
+      <div class="fr f-c seq"><span class="kind">03 · sequence</span><div><h3>Narrative and the widening circle</h3><p>150 to 200 words in your voice, opening with the foster care sentence. Beside it, the circle gains a ring per stage as you scroll.</p></div><div class="why">This shows a hiring reader that I can <b>lead at every scale their organization works at.</b></div></div>
+      <div class="fr f-c"><span class="kind">04 · reference</span><div><h3>Selected work</h3><p>The Architecture of Improvement featured, then four studies. Filter by the nine capabilities.</p></div><div class="why">A foundation officer filters "Youth in foster care"; a network executive filters "Data use".</div></div>
+      <div class="fr f-c"><span class="kind">05 · reference</span><div><h3>Experience</h3><p>Reverse chronological. Each role: one plain-language line, scope, two to four outcomes. Expand for more.</p></div><div class="why">Scope of any role in two taps.</div></div>
+      <div class="fr f-c"><span class="kind">06 · statement</span><div><h3>How I lead</h3><p>Three principles, each tied to a concrete example: data names priorities for support, not punishment; adults first; carry people through change.</p></div><div class="why">Photographs from the shot list pair with principles where supplied.</div></div>
+      <div class="fr f-c"><span class="kind">07 · reference</span><div><h3>Expertise</h3><p>Plain lists under the nine capabilities. No meters.</p></div><div class="why"></div></div>
+      <div class="fr f-c"><span class="kind">08 · reference</span><div><h3>Credentials</h3><p>M.A., B.A., doctoral coursework (stated as coursework), training.</p></div><div class="why"></div></div>
+      <div class="fr f-c"><span class="kind">09 · reference</span><div><h3>Writing</h3><p>The Lead Learner Letter: latest issues, each with its title, date and first lines.</p></div><div class="why"></div></div>
+      <div class="fr f-v"><span class="kind">10 · statement</span><div><h3>In their words</h3><p>Ms. Akano's two lines, large, attributed.</p></div><div class="why"></div></div>
+      <div class="fr f-v"><span class="kind">11 · statement</span><div><h3>Contact</h3><p>One calm invitation for both hiring and consulting conversations. Email (protected), LinkedIn, résumé download. Footer: "last updated" date.</p></div><div class="why"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band navy">
+  <div class="wrap circ">
+    <div>
+      <p class="lbl">The widening circle · sketch</p>
+      <h2 style="color:var(--cream)">Seven rings, drawn from your confirmed figures.</h2>
+      <p class="lead">On the site, each ring appears as its stage scrolls past, with its numbers beside it. The rings show the range of scope you've held, not a ladder; overlapping roles share a ring. The outer ring is left open for the reader's own organization.</p>
+      <ol class="rings">
+        <li><span class="k">1</span><div><b>Opening doors for individual students</b><br><span class="f">Goucher College EOP, 2008–2015: summer bridge, composition, tutoring</span></div></li>
+        <li><span class="k">2</span><div><b>A classroom</b><br><span class="f">Special education and English, Baltimore and Washington, D.C.; 92 sixth graders at KIPP</span></div></li>
+        <li><span class="k">3</span><div><b>A program</b><br><span class="f">Mott Haven Academy, five years; about 30 of about 150 students</span></div></li>
+        <li><span class="k">4</span><div><b>The adults</b><br><span class="f">20 and 26 teacher candidates; 22 teachers; 11 educators</span></div></li>
+        <li><span class="k">5</span><div><b>A whole school</b><br><span class="f">About 400 students, 24 educators, 27 staff, $2.5 million</span></div></li>
+        <li><span class="k">6</span><div><b>Across schools</b><br><span class="f">Brilla Charter Schools, leaders and content teams across campuses</span></div></li>
+        <li><span class="k">7</span><div><b>What comes next</b><br><span class="f">Youth development, child welfare and the organizations that serve families</span></div></li>
+      </ol>
+    </div>
+    <div class="fig" aria-hidden="true"><svg id="circle" viewBox="0 0 560 560"></svg></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap grid2" style="align-items:start">
+    <div>
+      <p class="lbl">Storyboard · a case study page</p>
+      <h2>Result first, then the walkthrough.</h2>
+      <ol class="steps">
+        <li><b>Title screen.</b> The result stated up front, in large type, with capability tags.</li>
+        <li class="s"><b>Walkthrough (one sequence).</b> A held visual on one side; four steps scroll past on the other: the situation, what I decided, what I did, what changed. The visual shifts at each step and ends on the result.</li>
+        <li><b>Reflection.</b> What I learned, and what transfers to programs outside schools.</li>
+        <li><b>Next study.</b></li>
+      </ol>
+      <p class="note" style="margin-top:14px">With few photographs, each walkthrough's visual is a diagram drawn from the facts, for example the transition study's two buildings becoming one, with "about 400 students" and "80% enrolled with Brilla" arriving in step.</p>
+    </div>
+    <div>
+      <p class="lbl">Storyboard · The Architecture of Improvement</p>
+      <h2>Evidence first, as the spec orders it.</h2>
+      <ol class="steps">
+        <li><b>Title, scope, your introduction.</b> About four months, 11 educators, grades 6–8, more than 300 students.</li>
+        <li><b>Timeline.</b> Six dated milestones, still.</li>
+        <li class="s"><b>Sequence one: what changed.</b> One graphic redraws through exhibits 01 to 04, ending on the two sections that moved in opposite directions.</li>
+        <li><b>Benchmarking.</b> Exhibits 05 and 06, still: the advantage was real and not uniform.</li>
+        <li class="s"><b>Sequence two: how the work was built.</b> 309 students, to the groups nearest proficiency, to three priority skills, to the 30-minute coaching routine.</li>
+        <li><b>Diagnostic rigour.</b> Exhibits 10 and 11: what the evidence said to fix next.</li>
+        <li><b>What transfers,</b> then Evidence and method, then the next study.</li>
+      </ol>
+      <p class="note" style="margin-top:14px">I recommend this evidence-first order over a chronological telling. It leads with the strongest result, writing, and keeps the declines inside the argument rather than at the end. Chronological would bury the result under three months of set-up.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--creme)">
+  <div class="wrap grid2" style="align-items:start">
+    <div>
+      <p class="lbl">Choice 4 · moments of delight</p>
+      <h2>Four, each also useful.</h2>
+      <ol class="steps">
+        <li><b>Ctrl or Cmd K jump menu.</b> Type "foster" or "Brilla" to jump to any section, role or study, or download the résumé.</li>
+        <li><b>One-minute version.</b> A switch in the header that condenses the home page to the opening, proof, experience headlines and contact, for the reader in a hurry.</li>
+        <li><b>Reading progress line.</b> A thin persimmon line across the top of case studies.</li>
+        <li><b>Dry humour, twice.</b> The 404 page ("This page has been reassigned. Let's get you back to the main office.") and the copy-email confirmation.</li>
+      </ol>
+    </div>
+    <div>
+      <p class="lbl">Stack and hosting</p>
+      <h2>Fast, simple, and yours to update.</h2>
+      <ol class="steps">
+        <li><b>Astro with content collections, plain CSS.</b> As the brief suggests. Pages are static, with almost no JavaScript, and all content reads with JavaScript off.</li>
+        <li><b>Content in plain files</b>, checked by a schema, so a typo stops the build with a readable message rather than breaking a page.</li>
+        <li><b>Résumé PDF generated from the same content</b> at every build, so it is never out of date.</li>
+        <li><b>Netlify, free plan.</b> Rebuilds on every saved change and on a schedule.</li>
+        <li><b>No contact form at launch.</b> Email, LinkedIn and résumé are one calm invitation, and a form adds spam with no new way to reach you. Easy to add later.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band navy">
+  <div class="wrap">
+    <p class="lbl">Shot list · send at the start of Round 2</p>
+    <h2 style="color:var(--cream)">What to gather, and what each image does.</h2>
+    <p class="lead">Every photo gets the same navy duotone so mixed sources feel like one set. Send originals at full size; phone photos are fine.</p>
+    <div class="scroll" style="margin-top:22px">
+      <table style="color:var(--cream)">
+        <thead><tr><th style="color:var(--mist)">Image</th><th style="color:var(--mist)">Where it goes</th><th style="color:var(--mist)">Shape, size</th><th style="color:var(--mist)">Must not show</th></tr></thead>
+        <tbody>
+          <tr><td>Your headshot</td><td>Opening, small and square; narrative</td><td>Any; at least 1200px on the short side; plain background preferred</td><td>Nothing to note</td></tr>
+          <tr><td>You leading adults: a training, a meeting, a workshop</td><td>"How I lead," adults first</td><td>Landscape, at least 1600px wide</td><td>Readable name badges or slides with names</td></tr>
+          <tr><td>A family or community event</td><td>Transition case study, or "How I lead"</td><td>Landscape</td><td>Any student face; families who haven't agreed</td></tr>
+          <tr><td>Program life: the basketball team, after-school, a partnership</td><td>Leading a school through change</td><td>Landscape</td><td>Identifiable students: backs, hands, distance, or empty spaces only</td></tr>
+          <tr><td>More Lead Learner Letter issues</td><td>Writing section and archive</td><td>Any format</td><td>Names of students, staff or employers</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note" style="color:var(--mist);margin-top:14px">Anything you don't have is replaced by a designed diagram or typographic panel. The site never waits on a photograph.</p>
+
+    <hr style="border-top-color:rgba(246,239,224,.16)">
+    <p class="lbl">Your reply</p>
+    <h2 style="color:var(--cream);max-width:24ch">Answer the five choices in one message.</h2>
+    <p class="lead">For example: "1 A, 2 with persimmon, 3 evidence first, 4 keep all four, 5 no changes." Once approved, Round 2 builds the whole site to a private preview link.</p>
+  </div>
+</section>
+
+<script>
+{
+const svg = document.getElementById("circle");
+const cx = 280, cy = 280, n = 7, rMin = 34, rMax = 266;
+const rings = [1,2,3,4,5,6,7].map(i => rMin + (rMax - rMin) * (i - 1) / (n - 1));
+let out = "";
+rings.forEach((r, i) => {
+  const last = i === n - 1;
+  out += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${last ? '#F0703F' : 'rgba(246,239,224,' + (0.22 + i * 0.07) + ')'}" stroke-width="${last ? 2 : 1.4}" ${last ? 'stroke-dasharray="3 7"' : ''}/>`;
+  const a = -Math.PI / 2 - 0.42;
+  const x = cx + r * Math.cos(a), y = cy + r * Math.sin(a);
+  out += `<circle cx="${x}" cy="${y}" r="13" fill="${last ? '#F0703F' : '#12284A'}" stroke="${last ? '#F0703F' : 'rgba(246,239,224,.6)'}"/><text x="${x}" y="${y + 4.5}" text-anchor="middle" font-family="Geist Mono, monospace" font-size="13" fill="${last ? '#0A1730' : '#F6EFE0'}">${i + 1}</text>`;
+});
+out += `<circle cx="${cx}" cy="${cy}" r="6" fill="#F6EFE0"/>`;
+svg.innerHTML = out;
+}
+</script>
+</body>
+</html>
