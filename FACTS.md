@@ -106,3 +106,8 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 - Morris's words: "I have consulted with school leaders throughout the Brilla Schools network particularly around data informed decision making, coaching cycles, and school culture planning."
 - Read as advisory work done within the Network Principal role (July 2025 to June 2026), not separate client engagements. Shown on the site as part of that role and as the basis for consulting conversations, not as a list of clients. Morris to correct if it was separate work.
 - Topics: data-informed decision making, coaching cycles, school culture planning.
+
+## Sacred Heart title (answered 2026-12-08)
+
+- "Academic Dean" was the archdiocesan title; "Principal in Residence" was the title from Morris's direct employer, Partnership Schools. One role, two titles from two entities. The site keeps the résumé's "Principal in Residence / Academic Dean" and can explain it in the role's one-line descriptor.
+- Open: the reference letter also says Morris grew from Academic Dean "to Assistant Principal." Not yet explained.
