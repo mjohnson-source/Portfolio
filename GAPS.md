@@ -19,7 +19,7 @@ Open items the site needs from Morris. Each is asked in Stage 1, one at a time. 
 | 13 | References or endorsements that may be quoted, with permission | "In their words" renders only if real | Reference letter from Abigail Akano received (see FACTS.md). Permission to quote by name confirmed. Two excerpts proposed, see FACTS.md |
 | 14 | Consulting work that can be named | Contact welcomes consulting conversations | Answered, see FACTS.md (advisory work within the Brilla role) |
 | 15 | Image inventory: portrait, photographs, documents, frameworks you can share | Shot list in Stage 2 | Answered: one headshot, a few photos, the newsletter; improvement plan removed. See FACTS.md |
-| 16 | Final set of case studies, and the detail each needs | Selected work | Open |
+| 16 | Final set of case studies, and the detail each needs | Selected work | Set approved, see FACTS.md. Open: detail for each study |
 | 17 | Evidence from Immaculate Conception or Brilla detailed enough for case studies | Case study depth | Open |
 | 18 | Glossary wording for school terms (IEP, Committee on Special Education, MAP Growth, Title I, ELA, co-teaching, principal in residence, spiral quiz, pass rate, full credit, standards codes) | Plain language for readers outside schools | Open |
 | 19 | Zeta checklist: permission to publish and its form; naming peer schools; source title with a surname; Math and Science in exhibit 05; naming the school; a Zeta figure on the home page; featured study; Quiz 4 date, November sample sizes, whether tutoring ran | Zeta chapter stays a draft until settled | Open |

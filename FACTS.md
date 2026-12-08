@@ -127,3 +127,13 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 - Morris wrote it. It covered two years (the old site said three; corrected).
 - Approved by the Archdiocese's superintendent of schools. Focus areas: cultural maintenance, cultural lift, accelerated learning (confirmed).
 - Draft wording (to verify in Stage 5): "I wrote a two-year improvement plan, approved by the Archdiocese's superintendent of schools, focused on maintaining the school's culture, lifting it, and accelerating learning."
+
+## Case studies (approved 2026-12-08)
+
+1. Leading a school through change (Immaculate Conception). Merges the brief's "culture" and "achievement" candidates: the two-year plan, 81% drop in major incidents, 15% proficiency rise, after-school growth, about $65,000 raised.
+2. Carrying a community through a transition (Immaculate Conception students moving into Brilla Charter Schools).
+3. Coordinating services for children in foster care (Mott Haven Academy).
+4. Training the adults (restorative practices rollout, Teachers College seminars, coaching 22 teachers at Sacred Heart, advising school leaders across the Brilla network).
+5. The Architecture of Improvement (Zeta). Built last; draft-flagged and left out of the published build until Morris confirms permission to publish the data.
+
+Four studies at launch, plus Zeta once permission is confirmed.
