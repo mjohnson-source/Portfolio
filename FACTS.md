@@ -30,3 +30,9 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 
 - Use "Brilla Charter Schools" everywhere on the site, including the résumé page, the generated résumé PDF, and the Zeta introduction (the spec allows this one change to the introduction).
 - Differs from the December 2026 résumé ("Brilla Schools Network") and the Zeta introduction ("Brilla Public Charter Schools"). Morris's answer overrides both.
+
+## Major disciplinary incidents (decided 2026-12-08)
+
+- The site states the result exactly as on the résumé: major disciplinary incidents fell 81% in one year, across a school of about 400 students, through shared expectations and restorative practices.
+- No incident counts are shown, and no chart uses counts.
+- Morris also recalled the counts as "about 35" falling to 19. That is a drop of about 46%, which does not match 81%. Morris chose to keep 81% and leave the counts out. The mismatch is unresolved and logged in GAPS.md.
