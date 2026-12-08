@@ -86,3 +86,7 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 ## Awards, publications, presentations (confirmed 2026-12-08)
 
 - None. The site shows no awards, publications or speaking sections. Writing shows only the Lead Learner Newsletter.
+
+## Endorsements (confirmed 2026-12-08)
+
+- None. The "In their words" section does not render. It can be added later through the content files if Morris gathers quotes with permission.
