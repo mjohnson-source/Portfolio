@@ -1,0 +1,27 @@
+# Gaps
+
+Open items the site needs from Morris. Each is asked in Stage 1, one at a time. Nothing here is guessed or filled in until Morris answers.
+
+| # | Item | Why it matters | Status |
+|---|---|---|---|
+| 1 | How to describe your present situation and availability | The opening states what you're doing now and what you're open to; the résumé shows the most recent role ending November 2026 | Open |
+| 2 | How prominently to state that you aged out of foster care | The brief calls it the root of the work; you choose where and how often it appears | Open |
+| 3 | Which email to publish: the résumé address or a dedicated professional one | Contact section and résumé download | Open |
+| 4 | Month the Brilla role ended; correct name ("Brilla Schools Network" on the résumé, "Brilla Public Charter Schools" in the Zeta introduction) | Dates and names must match the résumé exactly | Open |
+| 5 | Discipline: starting and ending counts, and which school year | Needed before the 81% result gets a chart | Open |
+| 6 | Proficiency: starting and ending rates, and whether 15 means percent or percentage points | Needed before the 15% result gets a chart | Open |
+| 7 | After-school growth: the time span for about 80 to 120 students | Context for the 50% result | Open |
+| 8 | Budget and operational scope as principal, if shareable | Scale for readers outside schools | Open |
+| 9 | Adults developed: confirm the wording (22 teachers coached and evaluated; 11 educators supervised and coached; 20 teacher candidates and 26 preservice teachers) | Proof at a glance | Open |
+| 10 | Budget management, grants and contracts, fundraising, board work | Program director roles ask; added only if you confirm | Open |
+| 11 | Licenses and certifications | The résumé lists none | Open |
+| 12 | Awards, publications, presentations, speaking | Credentials and Writing sections render only if real | Open |
+| 13 | References or endorsements that may be quoted, with permission | "In their words" renders only if real | Open |
+| 14 | Consulting work that can be named | Contact welcomes consulting conversations | Open |
+| 15 | Image inventory: portrait, photographs, documents, frameworks you can share | Shot list in Stage 2 | Open |
+| 16 | Final set of case studies, and the detail each needs | Selected work | Open |
+| 17 | Evidence from Immaculate Conception or Brilla detailed enough for case studies | Case study depth | Open |
+| 18 | Glossary wording for school terms (IEP, Committee on Special Education, MAP Growth, Title I, ELA, co-teaching, principal in residence, spiral quiz, pass rate, full credit, standards codes) | Plain language for readers outside schools | Open |
+| 19 | Zeta checklist: permission to publish and its form; naming peer schools; source title with a surname; Math and Science in exhibit 05; naming the school; a Zeta figure on the home page; featured study; Quiz 4 date, November sample sizes, whether tutoring ran | Zeta chapter stays a draft until settled | Open |
+| 20 | Positioning sentence: three drafts to choose from | Opening, titles, descriptions | Drafted after items 1 and 2 |
+| 21 | Domain and hosting | Stage 8 | Open |
