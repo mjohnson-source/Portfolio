@@ -1,0 +1,83 @@
+---
+/** Evidence and method: a still reference page. No scroll effects. */
+import Base from '../../../layouts/Base.astro';
+import { zeta } from '../../../lib/zeta';
+
+export async function getStaticPaths() {
+  const { published } = await import('../../../lib/content');
+  const work = await published('work');
+  return work.filter((w) => w.id === 'the-architecture-of-improvement').map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const m = zeta.method;
+const ex = Object.values(zeta.exhibits);
+---
+<Base title="Evidence and method · The Architecture of Improvement" description="Definitions, limits, data tables, sources and research context for the fall 2026 evidence chapter." draft={entry.data.draft}>
+  <section class="section g-cream">
+    <div class="wrap">
+      <p class="label"><a href={`/work/${entry.id}/`} style="text-decoration:none">The Architecture of Improvement</a> · Reference</p>
+      <h1 class="h1 mix" style="max-width:14ch">Evidence and <em>method</em></h1>
+      <p class="lead muted" style="margin-top:1.5rem;max-width:52ch">What each measure means, every limit, the data tables, the sources and the research context, for the chapter on {zeta.chapter.school}, {zeta.chapter.tenure}.</p>
+      <p style="margin-top:2rem"><a class="btn btn--primary" href={`/${entry.id}-exhibits.pdf`}>Download all exhibits (PDF) <span class="arrow" aria-hidden="true">↓</span></a></p>
+
+      <div style="margin-top:5rem;display:grid;gap:5rem">
+        <section aria-labelledby="m-h">
+          <h2 class="h3" id="m-h">Five kinds of measure, not interchangeable</h2>
+          <p class="muted small" style="margin-top:.75rem">They are never compared with each other as if they were the same thing.</p>
+          <div class="scroll-x"><table class="ref-table" style="margin-top:1rem"><thead><tr><th>Term</th><th>What it means</th><th>Exhibits</th></tr></thead><tbody>
+            {m.measures.map((x) => <tr><td><b>{x.term}</b></td><td>{x.plain}</td><td>{x.exhibits}</td></tr>)}
+          </tbody></table></div>
+          <p class="small" style="margin-top:1.5rem;max-width:68ch"><b>One number, three meanings.</b> {m.fiftyOneOne}</p>
+        </section>
+
+        <section aria-labelledby="l-h">
+          <h2 class="h3" id="l-h">Every figure, with its limit and source</h2>
+          <div class="scroll-x"><table class="ref-table" style="margin-top:1rem"><thead><tr><th>Exhibit</th><th>Measure and group</th><th>Dates</th><th>Limit</th><th>Source</th></tr></thead><tbody>
+            {ex.map((e) => <tr><td><a href={`/work/${entry.id}/#exhibit-${e.no}`}>{e.no}</a> · {e.title}</td><td>{e.measure}. {e.group}.</td><td>{e.dates}</td><td>{e.limit}</td><td>{e.source}</td></tr>)}
+          </tbody></table></div>
+        </section>
+
+        <section aria-labelledby="b-h">
+          <h2 class="h3" id="b-h">Additional figures from the full-page exhibits</h2>
+          <h3 class="label" style="margin-top:1.5rem">Midterm baseline by grade, September 28, 2026</h3>
+          <div class="scroll-x"><table class="ref-table"><thead><tr><th>Grade</th><th class="n">Students</th><th class="n">Average score</th><th class="n">Proficient</th><th class="n">Within 1–2 points</th><th class="n">Within 5 points</th></tr></thead><tbody>
+            {m.baselineByGrade.map((g) => <tr><td>{g.grade}</td><td class="n" data-fig={`method.${g.grade}.n`}>{g.n}</td><td class="n">{g.avg}%</td><td class="n">{g.proficient}%</td><td class="n">{g.withinTwo}</td><td class="n">{g.withinFive}</td></tr>)}
+          </tbody></table></div>
+          <ul class="small" style="margin-top:1.5rem;padding-left:1.1em;display:grid;gap:.5rem;max-width:68ch">
+            <li>Grade 8 overall scores rose from {m.grade8Overall.from}% to {m.grade8Overall.to}% in the {m.grade8Overall.when}.</li>
+            <li>A first scan of student work covered {m.scan.sections} sections, {m.scan.when}.</li>
+            <li>Tutoring was planned for {m.tutoringDays}.</li>
+            <li><b>A proposal, not a result:</b> {m.proposal}</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="u-h">
+          <h2 class="h3" id="u-h">What is unavailable</h2>
+          <ul class="small" style="margin-top:1rem;padding-left:1.1em;display:grid;gap:.5rem;max-width:68ch">{m.unavailable.map((u) => <li>{u}</li>)}</ul>
+        </section>
+
+        <section aria-labelledby="r-h">
+          <h2 class="h3" id="r-h">Research context</h2>
+          <p class="small" style="margin-top:1rem">Why coaching and tutoring were the chosen levers.</p>
+          <ul style="list-style:none;display:grid;gap:1.5rem;margin-top:1rem;max-width:68ch">
+            {m.research.map((r) => <li><p class="small" style="margin:0"><b>{r.cite}</b> {r.finding} <a href={r.doi} rel="noopener">{r.doi.replace('https://', '')}</a></p></li>)}
+          </ul>
+          <p class="small" style="margin-top:1.5rem;max-width:68ch;border-left:2px solid var(--accent);padding-left:1rem">{m.researchNote}</p>
+        </section>
+
+        <section aria-labelledby="s-h">
+          <h2 class="h3" id="s-h">Source register</h2>
+          <p class="small muted" style="margin-top:.75rem">Described by type and date. Internal documents are not published or linked. Aggregate data only: no student, teacher or section names.</p>
+          <div class="scroll-x"><table class="ref-table" style="margin-top:1rem"><thead><tr><th>Source</th><th>Date</th></tr></thead><tbody>
+            {m.sources.map((x) => <tr><td>{x.type}</td><td>{x.date}</td></tr>)}
+          </tbody></table></div>
+        </section>
+
+        <section aria-labelledby="a-h">
+          <h2 class="h3" id="a-h">How results are attributed</h2>
+          <p class="small" style="margin-top:1rem;max-width:68ch">Results are described as observed during my leadership tenure or achieved by the team, never as caused by me. No result is converted into an effect size, months of learning, a national rank or a percentile. The tutoring plan and the coaching routine show scale and design, not a measured effect. Nothing here suggests that the school or its network endorses this portfolio.</p>
+        </section>
+      </div>
+    </div>
+  </section>
+</Base>

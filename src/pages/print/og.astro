@@ -1,0 +1,24 @@
+---
+/** Source for the share image (og.png), screenshotted at build. Not linked or indexed. */
+import '../../styles/global.css';
+import { site as getSite } from '../../lib/content';
+const s = await getSite();
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" /><meta name="robots" content="noindex" /><title>Share image</title>
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  .og { width: 1200px; height: 630px; box-sizing: border-box; padding: 72px 80px; display: flex; flex-direction: column; justify-content: space-between; background: var(--midnight); color: var(--cream); position: relative; }
+  .og h1 { font-family: var(--serif); font-weight: 400; font-size: 132px; line-height: .86; letter-spacing: -0.04em; margin: 0; }
+  .og h1 em { font-style: italic; }
+  .og p { margin: 0; font-size: 30px; line-height: 1.25; letter-spacing: -0.015em; max-width: 30ch; }
+  .og .l { font-family: var(--mono); font-size: 20px; color: var(--mist); }
+  .og .l b { color: var(--persimmon); font-weight: 500; }
+  .og svg { position: absolute; right: -150px; top: -60px; width: 640px; height: 640px; opacity: .55; }
+</style></head>
+<body class="g-midnight"><div class="og">
+  <svg viewBox="0 0 600 600" aria-hidden="true">{[30,72,114,156,198,240,282].map((r, i) => <circle cx="300" cy="300" r={r} fill="none" stroke={i === 6 ? '#F0703F' : '#AAB6C9'} stroke-width="1.2" stroke-dasharray={i === 6 ? '3 7' : undefined} />)}</svg>
+  <span class="l"><b>●</b> {s.location} · {s.availability}</span>
+  <div><h1>Morris <em>Johnson</em></h1></div>
+  <p>{s.positioningSupport}</p>
+</div></body></html>

@@ -1,0 +1,242 @@
+---
+/**
+ * One Zeta exhibit, redrawn from src/content/evidence/zeta.json.
+ * part="chart"  → the graphic only (used on a sequence's held stage)
+ * part="all"    → heading, graphic, caption, limit, source and data table
+ * Every rendered figure carries data-fig, so scripts/evidence-check.mjs can
+ * confirm the page shows exactly what the data file holds.
+ */
+import { zeta, n, w, type ExhibitId } from '../lib/zeta';
+interface Props { id: ExhibitId; part?: 'all' | 'chart'; heading?: 'h2' | 'h3' | 'h4'; caption?: boolean; label?: string }
+const { id, part = 'all', heading = 'h3', caption = true, label } = Astro.props;
+const ex = zeta.exhibits[id] as any;
+const v = ex.values;
+const H = heading;
+const all = part === 'all';
+const fid = (k: string) => (all ? `${id}.${k}` : undefined); // only tag the copy readers can reach
+const ticks = ['0', '25', '50', '75', '100'];
+---
+<figure class="exhibit" id={all ? `exhibit-${ex.no}` : undefined} aria-labelledby={all ? `${id}-title` : undefined}>
+  {all && (
+    <div class="exhibit-head">
+      <p class="label">{label ?? `Exhibit ${ex.no}`} · {ex.dates}</p>
+      <H class="exhibit-title" id={`${id}-title`}>{ex.title}</H>
+      <p class="exhibit-measure">Measure: {ex.measure}. {ex.group}.</p>
+    </div>
+  )}
+
+  <div class="ex-chart" role="img" aria-label={ex.alt} data-draw>
+    {id === 'e01' && (
+      <div aria-hidden="true">
+        <div class="big-pair">
+          <span class="numeral" data-fig={fid('q4.pct')}>{v.q4.pct}<span class="unit">%</span></span>
+          <span class="to">to</span>
+          <span class="numeral is-key" data-fig={fid('q6.pct')}>{v.q6.pct}<span class="unit">%</span></span>
+          <span class="delta" data-fig={fid('change')}>{v.change} pts</span>
+        </div>
+        <div class="hb">
+          {[v.q4, v.q6].map((p: any, i: number) => (
+            <div class="hb-row">
+              <span class="hb-label">{p.label}<small><span data-fig={fid(`${i ? 'q6' : 'q4'}.count`)}>{p.count}</span> of <span data-fig={fid(`${i ? 'q6' : 'q4'}.n`)}>{p.n}</span> students</small></span>
+              <span class="hb-track"><span class={`hb-bar${i ? ' is-key' : ''}`} style={`width:${w(p.pct)}`}></span></span>
+              <span class="hb-val">{p.pct}%</span>
+            </div>
+          ))}
+          <div class="hb-scale"><span></span><span class="ticks">{ticks.map((t) => <span>{t}</span>)}</span><span>%</span></div>
+        </div>
+      </div>
+    )}
+
+    {(id === 'e02' || id === 'e03') && (
+      <div aria-hidden="true">
+        <div class="big-pair">
+          <span class="numeral is-key" data-fig={fid('change')}>{v.change}</span>
+          <span class="to">percentage points, Quiz 4 to the November 6 review<br />final interval <span data-fig={fid('finalInterval')}>{v.finalInterval}</span></span>
+        </div>
+        <div class="cb">
+          <div class="cb-axis">{[...ticks].reverse().map((t) => <span>{t}</span>)}</div>
+          <div class="cb-plot">
+            {v.points.map((p: any, i: number) => (
+              <div class="cb-col">
+                {p.pct == null ? (
+                  <span class="cb-gap">No writing score available</span>
+                ) : (
+                  <span class="cb-bar" style={`height:${w(p.pct)}`}><span class="cb-v" data-fig={fid(`points.${i}.pct`)}>{p.pct}%</span></span>
+                )}
+              </div>
+            ))}
+          </div>
+          <div class="cb-x">{v.points.map((p: any, i: number) => <span>{p.label}<small>{p.n ? <>n = <span data-fig={fid(`points.${i}.n`)}>{p.n}</span></> : 'n unavailable'}</small></span>)}</div>
+        </div>
+        {v.pendingWriting && <p class="small muted" style="margin-top:1rem">Grade 6 writing for November 6 was incomplete, with <span data-fig={fid('pendingWriting')}>{v.pendingWriting}</span> scores pending.</p>}
+      </div>
+    )}
+
+    {id === 'e04' && (
+      <div aria-hidden="true">
+        <div class="db">
+          {[v.sectionA, v.sectionB].map((s: any, i: number) => {
+            const val = n(s.change); const pctw = `${(Math.abs(val) / 20) * 100}%`;
+            return (
+              <div class="db-row">
+                <span class="hb-label">{s.label}<small><span data-fig={fid(`${i ? 'sectionB' : 'sectionA'}.n`)}>{s.n}</span> matched students</small></span>
+                <span class="db-track">
+                  <span class="db-neg">{val < 0 && <><span class="db-bar" style={`width:${pctw}`}></span><span class="db-v" style={`right:${pctw}`} data-fig={fid('sectionB.change')}>{s.change}</span></>}</span>
+                  <span class="db-pos">{val >= 0 && <><span class="db-bar" style={`width:${pctw}`}></span><span class="db-v" style={`left:${pctw}`} data-fig={fid('sectionA.change')}>{s.change}</span></>}</span>
+                </span>
+              </div>
+            );
+          })}
+          <div class="db-scale"><span></span><span class="ticks"><span>−20</span><span>−10</span><span>0</span><span>+10</span><span>+20</span></span></div>
+        </div>
+        <p class="small muted" style="margin-top:1rem">Change in percentage points. Both sections drawn at the same weight: the decline is part of the record.</p>
+      </div>
+    )}
+
+    {id === 'e05' && (
+      <div aria-hidden="true">
+        <div class="legend"><span><i></i>The school</span><span><i class="peer"></i>Available peer average (derived)</span><span><i class="key"></i>English, my area</span></div>
+        <div class="hb">
+          {v.subjects.map((s: any, i: number) => (
+            <div class="hb-group">
+              <div class="hb-row"><span class="hb-label"><b>{s.label}</b><small>school</small></span><span class="hb-track"><span class={`hb-bar${i === 0 ? ' is-key' : ''}`} style={`width:${w(s.school)}`}></span></span><span class="hb-val" data-fig={fid(`subjects.${i}.school`)}>{s.school}%</span></div>
+              <div class="hb-row"><span class="hb-label"><small>peers</small></span><span class="hb-track"><span class="hb-bar is-peer" style={`width:${w(s.peers)}`}></span></span><span class="hb-val" data-fig={fid(`subjects.${i}.peers`)}>{s.peers}%</span></div>
+            </div>
+          ))}
+          <div class="hb-scale"><span></span><span class="ticks">{ticks.map((t) => <span>{t}</span>)}</span><span>%</span></div>
+        </div>
+        <p class="small" style="margin-top:1rem">English: <span data-fig={fid('subjects.0.gap')}>{v.subjects[0].gap}</span> points against the available peer average; <span data-fig={fid('englishVsOnePeer')}>{v.englishVsOnePeer}</span> against one peer school alone.</p>
+      </div>
+    )}
+
+    {id === 'e06' && (
+      <div aria-hidden="true">
+        <div class="db">
+          {v.grades.map((g: any, i: number) => {
+            const val = n(g.gap); const pctw = `${(Math.abs(val) / 20) * 100}%`;
+            return (
+              <div class="db-row">
+                <span class="hb-label"><b>{g.label}</b><small>pass rate <span data-fig={fid(`grades.${i}.rate`)}>{g.rate}</span>%</small></span>
+                <span class="db-track">
+                  <span class="db-neg">{val < 0 && <><span class="db-bar" style={`width:${pctw}`}></span><span class="db-v" style={`right:${pctw}`} data-fig={fid(`grades.${i}.gap`)}>{g.gap}</span></>}</span>
+                  <span class="db-pos">{val >= 0 && <><span class="db-bar" style={`width:${pctw}`}></span><span class="db-v" style={`left:${pctw}`} data-fig={fid(`grades.${i}.gap`)}>{g.gap}</span></>}</span>
+                </span>
+              </div>
+            );
+          })}
+          <div class="db-scale"><span></span><span class="ticks"><span>−20</span><span>behind</span><span>0</span><span>ahead</span><span>+20</span></span></div>
+        </div>
+        <p class="small muted" style="margin-top:1rem">Percentage points against grade-level peers: Grade 6 against three peer schools; Grades 7 and 8 against one.</p>
+      </div>
+    )}
+
+    {id === 'e07' && (
+      <div aria-hidden="true">
+        <div class="nest">
+          <div class="n-all" style="width:100%;height:100%"><span><b data-fig={fid('assessed')}>{v.assessed}</b><span>students assessed</span></span></div>
+          <div class="n-five" style={`width:${Math.sqrt(n(v.withinFive) / n(v.assessed)) * 100}%;height:${Math.sqrt(n(v.withinFive) / n(v.assessed)) * 100}%`}><span><b data-fig={fid('withinFive')}>{v.withinFive}</b><span>within 5 raw points of proficiency</span></span></div>
+          <div class="n-two" style={`width:${Math.sqrt(n(v.withinTwo) / n(v.assessed)) * 100}%;height:${Math.sqrt(n(v.withinTwo) / n(v.assessed)) * 100}%`}><span><b data-fig={fid('withinTwo')}>{v.withinTwo}</b><span>within 1 or 2</span></span></div>
+        </div>
+        <p class="small" style="margin-top:1rem">Areas drawn to scale. Each group sits inside the one before it: nested, not added together. Baseline: <span data-fig={fid('baselineAvg')}>{v.baselineAvg}</span>% average; <span data-fig={fid('proficient')}>{v.proficient}</span> of {v.assessed} proficient (<span data-fig={fid('proficientPct')}>{v.proficientPct}</span>%).</p>
+      </div>
+    )}
+
+    {id === 'e08' && (
+      <div aria-hidden="true">
+        <div class="hb">
+          {v.standards.map((s: any, i: number) => (
+            <div class="hb-row">
+              <span class="hb-label"><b>{s.label}</b><small>{s.skill} · {s.code}</small></span>
+              <span class="hb-track"><span class="hb-bar" style={`width:${w(s.pct)}`}></span></span>
+              <span class="hb-val" data-fig={fid(`standards.${i}.pct`)}>{s.pct}%</span>
+            </div>
+          ))}
+          <div class="hb-scale"><span></span><span class="ticks">{ticks.map((t) => <span>{t}</span>)}</span><span>%</span></div>
+        </div>
+        <p class="small" style="margin-top:1rem">The four-week plan: {v.plan.join(' · ')}.</p>
+      </div>
+    )}
+
+    {id === 'e09' && (
+      <div aria-hidden="true">
+        <div class="big-pair"><span class="numeral is-key" data-fig={fid('total')}>{v.total}</span><span class="to">minutes, weekly, one to one<br />with each of <span data-fig={fid('educators')}>{v.educators}</span> educators</span></div>
+        <div class="cycle">
+          {v.steps.map((s: any, i: number) => (
+            <div class={i === 1 ? 'rehearse' : ''}><span class="min"><span data-fig={fid(`steps.${i}.min`)}>{s.min}</span> min</span><b>{s.label}</b><span class="d">{s.what}</span></div>
+          ))}
+        </div>
+        <div class="cycle-scale"><span>0</span><span style="text-align:center">minutes, drawn to scale</span><span>30</span></div>
+      </div>
+    )}
+
+    {id === 'e10' && (
+      <div aria-hidden="true">
+        <div class="cb">
+          <div class="cb-axis">{[...ticks].reverse().map((t) => <span>{t}</span>)}</div>
+          <div class="cb-plot">
+            {v.writing.map((p: any, i: number) => (
+              <div class="cb-col"><span class={`cb-bar${i === 2 ? ' is-key' : ''}`} style={`height:${w(p.pct)}`}><span class="cb-v" data-fig={fid(`writing.${i}.pct`)}>{p.pct}%</span></span></div>
+            ))}
+          </div>
+          <div class="cb-x">{v.writing.map((p: any) => <span>{p.label}<small>writing</small></span>)}</div>
+        </div>
+        <p class="small" style="margin-top:1rem">Final interval: <span data-fig={fid('finalInterval')}>{v.finalInterval}</span> points. Multiple choice on November 6: <span data-fig={fid('mcNov6')}>{v.mcNov6}</span>%.</p>
+        <div style="margin-top:1.25rem">
+          <div class="units">{Array.from({ length: n(v.perfectTotal) }, (_, i) => <i class={i < n(v.perfectMissed) ? 'on' : ''}></i>)}</div>
+          <p class="small" style="margin-top:.6rem"><b data-fig={fid('perfectMissed')}>{v.perfectMissed}</b> of <b data-fig={fid('perfectTotal')}>{v.perfectTotal}</b> students with perfect multiple-choice scores missed full writing credit (filled squares).</p>
+        </div>
+      </div>
+    )}
+
+    {id === 'e11' && (
+      <div aria-hidden="true">
+        <div class="hb">
+          <div class="hb-row"><span class="hb-label"><b>All writing</b><small>average</small></span><span class="hb-track"><span class="hb-bar" style={`width:${w(v.writingAvg)}`}></span></span><span class="hb-val" data-fig={fid('writingAvg')}>{v.writingAvg}%</span></div>
+          {v.items.map((it: any, i: number) => (
+            <div class="hb-row"><span class="hb-label"><b>{it.label}</b><small>share of credit</small></span><span class="hb-track"><span class={`hb-bar${i === 1 ? ' is-key' : ''}`} style={`width:${w(it.pct)}`}></span></span><span class="hb-val" data-fig={fid(`items.${i}.pct`)}>{it.pct}%</span></div>
+          ))}
+          <div class="hb-scale"><span></span><span class="ticks">{ticks.map((t) => <span>{t}</span>)}</span><span>%</span></div>
+        </div>
+        <p class="small" style="margin-top:1rem"><span data-fig={fid('tests')}>{v.tests}</span> fully graded tests.</p>
+      </div>
+    )}
+
+    {id === 'e12' && (
+      <ol class="timeline" aria-hidden="true">
+        {v.milestones.map((m: any, i: number) => (
+          <li class={i === 0 ? 'is-key' : ''}><time data-fig={fid(`milestones.${i}.date`)}>{m.date}</time><b>{m.what}</b></li>
+        ))}
+      </ol>
+    )}
+  </div>
+
+  {all && (
+    <figcaption>
+      {caption && <p class="exhibit-cap">{ex.caption}</p>}
+      {ex.response && <p class="exhibit-cap"><b>What we did next:</b> {ex.response}</p>}
+      <div class="exhibit-notes">
+        <p class="limit">{ex.limit}</p>
+        <p class="src">{ex.source}</p>
+      </div>
+      <details class="datatable">
+        <summary>Data table</summary>
+        <div class="scroll-x">
+          <table>
+            <caption class="sr-only">{ex.title}: data</caption>
+            {id === 'e01' && <><thead><tr><th>Checkpoint</th><th class="n">Full credit</th><th class="n">Students</th></tr></thead><tbody>{[v.q4, v.q6].map((p: any) => <tr><td>{p.label}</td><td class="n">{p.pct}%</td><td class="n">{p.count} of {p.n}</td></tr>)}<tr><td>Change</td><td class="n">{v.change} pts</td><td class="n"></td></tr></tbody></>}
+            {(id === 'e02' || id === 'e03') && <><thead><tr><th>Checkpoint</th><th class="n">Average share of points</th><th class="n">n</th></tr></thead><tbody>{v.points.map((p: any) => <tr><td>{p.label}</td><td class="n">{p.pct ? `${p.pct}%` : 'Unavailable'}</td><td class="n">{p.n ?? 'Unavailable'}</td></tr>)}<tr><td>Change, Quiz 4 to Nov 6</td><td class="n">{v.change} pts</td><td></td></tr><tr><td>Final interval</td><td class="n">{v.finalInterval} pts</td><td></td></tr></tbody></>}
+            {id === 'e04' && <><thead><tr><th>Section</th><th class="n">Change (pts)</th><th class="n">Matched students</th></tr></thead><tbody>{[v.sectionA, v.sectionB].map((s: any) => <tr><td>{s.label}</td><td class="n">{s.change}</td><td class="n">{s.n}</td></tr>)}</tbody></>}
+            {id === 'e05' && <><thead><tr><th>Subject</th><th class="n">School</th><th class="n">Available peers</th></tr></thead><tbody>{v.subjects.map((s: any) => <tr><td>{s.label}</td><td class="n">{s.school}%</td><td class="n">{s.peers}%</td></tr>)}<tr><td>English against one peer school alone</td><td class="n">{v.englishVsOnePeer} pts</td><td></td></tr></tbody></>}
+            {id === 'e06' && <><thead><tr><th>Grade</th><th class="n">Pass rate</th><th class="n">Gap (pts)</th><th>Compared with</th></tr></thead><tbody>{v.grades.map((g: any) => <tr><td>{g.label}</td><td class="n">{g.rate}%</td><td class="n">{g.gap}</td><td>{g.peers}</td></tr>)}</tbody></>}
+            {id === 'e07' && <><thead><tr><th>Group (nested)</th><th class="n">Students</th></tr></thead><tbody><tr><td>Assessed</td><td class="n">{v.assessed}</td></tr><tr><td>Within five raw points of proficiency</td><td class="n">{v.withinFive}</td></tr><tr><td>Within one or two raw points</td><td class="n">{v.withinTwo}</td></tr><tr><td>Proficient at baseline</td><td class="n">{v.proficient} ({v.proficientPct}%)</td></tr><tr><td>Baseline average score</td><td class="n">{v.baselineAvg}%</td></tr></tbody></>}
+            {id === 'e08' && <><thead><tr><th>Grade</th><th>Skill</th><th>Standard</th><th class="n">Baseline</th></tr></thead><tbody>{v.standards.map((s: any) => <tr><td>{s.label}</td><td>{s.skill}</td><td>{s.code}</td><td class="n">{s.pct}%</td></tr>)}</tbody></>}
+            {id === 'e09' && <><thead><tr><th>Step</th><th class="n">Minutes</th><th>What happens</th></tr></thead><tbody>{v.steps.map((s: any) => <tr><td>{s.label}</td><td class="n">{s.min}</td><td>{s.what}</td></tr>)}<tr><td>Total, weekly, one to one</td><td class="n">{v.total}</td><td>{v.educators} English and History educators</td></tr></tbody></>}
+            {id === 'e10' && <><thead><tr><th>Measure</th><th class="n">Value</th></tr></thead><tbody>{v.writing.map((p: any) => <tr><td>Writing, {p.label}</td><td class="n">{p.pct}%</td></tr>)}<tr><td>Writing, final interval</td><td class="n">{v.finalInterval} pts</td></tr><tr><td>Multiple choice, Nov 6 review</td><td class="n">{v.mcNov6}%</td></tr><tr><td>Perfect multiple-choice scorers who missed full writing credit</td><td class="n">{v.perfectMissed} of {v.perfectTotal}</td></tr></tbody></>}
+            {id === 'e11' && <><thead><tr><th>Measure</th><th class="n">Share of credit</th></tr></thead><tbody><tr><td>Writing average ({v.tests} tests)</td><td class="n">{v.writingAvg}%</td></tr>{v.items.map((it: any) => <tr><td>{it.label}</td><td class="n">{it.pct}%</td></tr>)}</tbody></>}
+            {id === 'e12' && <><thead><tr><th>Date, 2026</th><th>Milestone</th></tr></thead><tbody>{v.milestones.map((m: any) => <tr><td>{m.date}</td><td>{m.what}</td></tr>)}</tbody></>}
+          </table>
+        </div>
+      </details>
+    </figcaption>
+  )}
+</figure>

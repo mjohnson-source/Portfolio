@@ -1,0 +1,81 @@
+---
+import Base from '../../layouts/Base.astro';
+import Visual from '../../components/Visual.astro';
+import ZetaChapter from '../../components/ZetaChapter.astro';
+import { published, mix, plain } from '../../lib/content';
+
+export async function getStaticPaths() {
+  const { published } = await import('../../lib/content');
+  const work = await published('work');
+  return work.map((entry, i) => ({ params: { slug: entry.id }, props: { entry, next: work[(i + 1) % work.length] } }));
+}
+const { entry, next } = Astro.props;
+const d = entry.data;
+void published;
+---
+<Base title={plain(d.title)} description={d.result} progress draft={d.draft}>
+  {d.custom ? (
+    <ZetaChapter entry={entry} next={next} />
+  ) : (
+    <>
+      <section class="cs-title g-midnight" aria-labelledby="cs-h">
+        <div class="wrap reveal">
+          <p class="label"><a href="/#work" style="text-decoration:none">Selected work</a> · Case study</p>
+          <h1 class="mix" id="cs-h" set:html={mix(d.title)} />
+          <p class="result">{d.result}</p>
+          <div class="meta">
+            <span>Where<b>{d.where}</b></span>
+            <span>When<b>{d.when}</b></span>
+            <span>My role<b>{d.role}</b></span>
+          </div>
+          <ul class="cap-tags" aria-label="Capabilities">{d.capabilities.map((c) => <li>{c}</li>)}</ul>
+        </div>
+      </section>
+
+      {d.steps && (
+        <section class="section g-cream" aria-label="Walkthrough">
+          <div class="wrap">
+            <div class="seq seq--inline">
+              <div class="seq-stage" aria-hidden="true" inert>
+                <div class="panel-host">
+                  {d.steps.map((st, i) => <div class="panel" data-only={String(i + 1)}><Visual visual={st.visual} /></div>)}
+                </div>
+              </div>
+              <ol class="seq-steps">
+                {d.steps.map((st, i) => (
+                  <li class="seq-step">
+                    <p class="label">{String(i + 1).padStart(2, '0')} · {st.kind}</p>
+                    <h2 class="h3">{st.heading}</h2>
+                    <p>{st.body}</p>
+                    <div class="inline-visual"><Visual visual={st.visual} /></div>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {(d.reflection || d.transfers) && (
+        <section class="section g-creme" aria-labelledby="refl-h">
+          <div class="wrap reflection">
+            <p class="label" id="refl-h">What I learned, and what transfers</p>
+            {d.reflection && <p class="lead">{d.reflection}</p>}
+            {d.transfers && <p style="margin-top:1.5rem">{d.transfers}</p>}
+          </div>
+        </section>
+      )}
+
+      {next && next.id !== entry.id && (
+        <section class="g-navy" aria-label="Next case study">
+          <div class="wrap">
+            <a class="next-study" href={`/work/${next.id}/`}>
+              <p class="label">Next case study</p>
+              <p class="h2 mix" set:html={mix(next.data.title) + ' <span class="accent" aria-hidden="true">→</span>'} />
+            </a>
+          </div>
+        </section>
+      )}
+    </>
+  )}
+</Base>

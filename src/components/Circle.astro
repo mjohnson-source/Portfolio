@@ -1,0 +1,28 @@
+---
+/** The widening circle: one ring per stage, drawn from circle.yaml. */
+import { getCollection } from 'astro:content';
+const { offset = 0 } = Astro.props as { offset?: number };
+const rings = (await getCollection('circle')).sort((a, b) => a.data.ring - b.data.ring);
+const size = 600, c = size / 2, rMin = 30, rMax = 282;
+const r = (i: number) => rMin + ((rMax - rMin) * i) / Math.max(1, rings.length - 1);
+---
+<div class="circle-fig">
+  <svg viewBox={`0 0 ${size} ${size}`} aria-hidden="true" focusable="false">
+    {[...rings].reverse().map((ring) => {
+      const i = ring.data.ring - 1;
+      const rad = r(i);
+      const a = -Math.PI / 2 + 0.38;
+      const lx = c + rad * Math.cos(a), ly = c + rad * Math.sin(a);
+      return (
+        <g class={`ring${ring.data.open ? ' is-open' : ''}`} data-from={String(ring.data.ring + offset)}>
+          {!ring.data.open && <circle class="fill" cx={c} cy={c} r={rad} />}
+          <circle cx={c} cy={c} r={rad} />
+          <rect x={lx - 11} y={ly - 11} width="22" height="22" fill="var(--bg)" />
+          <text x={lx} y={ly + 4.5} text-anchor="middle">{ring.data.ring}</text>
+        </g>
+      );
+    })}
+    <circle cx={c} cy={c} r="5" fill="var(--cream)" />
+  </svg>
+  <div class="circle-legend"><span>1 · one student at a time</span><span>7 · what comes next</span></div>
+</div>

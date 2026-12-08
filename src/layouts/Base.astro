@@ -1,0 +1,159 @@
+---
+import '../styles/global.css';
+import { published, site as getSite, plain, updatedLabel, SHOW_DRAFTS } from '../lib/content';
+
+interface Props {
+  title?: string;
+  description?: string;
+  ground?: 'g-cream' | 'g-midnight';
+  progress?: boolean;
+  personSchema?: boolean;
+  noindex?: boolean;
+  draft?: boolean;
+}
+const { title, description, ground = 'g-cream', progress = false, personSchema = false, noindex = false, draft = false } = Astro.props;
+const s = await getSite();
+const pageTitle = title ? `${title} · ${s.name}` : `${s.name} · ${s.headline.split('|')[0].trim()} in youth development, child welfare and education`;
+const desc = description ?? s.description;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const ogImage = new URL('/og.png', Astro.site).href;
+const isHome = Astro.url.pathname === '/';
+const home = isHome ? '' : '/';
+
+// The jump menu: every section, study, role and download.
+const work = await published('work');
+const roles = await published('roles');
+const jump = [
+  { t: 'Home', k: 'Page', href: '/' },
+  { t: 'Proof at a glance', k: 'Section', href: `${home}#proof` },
+  { t: 'My story and the widening circle', k: 'Section', href: `${home}#story` },
+  { t: 'Selected work', k: 'Section', href: `${home}#work` },
+  { t: 'Experience', k: 'Section', href: `${home}#experience` },
+  { t: 'How I lead', k: 'Section', href: `${home}#lead` },
+  { t: 'Expertise', k: 'Section', href: `${home}#expertise` },
+  { t: 'Credentials', k: 'Section', href: `${home}#credentials` },
+  { t: 'Writing: The Lead Learner Letter', k: 'Section', href: '/writing/' },
+  { t: 'In their words', k: 'Section', href: `${home}#words` },
+  { t: 'Get in touch', k: 'Section', href: `${home}#contact` },
+  ...work.map((w) => ({ t: plain(w.data.title), k: 'Case study', href: `/work/${w.id}/`, extra: w.data.where + ' ' + w.data.capabilities.join(' ') })),
+  ...(work.some((w) => w.id === 'the-architecture-of-improvement') ? [{ t: 'Evidence and method', k: 'Reference', href: '/work/the-architecture-of-improvement/evidence/' }] : []),
+  ...roles.map((r) => ({ t: `${r.data.positions[0].title}, ${r.data.org}`, k: 'Role', href: `${home}#role-${r.id}`, extra: r.data.positions.map((p) => p.title).join(' ') })),
+  { t: 'Résumé', k: 'Page', href: '/resume/' },
+  { t: 'Download the résumé (PDF)', k: 'PDF', href: '/morris-johnson-resume.pdf' },
+];
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{pageTitle}</title>
+  <meta name="description" content={desc} />
+  <link rel="canonical" href={canonical} />
+  {(noindex || draft) && <meta name="robots" content="noindex" />}
+  <meta name="theme-color" content="#0A1730" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin />
+  <meta property="og:type" content={personSchema ? 'profile' : 'website'} />
+  <meta property="og:site_name" content={s.name} />
+  <meta property="og:title" content={title ?? s.name} />
+  <meta property="og:description" content={desc} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content={`${s.name}: ${s.positioningSupport}`} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script is:inline>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('brief'))document.documentElement.setAttribute('data-brief','')}catch(e){}</script>
+  {personSchema && (
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'Person',
+      name: s.name,
+      jobTitle: s.headline.split('|')[0].trim(),
+      description: `${s.positioning} ${s.positioningSupport}`,
+      url: new URL('/', Astro.site).href,
+      sameAs: [s.linkedin],
+      address: { '@type': 'PostalAddress', addressRegion: 'MD', addressCountry: 'US' },
+      alumniOf: [
+        { '@type': 'CollegeOrUniversity', name: 'Notre Dame of Maryland University' },
+        { '@type': 'CollegeOrUniversity', name: 'Goucher College' },
+        { '@type': 'CollegeOrUniversity', name: 'Teachers College, Columbia University' },
+      ],
+      knowsAbout: s.strengths,
+    })} />
+  )}
+</head>
+<body class={ground}>
+  <a class="skip" href="#main">Skip to content</a>
+  {(draft || SHOW_DRAFTS) && <div class="draft-banner" role="note">{draft ? 'Draft: this page is left out of the published site until Morris signs off.' : 'Private preview: draft pages are included.'}</div>}
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="/" aria-label={`${s.name}, home`}>Morris <i>Johnson</i></a>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li><a href={`${home}#work`}>Work</a></li>
+          <li><a href={`${home}#experience`}>Experience</a></li>
+          <li><a href={`${home}#lead`}>How I lead</a></li>
+          <li><a href="/writing/" aria-current={Astro.url.pathname.startsWith('/writing') ? 'page' : undefined}>Writing</a></li>
+          <li><a href={`${home}#contact`}>Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <button class="kbd-btn" type="button" data-palette-open hidden aria-label="Jump to anything (Control or Command K)">Jump <span aria-hidden="true">⌘K</span></button>
+        <a class="btn resume-btn" href="/resume/" aria-current={Astro.url.pathname.startsWith('/resume') ? 'page' : undefined}>Résumé</a>
+        <button class="menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="menu">Menu</button>
+      </div>
+    </div>
+  </header>
+  {progress && <div class="progress" aria-hidden="true"></div>}
+
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu">
+    <button class="btn menu-close" type="button" data-menu-close>Close</button>
+    <nav aria-label="Menu">
+      <ul>
+        <li><a class="big" href={`${home}#work`}>Selected <em>work</em></a></li>
+        <li><a class="big" href={`${home}#experience`}>Experience</a></li>
+        <li><a class="big" href={`${home}#lead`}>How I lead</a></li>
+        <li><a class="big" href="/writing/">Writing</a></li>
+        <li><a class="big" href={`${home}#contact`}>Contact</a></li>
+        <li><a class="big" href="/resume/">Résumé</a></li>
+      </ul>
+    </nav>
+    <div class="menu-foot">
+      <a class="btn" href="/morris-johnson-resume.pdf">Résumé PDF</a>
+      <a class="btn" href={s.linkedin} rel="me noopener">LinkedIn</a>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+    <slot />
+  </main>
+
+  <footer class="site-footer g-midnight">
+    <div class="wrap">
+      <p>© {new Date().getFullYear()} {s.name}. No trackers, no cookies.</p>
+      <p class="muted">Last updated <time>{updatedLabel()}</time></p>
+      <p><a href={s.linkedin} rel="me noopener">LinkedIn</a> · <a href="/resume/">Résumé</a> · <a href="/writing/">Writing</a></p>
+    </div>
+  </footer>
+
+  <dialog class="palette" id="palette" aria-label="Jump to">
+    <input type="text" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list" placeholder="Jump to a section, role or study…" autocomplete="off" spellcheck="false" />
+    <ul id="palette-list" role="listbox">
+      {jump.map((j, i) => (
+        <li data-search={`${j.t} ${j.k} ${'extra' in j ? j.extra : ''}`.toLowerCase()}>
+          <a id={`pj-${i}`} role="option" href={j.href} aria-selected="false"><span class="t">{j.t}</span><span class="k">{j.k}</span></a>
+        </li>
+      ))}
+    </ul>
+    <p class="none" hidden>Nothing by that name. Try "foster", "Brilla" or "résumé".</p>
+    <div class="foot" aria-hidden="true"><span>↑↓ move</span><span>↵ open</span><span>esc close</span></div>
+  </dialog>
+  <div class="sr-only" aria-live="polite" id="brief-status"></div>
+  <script>import '../scripts/site.ts';</script>
+</body>
+</html>

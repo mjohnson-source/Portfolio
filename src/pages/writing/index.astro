@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import { published, monthYear } from '../../lib/content';
+const issues = (await published('writing')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+---
+<Base title="The Lead Learner Letter" description="A monthly letter on leadership and school culture by Morris Johnson.">
+  <section class="section g-cream">
+    <div class="wrap">
+      <p class="label">Writing</p>
+      <h1 class="h1 mix" style="max-width:12ch">The Lead Learner <em>Letter</em></h1>
+      <p class="lead muted" style="margin-top:1.5rem;max-width:44ch">Lead with clarity. Learn with humility. Build for becoming. A monthly letter on leadership and school culture.</p>
+      <ol class="issues" style="margin-top:4rem">
+        {issues.map((w) => <li class="issue"><a href={`/writing/${w.id}/`}><span class="label" style="margin:0">{monthYear(w.data.date)}</span><span><h2 class="serif" style="font-size:clamp(2rem,1.5rem + 2vw,3.25rem);letter-spacing:-.02em;line-height:1">{w.data.title}</h2><p>{w.data.dek}</p></span></a></li>)}
+      </ol>
+    </div>
+  </section>
+</Base>

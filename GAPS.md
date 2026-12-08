@@ -24,4 +24,14 @@ Open items the site needs from Morris. Each is asked in Stage 1, one at a time. 
 | 18 | Glossary wording for school terms (IEP, Committee on Special Education, MAP Growth, Title I, ELA, co-teaching, principal in residence, spiral quiz, pass rate, full credit, standards codes) | Plain language for readers outside schools | Approved, see FACTS.md. Zeta terms in Stage 6 |
 | 19 | Zeta checklist: permission to publish and its form; naming peer schools; source title with a surname; Math and Science in exhibit 05; naming the school; a Zeta figure on the home page; featured study; Quiz 4 date, November sample sizes, whether tutoring ran | Zeta chapter stays a draft until settled | All ten settled, see FACTS.md |
 | 20 | Positioning sentence: three drafts to choose from | Opening, titles, descriptions | Chosen: A + B + C combined, see FACTS.md |
-| 21 | Domain and hosting | Stage 8 | Custom domain wanted; Morris to choose and register before Stage 8. Hosting: Netlify recommended |
+| 21 | Domain and hosting | Round 3 | **Registered: morrisajohnson.com** (2026-12-08). Netlify free plan. To do at launch: connect DNS, HTTPS, redirect mjohnson.netlify.app |
+
+## Round 2 (2026-12-08)
+
+| # | Item | Owner | Status |
+|---|---|---|---|
+| 22 | Headshot and photographs | Morris | Not yet sent. Designed alternatives in place; headshot slot is beside the name in the opening |
+| 23 | Brilla network size (schools, students or leaders) for ring 6 of the widening circle | Morris | Optional; ring shows no figure until given |
+| 24 | Drafted wording to confirm | Morris | See REVIEW-ROUND-2.md |
+| 25 | evidence-check.md sign-off | Morris | Required before the Zeta chapter goes live |
+| 26 | More Lead Learner Letter issues | Morris | Welcome any time; one Markdown file each |

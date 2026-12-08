@@ -1,0 +1,11 @@
+- { id: iep, term: "IEP", plain: "an individualized education plan: the legal plan setting out a student's special education services" }
+- { id: cse, term: "Committee on Special Education", plain: "the New York City body that approves special education plans and services" }
+- { id: map, term: "MAP Growth", plain: "a national reading and math test given several times a year to track progress" }
+- { id: title1, term: "Title I", plain: "federal funding for schools serving many low-income families" }
+- { id: ela, term: "ELA", plain: "English language arts (reading and writing)" }
+- { id: coteach, term: "Co-teaching", plain: "two teachers, one general and one special education, sharing a class" }
+- { id: pir, term: "Principal in residence", plain: "a principal-in-training role, leading alongside a sitting principal" }
+- { id: mtss, term: "MTSS / RTI", plain: "a schoolwide system for spotting students who need extra help and matching them to it" }
+- { id: tiers, term: "Tier two and three supports", plain: "small-group and one-on-one help beyond regular class teaching" }
+- { id: advisory, term: "Advisory", plain: "small groups where one staff member meets the same students regularly for check-ins and support" }
+- { id: rsp, term: "Related service providers", plain: "specialists such as speech, occupational and counseling therapists" }

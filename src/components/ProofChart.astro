@@ -1,0 +1,40 @@
+---
+/** Small data graphics for "Proof at a glance", generated from results.yaml. */
+import type { CollectionEntry } from 'astro:content';
+interface Props { chart: CollectionEntry<'results'>['data']['chart']; focus?: boolean }
+const { chart, focus = false } = Astro.props;
+const pct = (v: number, max = 100) => `${(v / max) * 100}%`;
+---
+{chart.type === 'reduction' && (
+  <figure class="pc" data-draw>
+    <div class="pc-split" role="img" aria-label={`Of the previous year's major incidents, ${chart.percent}% fewer occurred; ${100 - chart.percent}% remained.`}>
+      <span style={`width:${chart.percent}%; background:var(--accent); color:var(--bg)`}>−{chart.percent}%</span>
+      <span style={`width:${100 - chart.percent}%; background:var(--rule); color:var(--ink)`}>{100 - chart.percent}%</span>
+    </div>
+    <figcaption>{chart.caption}: the full bar is the year before</figcaption>
+  </figure>
+)}
+{chart.type === 'span' && (
+  <figure class="pc" data-draw>
+    <div class="pc-span" aria-hidden="true"><span>{chart.from}</span><span class="line"></span><span>{chart.to}</span></div>
+    <figcaption>{chart.caption}</figcaption>
+  </figure>
+)}
+{chart.type === 'before-after' && (
+  <figure class="pc" data-draw>
+    <div role="img" aria-label={`${chart.beforeText} students in ${chart.beforeLabel}; ${chart.afterText} in ${chart.afterLabel}.`} class="pc">
+      <div class="pc-row"><span>{chart.beforeLabel}</span><span class="pc-track"><span class="pc-bar" style={`width:${pct(chart.before, chart.max)}`}></span></span><span class="pc-val">{chart.beforeText}</span></div>
+      <div class="pc-row"><span>{chart.afterLabel}</span><span class="pc-track"><span class={`pc-bar${focus ? ' is-key' : ''}`} style={`width:${pct(chart.after, chart.max)}`}></span></span><span class="pc-val">{chart.afterText}</span></div>
+    </div>
+    <figcaption>Students taking part, bars from zero</figcaption>
+  </figure>
+)}
+{chart.type === 'share-pair' && (
+  <figure class="pc" data-draw>
+    <div role="img" aria-label={`${chart.before}% on ${chart.beforeLabel}, ${chart.beforeN} students; ${chart.after}% on ${chart.afterLabel}, ${chart.afterN} students.`} class="pc">
+      <div class="pc-row"><span>{chart.beforeLabel}</span><span class="pc-track"><span class="pc-bar" style={`width:${chart.before}%`}></span></span><span class="pc-val">{chart.before.toFixed(1)}%</span></div>
+      <div class="pc-row"><span>{chart.afterLabel}</span><span class="pc-track"><span class={`pc-bar${focus ? ' is-key' : ''}`} style={`width:${chart.after}%`}></span></span><span class="pc-val">{chart.after.toFixed(1)}%</span></div>
+    </div>
+    <figcaption>{chart.beforeN} → {chart.afterN} students · scale 0–100%</figcaption>
+  </figure>
+)}

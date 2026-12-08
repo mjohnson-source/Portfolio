@@ -1,0 +1,57 @@
+---
+/** The résumé: still, typographic, on cream, and the source of the PDF. No phone number, ever. */
+import Base from '../layouts/Base.astro';
+import Email from '../components/Email.astro';
+import { published, site as getSite, range } from '../lib/content';
+const s = await getSite();
+const roles = await published('roles');
+const main = roles.filter((r) => r.data.resumeGroup === 'main');
+const earlier = roles.filter((r) => r.data.resumeGroup === 'earlier');
+const credentials = await published('credentials');
+const edu = credentials.filter((c) => c.data.kind === 'Education');
+const training = credentials.filter((c) => c.data.kind !== 'Education');
+---
+<Base title="Résumé" description={`Résumé of ${s.name}: ${s.headline}.`}>
+  <div class="g-cream">
+    <article class="wrap resume" aria-labelledby="r-name">
+      <header class="r-head">
+        <h1 class="r-name" id="r-name">{s.name}</h1>
+        <p class="r-headline">{s.headline}</p>
+        <p class="r-contact">
+          <span>Baltimore metropolitan area</span>
+          <Email email={s.email} class="" />
+          <a href={s.linkedin}>{s.linkedin.replace('https://www.', '')}</a>
+          <span>{new URL('/', Astro.site).host}</span>
+        </p>
+        <div class="r-actions no-print">
+          <a class="btn btn--primary" href="/morris-johnson-resume.pdf">Download PDF <span class="arrow" aria-hidden="true">↓</span></a>
+        </div>
+      </header>
+
+      <section aria-labelledby="r-sum"><h2 id="r-sum">Summary</h2><p>{s.resumeSummary}</p></section>
+      <section aria-labelledby="r-str"><h2 id="r-str">Core strengths</h2><p class="r-strengths">{s.strengths.join(' | ')}</p></section>
+
+      <section aria-labelledby="r-exp">
+        <h2 id="r-exp">Professional experience</h2>
+        <div>
+          {main.map((r) => (
+            <div class="r-job">
+              <h3>{r.data.positions.map((p) => p.title).join(' · ')} <span class="r-org">— {r.data.org}{r.data.orgNote ? ` (${r.data.orgNote})` : ''}</span></h3>
+              <p class="r-dates">{r.data.positions.map((p) => range(p.start, p.end, true)).join(' · ')}</p>
+              {r.data.resume.length > 0 && <ul>{r.data.resume.map((b) => <li>{b}</li>)}</ul>}
+            </div>
+          ))}
+          {earlier.length > 0 && (
+            <div class="r-job">
+              <h3>Earlier teaching</h3>
+              <p style="margin-top:.25rem">{earlier.map((r) => `${r.data.positions[0].title}, ${r.data.org}${r.data.location ? `, ${r.data.location.replace(', Maryland', '')}` : ''} (${r.data.positions[0].start}–${r.data.positions[0].end})`).join('; ')}.</p>
+            </div>
+          )}
+        </div>
+      </section>
+
+      <section aria-labelledby="r-edu"><h2 id="r-edu">Education</h2><ul>{edu.map((c) => <li>{c.data.what} — {c.data.where}, {c.data.year}</li>)}</ul></section>
+      <section aria-labelledby="r-tr"><h2 id="r-tr">Training</h2><ul>{training.map((c) => <li>{c.data.what}{c.data.where ? ` — ${c.data.where}` : ''}</li>)}</ul></section>
+    </article>
+  </div>
+</Base>

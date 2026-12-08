@@ -220,5 +220,5 @@ Zeta terms (spiral quiz, pass rate, full credit, standards codes) are settled in
 
 ## Domain and hosting (2026-12-08)
 
-- Morris wants a custom domain. Which one is open: Morris checks availability at a registrar and registers it before Stage 8 (launch). Candidates suggested: morrisjohnson.com, morrisajohnson.com, morrisjohnson.org, morrisjohnsonleads.com.
-- Hosting: Netlify free plan recommended (current site's host; supports the contact form without a server). To confirm with the domain.
+- Registered by Morris on 2026-12-08: **morrisajohnson.com**. Set as the canonical address in the build.
+- Hosting: Netlify free plan. No contact form at launch.

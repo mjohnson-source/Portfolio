@@ -1,0 +1,10 @@
+---
+/** The email address, kept out of the HTML so harvesters can't read it. */
+interface Props { email: string; class?: string; label?: string }
+const { email, class: cls = 'btn btn--primary', label } = Astro.props;
+const [u, d] = email.split('@');
+---
+<a class={cls} data-email={`${u}|${d}`} href="#contact">
+  {label ? <span>{label}</span> : <span data-email-text>{u} [at] {d.replace('.', ' [dot] ')}</span>}
+  <span class="arrow" aria-hidden="true">→</span>
+</a>

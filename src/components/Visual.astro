@@ -1,0 +1,42 @@
+---
+/** Typographic and diagram visuals for case study walkthroughs (no photographs needed). */
+import type { CollectionEntry } from 'astro:content';
+type Step = NonNullable<CollectionEntry<'work'>['data']['steps']>[number];
+interface Props { visual: Step['visual'] }
+const { visual: v } = Astro.props;
+---
+<div class="dgm">
+  {v.type === 'figures' && (
+    <div class="dgm-row">
+      {v.items.map((it) => (
+        <div class="dgm-card"><div class={`dgm-big${it.key ? ' is-key' : ''}`}>{it.big}</div><p class="dgm-cap">{it.cap}</p></div>
+      ))}
+    </div>
+  )}
+  {v.type === 'list' && (
+    <div class="dgm-card">
+      {v.title && <p class="label">{v.title}</p>}
+      <ul class="dgm-list">
+        {v.items.map((it) => <li><span class="k">{it.k}</span><span><b>{it.b}</b>{it.d && <span class="d">{it.d}</span>}</span></li>)}
+      </ul>
+    </div>
+  )}
+  {v.type === 'split' && (
+    <div class="dgm-card" data-draw>
+      <p class="label">{v.title}</p>
+      <div class="pc-split" style="height:3.5rem">
+        {v.parts.map((p) => <span style={`width:${p.pct}%; ${p.key ? 'background:var(--accent);color:var(--bg)' : 'background:var(--rule);color:var(--ink)'}`}>{p.pct}%</span>)}
+      </div>
+      <ul class="dgm-list" style="margin-top:1rem">
+        {v.parts.map((p) => <li><span class="k">{p.pct}%</span><span><b>{p.label}</b></span></li>)}
+      </ul>
+      {v.note && <p class="dgm-cap">{v.note}</p>}
+    </div>
+  )}
+  {v.type === 'quote' && (
+    <div class="dgm-card">
+      <p class="serif" style="font-size:clamp(1.75rem,1.2rem + 2vw,2.75rem);line-height:1.1;letter-spacing:-.02em;margin:0;max-width:20ch">{v.text}</p>
+      <p class="dgm-cap">{v.cap}</p>
+    </div>
+  )}
+</div>

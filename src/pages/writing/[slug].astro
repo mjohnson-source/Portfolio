@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import { render } from 'astro:content';
+import { monthYear } from '../../lib/content';
+export async function getStaticPaths() {
+  const { published } = await import('../../lib/content');
+  return (await published('writing')).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+<Base title={`${entry.data.title} · ${entry.data.series}`} description={entry.data.dek} progress draft={entry.data.draft}>
+  <article>
+    <header class="cs-title g-midnight" style="min-height:70svh">
+      <div class="wrap reveal">
+        <p class="label"><a href="/writing/" style="text-decoration:none">{entry.data.series}</a> · {monthYear(entry.data.date)}</p>
+        <h1 class="serif" style="font-weight:400;letter-spacing:-.035em">{entry.data.title}</h1>
+        <p class="result muted">{entry.data.dek}</p>
+      </div>
+    </header>
+    <div class="section g-cream">
+      <div class="wrap"><div class="prose" style="max-width:42rem"><Content /></div></div>
+    </div>
+  </article>
+</Base>

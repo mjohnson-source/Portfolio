@@ -1,0 +1,169 @@
+---
+/**
+ * The Architecture of Improvement: the evidence chapter, built to EVIDENCE-ZETA.
+ * Order: title, introduction, timeline, sequence one (what changed),
+ * benchmarking, sequence two (how the work was built), diagnostic rigour,
+ * what transfers, then Evidence and method and the next study.
+ */
+import Exhibit from './Exhibit.astro';
+import { zeta } from '../lib/zeta';
+import { mix } from '../lib/content';
+const { entry, next } = Astro.props as any;
+const ch = zeta.chapter;
+const seqOne = [
+  { id: 'e01', h: 'Writing first', t: "Writing is the strongest claim here, because it asks students to produce their own reasoning rather than recognize an answer. Between Quiz 4 and Quiz 6, the share of eighth graders earning full credit on the written response rose by 13.9 percentage points." },
+  { id: 'e02', h: 'The largest change, and not a straight line', t: "Sixth-grade multiple choice moved most across four checkpoints. It dipped at Quiz 6 before the November 6 review, and the dip stays in the picture. This is a short-cycle result, not a year of growth." },
+  { id: 'e03', h: 'Three checkpoints, and one gap', t: "Eighth-grade written-response averages rose at each checkpoint we have. There is no writing score for Quiz 5, so the chart shows a gap rather than a line drawn through it." },
+  { id: 'e04', h: 'Then the harder look', t: "Class averages can hide who moved. Matching the same students from Quiz 6 to the November 6 review showed one section up 18.5 points and another down 8.6. Both are shown at the same weight, because the decline told us where to look next." },
+] as const;
+const seqTwo = [
+  { id: 'e07', h: 'From 309 students to the ones closest', t: "The September 28 midterm covered 309 students. By October 6 the report-out had named the groups nearest to proficiency, and tutoring was scheduled to begin on October 26." },
+  { id: 'e08', h: 'One skill per grade', t: "Instead of reteaching everything, each grade got one priority standard, chosen from the baseline, and a four-week plan: reteach it in class, tutor targeted groups, and check independent work every week." },
+  { id: 'e09', h: 'A routine for the adults', t: "Plans only change teaching through the people who teach. Each of the 11 English and History educators had a 30-minute one-to-one session every week, built the same way each time." },
+] as const;
+---
+<section class="cs-title g-midnight" aria-labelledby="z-h">
+  <div class="wrap reveal">
+    <p class="label"><a href="/#work" style="text-decoration:none">Selected work</a> · Evidence chapter · {entry.data.when}</p>
+    <h1 class="mix" id="z-h" set:html={mix(entry.data.title)} />
+    <p class="result">{ch.subtitle}</p>
+    <div class="meta">
+      {ch.scope.map((s) => <span>{s.what}<b class="serif" style="font-size:2.5rem;line-height:1;letter-spacing:-.03em">{s.n}</b></span>)}
+    </div>
+    <ul class="cap-tags" aria-label="Capabilities">{entry.data.capabilities.map((c: string) => <li>{c}</li>)}</ul>
+  </div>
+</section>
+
+<section class="section g-cream" aria-labelledby="intro-h">
+  <div class="wrap">
+    <div class="grid">
+      <div style="grid-column:1/-1;max-width:44rem">
+        <p class="label" id="intro-h">Introduction · {ch.school}, {ch.tenure}</p>
+        <div class="narrative">{ch.intro.map((p) => <p>{p}</p>)}</div>
+        <p class="small muted">In plain terms for readers outside schools: this is program evaluation, staff coaching and continuous improvement.</p>
+      </div>
+    </div>
+    {entry.data.draft && (
+      <aside class="no-print" style="margin-top:3rem;border:1px dashed var(--accent);padding:1.5rem" aria-label="For Morris to approve">
+        <p class="label accent">For Morris to approve · not shown on the published page</p>
+        <p class="small">Two wording changes to your introduction, both from the Stage 1 checklist. Nothing else is changed.</p>
+        <div class="ba small">
+          <div><p class="label">Before (paragraph 2)</p><p>…Assistant Principal of Humanities at <del>Zeta South Bronx Middle School</del>, I led…</p><p class="label">Before (paragraph 5)</p><p><del>Zeta</del> is one chapter… network leadership at <del>Brilla Public Charter Schools</del>.</p></div>
+          <div><p class="label">After</p><p>…Assistant Principal of Humanities at <ins>a South Bronx charter middle school</ins>, I led…</p><p class="label">After</p><p><ins>This school</ins> is one chapter… network leadership at <ins>Brilla Charter Schools</ins>.</p></div>
+        </div>
+      </aside>
+    )}
+  </div>
+</section>
+
+<section class="section g-cream" aria-labelledby="tl-h" style="padding-top:0">
+  <div class="wrap">
+    <p class="label" id="tl-h">The timeline</p>
+    <Exhibit id="e12" heading="h2" />
+  </div>
+</section>
+
+<section class="section g-cream" aria-labelledby="s1-h" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">Sequence one · what changed</p>
+      <h2 class="h2 mix" id="s1-h">A demanding outcome moved, and I report it <em>straight</em>.</h2>
+    </div>
+    <div class="seq seq--inline seq--zeta">
+      <div class="seq-stage" aria-hidden="true" inert>
+        <div class="panel-host">
+          {seqOne.map((st, i) => <div class="panel" data-only={String(i + 1)}><p class="label">Exhibit {zeta.exhibits[st.id].no} · {zeta.exhibits[st.id].title}</p><Exhibit id={st.id} part="chart" /></div>)}
+        </div>
+      </div>
+      <ol class="seq-steps">
+        {seqOne.map((st, i) => (
+          <li class="seq-step">
+            <p class="label">Step {i + 1} of {seqOne.length}</p>
+            <h3>{st.h}</h3>
+            <p>{st.t}</p>
+            <Exhibit id={st.id} heading="h4" />
+          </li>
+        ))}
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section g-creme" aria-labelledby="bm-h">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">Benchmarking against available peers</p>
+      <h2 class="h2 mix" id="bm-h">The advantage was real, and it was not <em>uniform</em>.</h2>
+      <p>A local benchmark from one reported week, not a ranking. All three subjects at the school are shown, including the one that trailed.</p>
+    </div>
+    <div class="pair">
+      <Exhibit id="e05" />
+      <Exhibit id="e06" />
+    </div>
+  </div>
+</section>
+
+<section class="section g-cream" aria-labelledby="s2-h">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">Sequence two · how the work was built</p>
+      <h2 class="h2 mix" id="s2-h">From evidence to a plan, and a plan to a <em>routine</em>.</h2>
+      <p>The plan and the routine show scale and design. Neither has a measured effect, and they are not presented as having one.</p>
+    </div>
+    <div class="seq seq--inline seq--zeta">
+      <div class="seq-stage" aria-hidden="true" inert>
+        <div class="panel-host">
+          {seqTwo.map((st, i) => <div class="panel" data-only={String(i + 1)}><p class="label">Exhibit {zeta.exhibits[st.id].no} · {zeta.exhibits[st.id].title}</p><Exhibit id={st.id} part="chart" /></div>)}
+        </div>
+      </div>
+      <ol class="seq-steps">
+        {seqTwo.map((st, i) => (
+          <li class="seq-step">
+            <p class="label">Step {i + 1} of {seqTwo.length}</p>
+            <h3>{st.h}</h3>
+            <p>{st.t}</p>
+            <Exhibit id={st.id} heading="h4" />
+          </li>
+        ))}
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section g-creme" aria-labelledby="dx-h">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">Diagnostic rigour</p>
+      <h2 class="h2 mix" id="dx-h">I look hardest at what <em>isn't</em> working.</h2>
+      <p>Two places where the evidence told us what to fix next.</p>
+    </div>
+    <div class="pair">
+      <Exhibit id="e10" />
+      <Exhibit id="e11" />
+    </div>
+  </div>
+</section>
+
+<section class="section g-navy" aria-labelledby="tr-h">
+  <div class="wrap reflection">
+    <p class="label" id="tr-h">What transfers</p>
+    <p class="lead">Read the evidence precisely, including where it went the wrong way. Name one group and one skill to serve first. Then give the adults one routine they can repeat every week.</p>
+    <p style="margin-top:1.5rem">Outside schools, this is program evaluation, staff coaching and continuous improvement. A youth program, a family services agency or a foundation's grantees face the same choices: which measure to trust, where to put scarce help first, and how to make improvement something staff do each week rather than once.</p>
+    <p class="small muted" style="margin-top:2rem">These are short-cycle results observed during my leadership tenure, achieved by a team, not a causal estimate of my impact.</p>
+    <p style="margin-top:2rem;display:flex;flex-wrap:wrap;gap:.75rem">
+      <a class="btn btn--primary" href={`/work/${entry.id}/evidence/`}>Evidence and method <span class="arrow" aria-hidden="true">→</span></a>
+      <a class="btn" href={`/${entry.id}-exhibits.pdf`}>All exhibits (PDF)</a>
+    </p>
+  </div>
+</section>
+
+{next && next.id !== entry.id && (
+  <section class="g-midnight" aria-label="Next case study">
+    <div class="wrap">
+      <a class="next-study" href={`/work/${next.id}/`}>
+        <p class="label">Next case study</p>
+        <p class="h2 mix" set:html={mix(next.data.title) + ' <span class="accent" aria-hidden="true">→</span>'} />
+      </a>
+    </div>
+  </section>
+)}

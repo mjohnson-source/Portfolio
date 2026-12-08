@@ -1,0 +1,44 @@
+---
+/** Print source for the downloadable exhibits PDF. Built only when the chapter is published. */
+import '../../styles/global.css';
+import Exhibit from '../../components/Exhibit.astro';
+import { zeta, type ExhibitId } from '../../lib/zeta';
+export async function getStaticPaths() {
+  const { published } = await import('../../lib/content');
+  const work = await published('work');
+  return work.some((w) => w.id === 'the-architecture-of-improvement') ? [{ params: { slug: 'the-architecture-of-improvement-exhibits' } }] : [];
+}
+const groups = zeta.method.pdfGroups;
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" /><meta name="robots" content="noindex" /><title>The Architecture of Improvement: exhibits · Morris Johnson</title>
+<style>
+  @page { size: letter; margin: .6in; }
+  body { font-size: 11pt; }
+  .pg { break-after: page; }
+  .pg:last-child { break-after: auto; }
+  .exhibit { break-inside: avoid; margin-top: 28pt !important; }
+  .cb-axis, .cb-plot { height: 150pt; }
+  .datatable summary { display: none; }
+  .wrap { padding: 0; max-width: none; }
+  h1 { font-family: var(--serif); font-weight: 400; font-size: 40pt; letter-spacing: -.03em; }
+</style></head>
+<body class="g-cream">
+  <div class="wrap">
+    <section class="pg">
+      <p class="label">Morris Johnson · Evidence chapter · {zeta.chapter.tenure}</p>
+      <h1>{zeta.chapter.title}</h1>
+      <p class="lead">{zeta.chapter.subtitle}</p>
+      <p class="small">{zeta.chapter.school[0].toUpperCase() + zeta.chapter.school.slice(1)}. {zeta.chapter.scope.map((s) => `${s.n} ${s.what}`).join(' · ')}.</p>
+      <p class="small">Every figure is shown exactly as recorded, with its measure, sample size, dates, limit and source. These are short-cycle results observed during my leadership tenure, not a causal estimate of my impact. Aggregate data only.</p>
+      <p class="small">{zeta.method.fiftyOneOne}</p>
+    </section>
+    {groups.map((g) => (
+      <section class="pg">
+        <p class="label">Exhibits</p>
+        <h2 class="h3">{g.title}</h2>
+        {g.exhibits.map((id) => <Exhibit id={id as ExhibitId} />)}
+      </section>
+    ))}
+  </div>
+</body></html>

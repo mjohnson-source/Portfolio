@@ -1,0 +1,581 @@
+{
+  "_readme": "Every Zeta figure lives here and nowhere else. Values are written as text so they render exactly as supplied (89.0 stays 89.0). Graphics, data tables, evidence-check.md and the exhibits PDF are all generated from this file. Never round, recalculate or add a value. Source: source-materials/handoff (16 exhibits) and EVIDENCE-ZETA.",
+  "chapter": {
+    "title": "The Architecture of Improvement",
+    "subtitle": "Selected works in instructional leadership, organizational development, and data-informed decision-making",
+    "school": "a South Bronx charter middle school",
+    "tenure": "July 7 to November 2026",
+    "scope": [
+      {
+        "n": "About 4",
+        "what": "months"
+      },
+      {
+        "n": "11",
+        "what": "English and History educators"
+      },
+      {
+        "n": "6–8",
+        "what": "grades"
+      },
+      {
+        "n": "300+",
+        "what": "students' assessment evidence"
+      }
+    ],
+    "introOriginal": [
+      "The work of leadership is to make improvement possible, observable, and sustainable. My practice is grounded in a conviction: data names priorities for learning and support, not punishment. Across roles in school and network leadership, I have sought to translate evidence into better decisions, stronger teaching, and greater opportunities for students to demonstrate what they know and can do.",
+      "During a four-month tenure as Assistant Principal of Humanities at Zeta South Bronx Middle School, I led instructional improvement across three grade levels, supporting 11 English and History educators and using assessment evidence from more than 300 students to inform instructional priorities.",
+      "Across successive fall assessment cycles, sixth-grade multiple-choice performance increased by 25 percentage points, eighth-grade written-response performance increased by 9.7 percentage points, and the proportion of eighth-grade students earning full writing credit increased by 13.9 percentage points.",
+      "These selected artifacts illustrate the systems through which I pursued improvement: rigorous data analysis, targeted intervention, teacher development, assessment calibration, and continuous examination of independent student work. They reflect a leadership philosophy grounded in the conviction that data is most powerful when it strengthens our capacity to teach and our students’ capacity to learn.",
+      "Zeta is one chapter in a broader professional narrative that includes principalship at Immaculate Conception School and network leadership at Brilla Public Charter Schools. Together, these experiences provide a foundation for work in organizational improvement, instructional consulting, program implementation, and human capital development. The exhibits that follow document observed assessment changes and leadership practices, not an isolated causal estimate of my impact."
+    ],
+    "intro": [
+      "The work of leadership is to make improvement possible, observable, and sustainable. My practice is grounded in a conviction: data names priorities for learning and support, not punishment. Across roles in school and network leadership, I have sought to translate evidence into better decisions, stronger teaching, and greater opportunities for students to demonstrate what they know and can do.",
+      "During a four-month tenure as Assistant Principal of Humanities at a South Bronx charter middle school, I led instructional improvement across three grade levels, supporting 11 English and History educators and using assessment evidence from more than 300 students to inform instructional priorities.",
+      "Across successive fall assessment cycles, sixth-grade multiple-choice performance increased by 25 percentage points, eighth-grade written-response performance increased by 9.7 percentage points, and the proportion of eighth-grade students earning full writing credit increased by 13.9 percentage points.",
+      "These selected artifacts illustrate the systems through which I pursued improvement: rigorous data analysis, targeted intervention, teacher development, assessment calibration, and continuous examination of independent student work. They reflect a leadership philosophy grounded in the conviction that data is most powerful when it strengthens our capacity to teach and our students’ capacity to learn.",
+      "This school is one chapter in a broader professional narrative that includes principalship at Immaculate Conception School and network leadership at Brilla Charter Schools. Together, these experiences provide a foundation for work in organizational improvement, instructional consulting, program implementation, and human capital development. The exhibits that follow document observed assessment changes and leadership practices, not an isolated causal estimate of my impact."
+    ]
+  },
+  "exhibits": {
+    "e01": {
+      "no": "01",
+      "title": "Grade 8 full-credit writing",
+      "measure": "Share of students earning full credit on the written response (2 of 2 rubric points)",
+      "group": "Grade 8 English",
+      "dates": "Quiz 4 to Quiz 6, reported October 30, 2026",
+      "values": {
+        "q4": {
+          "label": "Quiz 4",
+          "pct": "37.2",
+          "count": "32",
+          "n": "86"
+        },
+        "q6": {
+          "label": "Quiz 6",
+          "pct": "51.1",
+          "count": "48",
+          "n": "94"
+        },
+        "change": "+13.9"
+      },
+      "caption": "Grade 8 full-credit writing rose from 37.2% to 51.1% (+13.9 percentage points) between Quiz 4 and Quiz 6, reported October 30. A larger proportion of students produced complete written responses in a skill targeted by instructional coaching.",
+      "alt": "Chart comparing the share of Grade 8 students earning full writing credit: 37.2 percent on Quiz 4, 32 of 86 students, and 51.1 percent on Quiz 6, 48 of 94 students.",
+      "limit": "Different cohort sizes. The exact Quiz 4 date and item equivalence are unavailable.",
+      "source": "Humanities quiz review, October 30, 2026"
+    },
+    "e02": {
+      "no": "02",
+      "title": "Grade 6 multiple choice",
+      "measure": "Average share of multiple-choice points earned",
+      "group": "Grade 6 English",
+      "dates": "Quizzes 4 to 6 and the November 6, 2026 review",
+      "values": {
+        "points": [
+          {
+            "label": "Quiz 4",
+            "pct": "67.7",
+            "n": "106"
+          },
+          {
+            "label": "Quiz 5",
+            "pct": "89.0",
+            "n": "77"
+          },
+          {
+            "label": "Quiz 6",
+            "pct": "82.9",
+            "n": "101"
+          },
+          {
+            "label": "Nov 6 review",
+            "pct": "92.7",
+            "n": null
+          }
+        ],
+        "change": "+25.0",
+        "finalInterval": "+9.8",
+        "pendingWriting": "63"
+      },
+      "caption": "Grade 6 multiple-choice averages rose from 67.7% to 92.7% (+25.0 points) across four checkpoints, with a 9.8-point gain in the final one-week reporting interval. This shows short-cycle assessment improvement, not annual proficiency growth.",
+      "alt": "Chart of Grade 6 average multiple choice scores at four checkpoints: 67.7, 89.0, 82.9, and 92.7 percent.",
+      "limit": "A short-cycle result, not annual proficiency. Quiz difficulty and cohorts vary. November writing was incomplete, with 63 scores pending. The Quiz 6 dip is part of the record.",
+      "source": "Humanities quiz review, October 30, 2026; instructional leadership review, November 10, 2026"
+    },
+    "e03": {
+      "no": "03",
+      "title": "Grade 8 written response",
+      "measure": "Average share of written-response points earned",
+      "group": "Grade 8 English",
+      "dates": "Quiz 4, Quiz 6 and the November 6, 2026 review",
+      "values": {
+        "points": [
+          {
+            "label": "Quiz 4",
+            "pct": "56.4",
+            "n": "86"
+          },
+          {
+            "label": "Quiz 5",
+            "pct": null,
+            "n": null
+          },
+          {
+            "label": "Quiz 6",
+            "pct": "62.8",
+            "n": "94"
+          },
+          {
+            "label": "Nov 6 review",
+            "pct": "66.1",
+            "n": null
+          }
+        ],
+        "change": "+9.7",
+        "finalInterval": "+3.3"
+      },
+      "caption": "Grade 8 written-response averages improved from 56.4% to 66.1% (+9.7 points) across three available assessment checkpoints through November 6. The final reporting interval added 3.3 points.",
+      "alt": "Chart of Grade 8 average written response scores at three checkpoints: 56.4, 62.8, and 66.1 percent. No writing score is available for Quiz 5.",
+      "limit": "Quiz 5 writing is unavailable. November sample size is unavailable. Quiz difficulty and cohorts vary.",
+      "source": "Humanities quiz review, October 30, 2026; instructional leadership review, November 10, 2026"
+    },
+    "e04": {
+      "no": "04",
+      "title": "Matched students, two Grade 8 sections",
+      "measure": "Change in average writing score, matched students (percentage points)",
+      "group": "Grade 8 English",
+      "dates": "Quiz 6 to the November 6, 2026 review: one weekly reporting interval",
+      "values": {
+        "sectionA": {
+          "label": "Section A",
+          "change": "+18.5",
+          "n": "27"
+        },
+        "sectionB": {
+          "label": "Section B",
+          "change": "−8.6",
+          "n": "29"
+        }
+      },
+      "caption": "Among 27 students with matched results in one Grade 8 section, writing improved by 18.5 points between Quiz 6 and the November 6 review. A second section declined 8.6 points (29 matched students), prompting targeted analysis of stronger and weaker responses.",
+      "alt": "Chart of the change in writing scores for matched students in two Grade 8 sections: a gain of 18.5 points among 27 students and a decline of 8.6 points among 29.",
+      "limit": "Quiz equivalence and cause are unverified. Sections stay anonymous.",
+      "source": "Instructional leadership review, November 10, 2026"
+    },
+    "e05": {
+      "no": "05",
+      "title": "Weekly pass rates against available peers",
+      "measure": "Reported weekly pass rate",
+      "group": "School average and available peer average, by subject",
+      "dates": "Week of October 26, 2026",
+      "values": {
+        "subjects": [
+          {
+            "label": "English",
+            "school": "68.0",
+            "peers": "62.6",
+            "gap": "+5.4"
+          },
+          {
+            "label": "Math",
+            "school": "65.0",
+            "peers": "60.6",
+            "gap": null
+          },
+          {
+            "label": "Science",
+            "school": "51.1",
+            "peers": "58.8",
+            "gap": null
+          }
+        ],
+        "englishVsOnePeer": "+0.7"
+      },
+      "caption": "English recorded a 68.0% pass rate during the week of October 26, 5.4 points above available peer schools and the highest of three reported subjects at the school. English was 0.7 points ahead of one peer school considered alone.",
+      "alt": "Chart comparing weekly pass rates for the school and available peers. English: 68.0 against 62.6 percent. Math: 65.0 against 60.6. Science: 51.1 against 58.8.",
+      "limit": "A local benchmark, not a ranking. Equal grade weighting; the peer average is derived. Peer sets differ by grade and subjects use different assessments. Grade 6 scoring concerns and a peer Science reporting conflict limit comparison.",
+      "source": "Instructional leadership review, November 10, 2026, citing a weekly academic report, week of October 26, 2026"
+    },
+    "e06": {
+      "no": "06",
+      "title": "English pass rate by grade, against grade-level peers",
+      "measure": "Gap in English pass rate against grade-level peers (percentage points)",
+      "group": "English, Grades 6 to 8",
+      "dates": "Week of October 26, 2026",
+      "values": {
+        "grades": [
+          {
+            "label": "Grade 6",
+            "rate": "70",
+            "gap": "+12.3",
+            "peers": "against three peer schools"
+          },
+          {
+            "label": "Grade 7",
+            "rate": "70",
+            "gap": "+6.0",
+            "peers": "against one peer school"
+          },
+          {
+            "label": "Grade 8",
+            "rate": "64",
+            "gap": "−2.0",
+            "peers": "against one peer school"
+          }
+        ]
+      },
+      "caption": "English Grade 6 led available grade-level peers by 12.3 points, Grade 7 by 6.0, and Grade 8 trailed by 2.0. Comparative performance guided differentiated support.",
+      "alt": "Chart of the English pass rate gap against peers by grade: Grade 6 ahead by 12.3 points, Grade 7 ahead by 6.0, Grade 8 behind by 2.0.",
+      "limit": "A snapshot, not growth. Grade 6 short-response scoring concerns.",
+      "source": "Instructional leadership review, November 10, 2026, citing a weekly academic report, week of October 26, 2026"
+    },
+    "e07": {
+      "no": "07",
+      "title": "From one midterm to an intervention plan",
+      "measure": "Counts of students, nested",
+      "group": "Grades 6 to 8, Quarter 1 English midterm",
+      "dates": "Midterm September 28; report out October 6; tutoring scheduled to begin October 26, 2026",
+      "values": {
+        "assessed": "309",
+        "withinFive": "168",
+        "withinTwo": "67",
+        "baselineAvg": "61.4",
+        "proficient": "32",
+        "proficientPct": "10.4"
+      },
+      "caption": "Within four weeks of the September 28 midterm, the assessment of 309 students informed a targeted intervention plan: 168 students within five raw points of proficiency and 67 within one or two. Tutoring was scheduled to begin October 26; participation and subsequent conversion are unverified.",
+      "alt": "Nested diagram: 309 students assessed; within them, 168 within five raw points of proficiency; within those, 67 within one or two points.",
+      "limit": "Groups are nested, not additive. These are candidates, not confirmed participants or proficiency gains.",
+      "source": "English Quarter 1 midterm report-out, October 2026; fall 2026 context record (tutoring launch)"
+    },
+    "e08": {
+      "no": "08",
+      "title": "One priority skill per grade",
+      "measure": "Baseline score on one standard per grade",
+      "group": "Grades 6 to 8",
+      "dates": "September 28, 2026 midterm",
+      "values": {
+        "standards": [
+          {
+            "label": "Grade 6",
+            "skill": "Compare texts",
+            "code": "RI.6.7",
+            "pct": "35.0"
+          },
+          {
+            "label": "Grade 7",
+            "skill": "Explain theme",
+            "code": "RL.7.2",
+            "pct": "27.4"
+          },
+          {
+            "label": "Grade 8",
+            "skill": "Analyze text structure",
+            "code": "RL.8.5",
+            "pct": "51.1"
+          }
+        ],
+        "plan": [
+          "Core reteaching",
+          "Targeted tutoring",
+          "Weekly independent evidence checks"
+        ]
+      },
+      "caption": "Standards-level analysis translated baseline gaps into a four-week plan focused on comparing texts, explaining theme, and analyzing structure, with independent work proposed as the evidence of transfer.",
+      "alt": "Chart of baseline scores on one priority standard per grade: Grade 6 comparing texts, 35.0 percent; Grade 7 explaining theme, 27.4 percent; Grade 8 analyzing text structure, 51.1 percent.",
+      "limit": "Baseline only. The plan's completion and outcomes are unverified.",
+      "source": "English Quarter 1 midterm report-out, October 2026"
+    },
+    "e09": {
+      "no": "09",
+      "title": "A weekly coaching routine",
+      "measure": "A coaching routine (minutes per weekly one-to-one session)",
+      "group": "11 English and History educators, Grades 6 to 8",
+      "dates": "July to November 2026",
+      "values": {
+        "total": "30",
+        "educators": "11",
+        "steps": [
+          {
+            "label": "Align",
+            "min": "5",
+            "what": "Name one actionable learning need."
+          },
+          {
+            "label": "Rehearse",
+            "min": "20",
+            "what": "Model, teach back, refine."
+          },
+          {
+            "label": "Commit",
+            "min": "5",
+            "what": "Define the next evidence check."
+          }
+        ]
+      },
+      "caption": "A weekly 30-minute coaching model organized evidence alignment, teacher rehearsal, and explicit next steps for 11 English and History educators across grades 6–8.",
+      "alt": "Diagram of a 30-minute weekly coaching session: 5 minutes to align on one learning need, 20 minutes to rehearse, and 5 minutes to commit to the next evidence check.",
+      "limit": "A reconstruction of the documented cadence. Not a count of sessions held and not a measure of effect.",
+      "source": "Initial response to data protocol, September 30, 2026; instructional leadership review, November 10, 2026; fall 2026 context record"
+    },
+    "e10": {
+      "no": "10",
+      "title": "Grade 7: recognition without explanation",
+      "measure": "Average share of points, and one count",
+      "group": "Grade 7 English",
+      "dates": "October 30 and November 6, 2026 reviews",
+      "values": {
+        "writing": [
+          {
+            "label": "Quiz 4",
+            "pct": "56.1"
+          },
+          {
+            "label": "Quiz 6",
+            "pct": "59.2"
+          },
+          {
+            "label": "Nov 6 review",
+            "pct": "52.2"
+          }
+        ],
+        "finalInterval": "−7.0",
+        "mcNov6": "97.3",
+        "perfectMissed": "60",
+        "perfectTotal": "84"
+      },
+      "caption": "Grade 7 multiple-choice scores reached 97.3% on the November 6 review while writing declined to 52.2%. Sixty of 84 perfect multiple-choice scorers missed full writing credit, sharpening the diagnosis of transfer from recognition to explanation.",
+      "alt": "Chart of Grade 7 writing scores: 56.1 percent at Quiz 4, 59.2 at Quiz 6 and 52.2 on November 6. Multiple choice reached 97.3 percent on November 6, and 60 of 84 students with perfect multiple choice scores missed full writing credit.",
+      "limit": "A diagnostic signal, not a growth claim.",
+      "response": "Rehearse the step from evidence to claim, then check transfer on a fresh passage.",
+      "source": "Humanities quiz review, October 30, 2026; instructional leadership review, November 10, 2026"
+    },
+    "e11": {
+      "no": "11",
+      "title": "Grade 8 History: one item tells the story",
+      "measure": "Share of available credit, by item",
+      "group": "Grade 8 History, Unit 3; 93 fully graded tests",
+      "dates": "November 10, 2026 review",
+      "values": {
+        "tests": "93",
+        "writingAvg": "53.8",
+        "items": [
+          {
+            "label": "Item 11a",
+            "pct": "90.3"
+          },
+          {
+            "label": "Item 11d",
+            "pct": "16.1"
+          }
+        ]
+      },
+      "caption": "In 93 fully graded Grade 8 History tests, written-response scores averaged 53.8%; item 11a earned 90.3% and item 11d earned 16.1% of available credit. This discrepancy informed a specific rubric-based teach-back.",
+      "alt": "Chart of Grade 8 History written response credit: 53.8 percent average across 93 tests; item 11a earned 90.3 percent and item 11d earned 16.1 percent of available credit.",
+      "limit": "One snapshot. No trend, and no result after reteaching.",
+      "response": "Unpack item 11d, compare responses against the rubric, and model the reasoning on a fresh prompt.",
+      "source": "Instructional leadership review, November 10, 2026"
+    },
+    "e12": {
+      "no": "12",
+      "title": "Timeline of the tenure",
+      "measure": "Dates",
+      "group": "2026",
+      "dates": "July 7 to November 6, 2026",
+      "values": {
+        "milestones": [
+          {
+            "date": "July 7",
+            "what": "Tenure begins"
+          },
+          {
+            "date": "September 28",
+            "what": "Quarter 1 English midterm"
+          },
+          {
+            "date": "October 6",
+            "what": "Diagnosis and four-week plan"
+          },
+          {
+            "date": "October 26",
+            "what": "Tutoring launch scheduled"
+          },
+          {
+            "date": "October 30",
+            "what": "Quiz evidence and coaching review"
+          },
+          {
+            "date": "November 6",
+            "what": "Next review"
+          }
+        ]
+      },
+      "caption": "July to November 2026: about four months of leadership, with a September 28 baseline, October 6 diagnosis, October 26 planned tutoring launch, October 30 assessment review, and November 6 follow-up.",
+      "alt": "Timeline of six dated milestones in 2026, from the start of my tenure on July 7 to the assessment review on November 6.",
+      "limit": "About four months is the tenure, not the length of any intervention. October 30 to November 6 is a reporting interval, not a verified exposure period.",
+      "source": "Fall 2026 context record; English Quarter 1 midterm report-out, October 2026; humanities quiz review, October 30, 2026"
+    }
+  },
+  "method": {
+    "measures": [
+      {
+        "term": "Average share of available points",
+        "plain": "The points students earned on a set of questions, divided by the points available, averaged across students. Used for multiple choice and written response.",
+        "exhibits": "02, 03, 04, 10, 11"
+      },
+      {
+        "term": "Share of students earning full credit",
+        "plain": "The share of students who earned every rubric point on a written response (2 of 2).",
+        "exhibits": "01"
+      },
+      {
+        "term": "Pass rate",
+        "plain": "The share of students reported as passing a weekly assessment. Each subject uses its own assessment.",
+        "exhibits": "05, 06"
+      },
+      {
+        "term": "Raw points from proficiency",
+        "plain": "How many test points a student's midterm score fell short of the proficiency cut score.",
+        "exhibits": "07"
+      },
+      {
+        "term": "Percentage points",
+        "plain": "The difference between two percentages. 37.2% to 51.1% is a change of 13.9 percentage points, not 13.9%.",
+        "exhibits": "all"
+      },
+      {
+        "term": "Spiral quiz",
+        "plain": "A short quiz that revisits earlier skills alongside new ones, given every few weeks.",
+        "exhibits": "01, 02, 03, 10"
+      },
+      {
+        "term": "Standards codes",
+        "plain": "Labels for specific reading skills in the state's English standards. RI.6.7 is Grade 6, comparing texts; RL.7.2 is Grade 7, explaining theme; RL.8.5 is Grade 8, analyzing text structure.",
+        "exhibits": "08"
+      }
+    ],
+    "fiftyOneOne": "51.1% appears three times with three different meanings: the share of Grade 8 students earning full writing credit on Quiz 6 (exhibit 01); the Science weekly pass rate at the school (exhibit 05); and the Grade 8 baseline score on analyzing text structure (exhibit 08).",
+    "baselineByGrade": [
+      {
+        "grade": "Grade 6",
+        "n": "110",
+        "avg": "59.3",
+        "proficient": "5.5",
+        "withinTwo": "31",
+        "withinFive": "78"
+      },
+      {
+        "grade": "Grade 7",
+        "n": "104",
+        "avg": "56.9",
+        "proficient": "1.9",
+        "withinTwo": "15",
+        "withinFive": "44"
+      },
+      {
+        "grade": "Grade 8",
+        "n": "95",
+        "avg": "68.8",
+        "proficient": "25.3",
+        "withinTwo": "21",
+        "withinFive": "46"
+      }
+    ],
+    "grade8Overall": {
+      "from": "78.7",
+      "to": "80.8",
+      "when": "November 6 review"
+    },
+    "scan": {
+      "sections": "10",
+      "when": "October 6 to 15"
+    },
+    "tutoringDays": "Mondays and Tuesdays after school",
+    "proposal": "Calibrate six responses per class and aim for a 10-point increase in the designated work-scan category. Proposed as the next evidence check; not achieved.",
+    "unavailable": [
+      "The exact date of Quiz 4.",
+      "Sample sizes for the November 6 review.",
+      "Whether tutoring ran as scheduled, who took part, and any later change in proficiency.",
+      "Grade 8 writing scores for Quiz 5.",
+      "Actual administration dates and the length of instructional exposure for every quiz."
+    ],
+    "research": [
+      {
+        "cite": "Kraft, Blazar, and Hogan (2018), Review of Educational Research 88(4), 547–588.",
+        "finding": "A meta-analysis of 60 causal studies of teacher coaching, with pooled effects of 0.49 standard deviations on instruction and 0.18 on achievement.",
+        "doi": "https://doi.org/10.3102/0034654318759268"
+      },
+      {
+        "cite": "Nickow, Oreopoulos, and Quan (2024), American Educational Research Journal 61(1), 74–107.",
+        "finding": "A meta-analysis of tutoring field experiments, with a pooled effect of 0.288 standard deviations.",
+        "doi": "https://doi.org/10.3102/00028312231208687"
+      }
+    ],
+    "researchNote": "These studies explain why coaching and tutoring were the chosen levers. They cannot be compared numerically with the local quiz results on this page: no effect size, percentile or months of learning can be calculated without comparable tests, score variability, a comparison group and fuller student-level evidence.",
+    "sources": [
+      {
+        "type": "Initial response to data protocol",
+        "date": "September 30, 2026"
+      },
+      {
+        "type": "Humanities team deliverables",
+        "date": "September 17 to 30, 2026"
+      },
+      {
+        "type": "English Quarter 1 midterm report-out",
+        "date": "October 2026"
+      },
+      {
+        "type": "Humanities quiz review (meeting agenda and slides)",
+        "date": "October 30, 2026"
+      },
+      {
+        "type": "Instructional leadership review",
+        "date": "November 10, 2026"
+      },
+      {
+        "type": "A weekly academic report",
+        "date": "Week of October 26, 2026"
+      },
+      {
+        "type": "Fall 2026 context record and résumé",
+        "date": "Fall 2026"
+      }
+    ],
+    "pdfGroups": [
+      {
+        "title": "Assessment growth",
+        "exhibits": [
+          "e01",
+          "e02",
+          "e03",
+          "e10"
+        ]
+      },
+      {
+        "title": "Benchmarking against available peers",
+        "exhibits": [
+          "e05",
+          "e06"
+        ]
+      },
+      {
+        "title": "From baseline to action",
+        "exhibits": [
+          "e07",
+          "e08",
+          "e12"
+        ]
+      },
+      {
+        "title": "Making improvement repeatable",
+        "exhibits": [
+          "e09",
+          "e04",
+          "e11"
+        ]
+      }
+    ]
+  }
+}

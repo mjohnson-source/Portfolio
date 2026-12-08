@@ -1,0 +1,298 @@
+---
+import Base from '../layouts/Base.astro';
+import Email from '../components/Email.astro';
+import ProofChart from '../components/ProofChart.astro';
+import Circle from '../components/Circle.astro';
+import { getCollection } from 'astro:content';
+import { CAPABILITIES } from '../content.config';
+import { published, site as getSite, mix, plain, range, ymNum, monthYear } from '../lib/content';
+
+const s = await getSite();
+const results = await published('results');
+const work = await published('work');
+const roles = await published('roles');
+const principles = await published('principles');
+const expertise = await published('expertise');
+const credentials = await published('credentials');
+const endorsements = await published('endorsements');
+const writing = (await published('writing')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime()).slice(0, 3);
+const rings = (await getCollection('circle')).sort((a, b) => a.data.ring - b.data.ring);
+
+const longResults = results.filter((r) => r.data.span !== 'short-cycle');
+const shortResults = results.filter((r) => r.data.span === 'short-cycle').slice(0, 1); // at most one Zeta figure
+const usedCaps = CAPABILITIES.filter((c) => work.some((w) => w.data.capabilities.includes(c)));
+
+const span = (r: (typeof roles)[number]) => {
+  const p = r.data.positions;
+  return { start: Math.min(...p.map((x) => ymNum(x.start))), end: Math.max(...p.map((x) => ymNum(x.end, true))) };
+};
+const alongside = (r: (typeof roles)[number]) =>
+  roles.filter((o) => o.id !== r.id).filter((o) => {
+    const a = span(r), b = span(o);
+    return Math.min(a.end, b.end) - Math.max(a.start, b.start) > 0.25;
+  }).map((o) => o.data.org.split(',')[0]);
+const credGroups = ['Education', 'Training', 'License', 'Certification', 'Affiliation', 'Award'].map((k) => ({ k, items: credentials.filter((c) => c.data.kind === k) })).filter((g) => g.items.length);
+const nameParts = s.name.split(s.nameItalic);
+---
+<Base ground="g-cream" personSchema>
+  <!-- 1 · Opening (statement) -->
+  <section class="opening g-midnight" aria-labelledby="name">
+    <div class="wrap">
+      <div class="grid reveal">
+        <p class="label where"><span class="dot">●</span> {s.location} · {s.availability}</p>
+        <h1 id="name">{nameParts[0]}<em>{s.nameItalic}</em>{nameParts[1]}</h1>
+        <p class="pos">{s.positioning}</p>
+        <div class="side">
+          <p class="pos2">{s.positioningSupport}</p>
+          <p class="now">{s.now}</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#contact">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn" href="/resume/">Résumé</a>
+          </div>
+          <button class="brief-toggle" type="button" data-brief-toggle aria-pressed="false" hidden><span class="track" aria-hidden="true"></span>One-minute version</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · Proof at a glance (draws itself) -->
+  <section class="section g-midnight" id="proof" aria-labelledby="proof-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">Proof at a glance</p>
+        <h2 class="h2 mix" id="proof-h">Results, and <em>exactly</em> what they measured.</h2>
+      </div>
+      <ol class="proof-list">
+        {longResults.map((r) => (
+          <li class={`proof${r.data.focus ? ' is-focus' : ''}`}>
+            <div class="numeral">{r.data.figure}<span class="unit">{r.data.unit}</span></div>
+            <div><h3>{r.data.headline}</h3><p class="ctx">{r.data.context}</p></div>
+            <div class="chart"><ProofChart chart={r.data.chart} /></div>
+          </li>
+        ))}
+      </ol>
+      {shortResults.map((r) => (
+        <div class="proof-divider">
+          <p class="label">A different kind of measure: a short-cycle result over weeks, not years</p>
+          <div class="proof" style="border-bottom:1px solid var(--rule)">
+            <div class="numeral" style="font-size:clamp(3.5rem,2rem + 6vw,7rem)">{r.data.figure}<span class="unit">{r.data.unit}</span></div>
+            <div><span class="tag-short">Short cycle · fall 2026</span><h3>{r.data.headline}</h3><p class="ctx">{r.data.context}</p>
+              {work.some((w) => w.id === 'the-architecture-of-improvement') && <p class="ctx"><a class="textlink" href="/work/the-architecture-of-improvement/">See the evidence, including what didn't move</a></p>}
+            </div>
+            <div class="chart"><ProofChart chart={r.data.chart} /></div>
+          </div>
+        </div>
+      ))}
+      <div class="brief-only" style="margin-top:3rem">
+        <p class="label">In one minute</p>
+        <ul class="lead" style="list-style:none;display:grid;gap:.75rem;max-width:52ch">
+          <li>15 years serving children, youth and families in Baltimore, Washington, DC and New York City.</li>
+          <li>Principal of a school of about 400 students, 24 educators and 27 other staff, with a $2.5 million budget.</li>
+          <li>Five years at a school for children in foster care. I aged out of foster care myself.</li>
+          <li>Available now, across the Baltimore–Washington corridor, remote or hybrid.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · Narrative and the widening circle (sequence) -->
+  <section class="section g-midnight" id="story" aria-labelledby="story-h" data-long style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:clamp(2rem,4vw,3rem)">
+        <p class="label">The through line</p>
+        <h2 class="h2 mix" id="story-h">A widening <em>circle</em> of care.</h2>
+      </div>
+      <div class="seq seq--stage-right">
+        <div class="seq-stage"><div class="panel-host" style="width:100%"><Circle offset={1} /></div></div>
+        <ol class="seq-steps">
+          <li class="seq-step narrative-step">
+            <div class="narrative">{s.narrative.map((p) => <p>{p}</p>)}</div>
+          </li>
+          {rings.map((r) => (
+            <li class="seq-step">
+              <p class="label">Ring {r.data.ring} · {r.data.when}</p>
+              <h3 class={r.data.open ? 'accent' : ''}>{r.data.title}</h3>
+              <p class="small" style="margin-bottom:.5rem;color:var(--ink)">{r.data.where}</p>
+              <p>{r.data.body}</p>
+              {r.data.facts.length > 0 && <ul class="ring-facts">{r.data.facts.map((f) => <li><b>{f.n}</b>{f.what}</li>)}</ul>}
+              {r.data.open && <p><a class="textlink" href="#contact">Start a conversation</a></p>}
+            </li>
+          ))}
+        </ol>
+      </div>
+      <p class="small muted" style="margin-top:2rem;max-width:60ch">The rings show the range of scope I've held, not a ladder: several roles overlapped, and each ring's dates say when.</p>
+    </div>
+  </section>
+
+  <!-- 4 · Selected work (reference index, filterable) -->
+  {work.length > 0 && (
+    <section class="section g-cream" id="work" aria-labelledby="work-h">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="label">Selected work</p>
+          <h2 class="h2 mix" id="work-h">Decisions, and what <em>came</em> of them.</h2>
+          <p>Each study covers the situation, what I decided and did, and the result. Filter by the capability you're hiring for.</p>
+        </div>
+        <div class="filters" data-filters hidden role="group" aria-label="Filter studies by capability">
+          <button class="chip" type="button" data-cap="" aria-pressed="true">All</button>
+          {usedCaps.map((c) => <button class="chip" type="button" data-cap={c} aria-pressed="false">{c}</button>)}
+        </div>
+        <p class="sr-only" aria-live="polite" id="filter-status"></p>
+        <ol class="work-list">
+          {work.map((w, i) => (
+            <li class={`work-item${w.data.featured ? ' is-featured' : ''}`} data-caps={w.data.capabilities.join('|')}>
+              <a class="work-link" href={`/work/${w.id}/`}>
+                <span class="no">{String(i + 1).padStart(2, '0')}{w.data.featured ? ' · Featured' : ''}</span>
+                <span>
+                  <h3 class="mix" set:html={mix(w.data.title)} />
+                  <p class="res">{w.data.summary}</p>
+                </span>
+                <span class="meta">
+                  <span>{w.data.where}</span><span>{w.data.when}</span>
+                  {w.data.draft && <span class="draft-flag">Draft · not published</span>}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ol>
+        <p class="filter-empty" data-filter-empty hidden>No study is tagged with that yet.</p>
+      </div>
+    </section>
+  )}
+
+  <!-- 5 · Experience (reference) -->
+  <section class="section g-cream" id="experience" aria-labelledby="exp-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">Experience</p>
+        <h2 class="h2 mix" id="exp-h">Fifteen years in <em>three</em> cities.</h2>
+        <p>Most recent first. Open a role for its scope and outcomes.</p>
+      </div>
+      <ol class="roles">
+        {roles.map((r) => {
+          const p = r.data.positions;
+          const with_ = alongside(r);
+          return (
+            <li class="role" id={`role-${r.id}`}>
+              <details>
+                <summary>
+                  <span class="when">{range(p[p.length - 1].start, p[0].end, true)}{with_.length > 0 && <span class="conc">Alongside {with_.join(', ')}</span>}</span>
+                  <span>
+                    <h3>{p[0].title} <span class="org">· {r.data.org}</span></h3>
+                    <p class="desc">{r.data.descriptor}</p>
+                  </span>
+                  <span class="plus" aria-hidden="true">+</span>
+                </summary>
+                <div class="role-body">
+                  {p.length > 1 && <div><h4>Positions</h4><ul class="positions">{p.map((x) => <li>{x.title} · {range(x.start, x.end)}</li>)}</ul></div>}
+                  {r.data.orgNote && <p class="small muted" style="margin:0">{r.data.org.split(',')[0]} was {r.data.orgNote}.</p>}
+                  {r.data.scope.length > 0 && <div><h4>Scope</h4><ul class="scope">{r.data.scope.map((x) => <li>{x}</li>)}</ul></div>}
+                  {r.data.outcomes.length > 0 && <div><h4>Outcomes</h4><ul>{r.data.outcomes.map((x) => <li>{x}</li>)}</ul></div>}
+                  {r.data.more.length > 0 && <div><h4>More</h4><ul>{r.data.more.map((x) => <li>{x}</li>)}</ul></div>}
+                  {r.data.caseStudy && work.some((w) => w.id === r.data.caseStudy!.id) && <p style="margin:0"><a class="textlink" href={`/work/${r.data.caseStudy.id}/`}>Read the case study →</a></p>}
+                </div>
+              </details>
+            </li>
+          );
+        })}
+      </ol>
+    </div>
+  </section>
+
+  <!-- 6 · How I lead (statement screens) -->
+  {principles.length > 0 && (
+    <section class="section g-creme" id="lead" aria-labelledby="lead-h" data-long>
+      <div class="wrap">
+        <div class="section-head">
+          <p class="label">How I lead</p>
+          <h2 class="h2 mix" id="lead-h">Four habits, each with its <em>proof</em>.</h2>
+        </div>
+        <ol class="principles">
+          {principles.map((p) => (
+            <li class="principle">
+              <div><h3 class="mix" set:html={mix(p.data.title)} /><p class="lead muted" style="margin-top:1.25rem">{p.data.body}</p></div>
+              <div class="ex">
+                <p class="label">{p.data.exampleLabel}</p>
+                {p.data.exampleFigure && <p class="fig-num">{p.data.exampleFigure}</p>}
+                <p>{p.data.example}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  )}
+
+  <!-- 7 · Expertise (reference) -->
+  {expertise.length > 0 && (
+    <section class="section g-cream" id="expertise" aria-labelledby="xp-h" data-long>
+      <div class="wrap">
+        <div class="section-head"><p class="label">Expertise</p><h2 class="h2 mix" id="xp-h">What I can <em>do</em> for you, plainly.</h2></div>
+        <div class="ref-grid">
+          {expertise.map((x) => <div><h3>{x.data.capability}</h3><ul>{x.data.items.map((i) => <li>{i}</li>)}</ul></div>)}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- 8 · Credentials (reference) -->
+  {credGroups.length > 0 && (
+    <section class="section g-cream" id="credentials" aria-labelledby="cr-h" data-long style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head"><p class="label">Credentials</p><h2 class="h2" id="cr-h">Education and training</h2></div>
+        {credGroups.map((g) => (
+          <div style="margin-bottom:2.5rem">
+            <h3 class="label">{g.k}</h3>
+            <ul class="cred-list">{g.items.map((c) => <li><span class="what">{c.data.what}</span><span class="where">{c.data.where}</span><span class="yr">{c.data.year}</span></li>)}</ul>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <!-- 9 · Writing -->
+  {writing.length > 0 && (
+    <section class="section g-cream" id="writing" aria-labelledby="wr-h" data-long style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head"><p class="label">Writing</p><h2 class="h2 mix" id="wr-h">The Lead Learner <em>Letter</em></h2><p>A monthly letter on leadership and school culture. Lead with clarity. Learn with humility. Build for becoming.</p></div>
+        <ol class="issues">
+          {writing.map((w) => (
+            <li class="issue"><a href={`/writing/${w.id}/`}><span class="label" style="margin:0">{monthYear(w.data.date)}</span><span><h3>{w.data.title}</h3><p>{w.data.dek}</p></span></a></li>
+          ))}
+        </ol>
+        <p style="margin-top:2rem"><a class="textlink" href="/writing/">All issues →</a></p>
+      </div>
+    </section>
+  )}
+
+  <!-- 10 · In their words -->
+  {endorsements.length > 0 && (
+    <section class="section g-cream" id="words" aria-labelledby="words-h" data-long style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head"><p class="label" id="words-h">In their words</p></div>
+        <ul class="quotes">
+          {endorsements.map((e, i) => (
+            <li class="quote"><figure style="margin:0"><blockquote><p style="margin:0;max-width:none">{e.data.quote}</p></blockquote>{(i === endorsements.length - 1 || endorsements[i + 1].data.name !== e.data.name) && <figcaption><b>{e.data.name}</b>, {e.data.role}. {e.data.relationship}.</figcaption>}</figure></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  <!-- 11 · Contact (statement) -->
+  <section class="contact section g-navy" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <p class="label">Contact</p>
+      <h2 class="mix" id="contact-h" set:html={mix(s.contactHeading)} />
+      <p class="lead">{s.contactLead}</p>
+      <div class="contact-actions">
+        <Email email={s.email} label="Email me" />
+        <button class="btn" type="button" data-copy-email={s.email.replace('@', '|')} aria-controls="copy-status" hidden>Copy address</button>
+        <a class="btn" href={s.linkedin} rel="me noopener">LinkedIn</a>
+        <a class="btn" href="/morris-johnson-resume.pdf">Résumé PDF</a>
+      </div>
+      <p class="email-line"><Email email={s.email} class="" /></p>
+      <p class="copy-status" id="copy-status" role="status"></p>
+    </div>
+  </section>
+</Base>

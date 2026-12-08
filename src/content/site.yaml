@@ -1,0 +1,32 @@
+# Site-wide settings. Edit the words; keep the field names.
+main:
+  name: Morris Johnson
+  nameItalic: Johnson
+  headline: "Program Director | Youth Development, Child Welfare & Education | Trauma-Informed, Data-Driven Leadership"
+  positioning: "I build support systems for children, youth and families, from classrooms and a school for children in foster care to a $2.5 million school of about 400 students and a network of schools."
+  positioningSupport: "I turn evidence into plans, and plans into routines adults can sustain."
+  location: "Baltimore–Washington"
+  availability: "Available now"
+  now: "Recently relocated to Baltimore. Open to leadership roles across the Baltimore–Washington corridor, remote or hybrid, and available now."
+  email: morrisaj451@gmail.com
+  linkedin: https://www.linkedin.com/in/morris-johnson-096606350
+  description: "Morris Johnson builds support systems for children, youth and families: a school leader of 15 years, now based in the Baltimore–Washington area."
+  resumeSummary: "Program and school leader with 15 years serving children, youth, and families in Baltimore, Washington, DC, and New York City. As a principal, led about 400 students and 24 educators, cutting major discipline incidents 81% and raising ELA and math proficiency 15% in two years. Spent five years at a school founded by The New York Foundling for children in foster care, coordinating services across families, agencies, and providers. Builds steady, trauma-responsive teams through coaching, clear expectations, and data. Baltimore native who aged out of foster care."
+  strengths:
+    - Program design and management
+    - Staff supervision, coaching, and onboarding
+    - Trauma-informed and restorative practices
+    - Youth in foster care and child welfare
+    - Cross-agency service coordination
+    - Data use and program evaluation
+    - Special education and compliance
+    - Family and community partnerships
+    - Curriculum and training design
+  # First-person narrative, 150 to 200 words. One paragraph per line.
+  narrative:
+    - "I aged out of foster care in Baltimore. The work I've chosen since has been about making sure the adults around a child act as one system, not a string of separate appointments."
+    - "I started in the classroom, teaching special education and English in Baltimore and Washington, DC. I spent five years at a school founded for children in foster care, coordinating services across families, agencies and providers. From there my work turned to the adults: training teacher candidates, coaching teachers, leading a school of about 400 students and 24 educators, and advising leaders across a network of schools."
+    - "The way I lead hasn't changed as the scope has grown. I read the evidence closely, name one priority at a time, and turn it into a plan, then into routines people can keep up on an ordinary week. Data tells us where learning and support are needed. It is never a reason to punish."
+    - "Now I'm home in Baltimore, looking for the next place to build that kind of system for children, youth and families."
+  contactHeading: "Let's talk about what you're *building*."
+  contactLead: "Whether you're hiring for a role or weighing outside help with a program, coaching or data, I'd be glad to hear what you're working on."

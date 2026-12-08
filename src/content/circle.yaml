@@ -1,0 +1,51 @@
+# The widening circle: the range of scope held across the career, not a ladder.
+# Roles overlapped; dates show it.
+- id: r1
+  ring: 1
+  title: Opening doors for individual students
+  where: Goucher College, Educational Opportunity Program
+  when: 2008–2015
+  body: "Summer bridge curricula, a five-week college composition course, and tutoring for students starting college."
+  facts: [ { n: "7", what: "years" } ]
+- id: r2
+  ring: 2
+  title: A classroom
+  where: Baltimore and Washington, DC
+  when: 2011–2016
+  body: "Special education and English teaching, including sixth-grade reading and writing at KIPP Ujima Village Academy."
+  facts: [ { n: "92", what: "sixth graders at KIPP" } ]
+- id: r3
+  ring: 3
+  title: A program
+  where: Mott Haven Academy, a school for children in foster care
+  when: 2016–2021
+  body: "Five years, from educator to special education coordinator to middle school director of programs."
+  facts: [ { n: "~30", what: "of about 150 students with coordinated services" } ]
+- id: r4
+  ring: 4
+  title: The adults
+  where: Teachers College, Sacred Heart School, Zeta South Bronx Middle School
+  when: 2017–2026
+  body: "Training teacher candidates, coaching and evaluating teachers, and coaching English and History educators."
+  facts: [ { n: "20 + 26", what: "teacher candidates and preservice teachers" }, { n: "22", what: "teachers coached" }, { n: "11", what: "educators coached" } ]
+- id: r5
+  ring: 5
+  title: A whole school
+  where: Immaculate Conception School
+  when: 2023–2025
+  body: "Principal: teaching, operations, budget, buildings, admissions and families."
+  facts: [ { n: "~400", what: "students" }, { n: "24 + 27", what: "educators and other staff" }, { n: "$2.5M", what: "budget" } ]
+- id: r6
+  ring: 6
+  title: Across schools
+  where: Brilla Charter Schools
+  when: 2025–2026
+  body: "Network principal, working with school leaders and content teams across campuses."
+  facts: []
+- id: r7
+  ring: 7
+  title: What comes next
+  where: Your organization
+  when: Now
+  body: "Youth development, child welfare, and the organizations that serve children and families."
+  open: true

@@ -1,0 +1,35 @@
+# Proof at a glance. Lead with results that span a year or more.
+# At most one short-cycle (Zeta) result, and it is labelled as such.
+- id: discipline
+  order: 1
+  figure: "81"
+  unit: "%"
+  headline: "Fewer major disciplinary incidents in one year"
+  context: "Immaculate Conception School, a school of about 400 students, through shared expectations and restorative practices. Year over year, during my two years as principal (2023–2025)."
+  span: one-year
+  focus: true
+  chart: { type: reduction, percent: 81, caption: "Major incidents, year over year" }
+- id: proficiency
+  order: 2
+  figure: "15"
+  unit: "%"
+  headline: "Rise in reading and math proficiency over two years"
+  context: "Immaculate Conception School, 2023–2025, through monthly professional development, coaching cycles and MAP Growth data (a national reading and math test given several times a year)."
+  span: multi-year
+  chart: { type: span, from: "2023", to: "2025", caption: "Two school years" }
+- id: afterschool
+  order: 3
+  figure: "50"
+  unit: "%"
+  headline: "Growth in after-school participation"
+  context: "Immaculate Conception School, 2023–2025: from about 80 to about 120 students, through enrichment programming and community partnerships."
+  span: multi-year
+  chart: { type: before-after, before: 80, after: 120, beforeLabel: "2023", afterLabel: "2025", max: 120, beforeText: "about 80", afterText: "about 120" }
+- id: zeta-writing
+  order: 4
+  figure: "51.1"
+  unit: "%"
+  headline: "Of eighth graders earned full credit on a written response, up from 37.2%"
+  context: "A South Bronx charter middle school, fall 2026: Quiz 4 (32 of 86 students) to Quiz 6 (48 of 94), reported October 30. Different groups of students sat each quiz."
+  span: short-cycle
+  chart: { type: share-pair, before: 37.2, after: 51.1, beforeLabel: "Quiz 4", afterLabel: "Quiz 6", beforeN: "32 of 86", afterN: "48 of 94" }

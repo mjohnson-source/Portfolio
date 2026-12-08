@@ -17,3 +17,15 @@ Routine choices made along the way, recorded so Morris can see them.
   4. Moments of delight: Ctrl/Cmd K jump menu, one-minute version switch, reading progress line on case studies, dry humour on the 404 page and copy-email confirmation.
   5. No other changes. Palette kept as given; Royal never used for text or meaningful lines on Midnight or Navy (1.69:1 on Midnight).
 - **2026-12-08** Stack: Astro with content collections, plain CSS on custom properties, static output, Netlify free plan. Résumé PDF and the Zeta exhibits PDF generated at build from the same content. No contact form at launch.
+- **2026-12-08** Domain: Morris registered **morrisajohnson.com**. It is the canonical address in the build (`astro.config.mjs`). Connecting it to Netlify (DNS, HTTPS, redirect from mjohnson.netlify.app) happens in Round 3.
+- **2026-12-08** Round 2 build choices:
+  - Content model: one YAML file per role; case studies as Markdown with four typed steps; every Zeta figure stored as text in `src/content/evidence/zeta.json` so "89.0" never becomes "89".
+  - Charts are HTML and CSS (bars, columns, diverging bars, nested squares, unit grid) rather than SVG, so labels stay readable at every width. Only the widening circle is SVG.
+  - Sequences: a sticky stage plus steps; the stage only appears on wide screens with motion allowed and JS on. Otherwise each step shows its own finished visual (stacked).
+  - The narrative is the opening step of the widening-circle sequence, with all seven rings drawn faintly from the start, so the circle reads as one picture and lights ring by ring.
+  - Draft pages are left out of the production build. `SHOW_DRAFTS=1` builds a private preview with a banner.
+  - PDFs (résumé, Zeta exhibits), the share image and icons are rendered by Playwright from the built pages after `astro build`.
+  - `evidence-check.md` is regenerated on every build and fails the build on any mismatch.
+  - Fonts: only the Latin subsets are self-hosted (about 92 KB in all); the @fontsource packages were removed after copying.
+  - Security: strict CSP. The one inline script is allowed by hash; the email address is assembled by script, with a "[at]" text fallback.
+  - Locations shown only where the résumé gives them.

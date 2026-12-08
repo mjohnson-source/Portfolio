@@ -1,0 +1,29 @@
+# How I lead: three or four principles, each tied to a concrete example.
+- id: data
+  order: 1
+  title: "Data names priorities for *support*, not punishment."
+  body: "Evidence is how I decide where help goes first: which skill, which students, which teachers. It is never a verdict on the people being measured."
+  exampleLabel: "Immaculate Conception School, 2023–2025"
+  exampleFigure: "15%"
+  example: "Monthly professional development and coaching cycles, guided by MAP Growth and state test data, raised reading and math proficiency 15% over two years."
+- id: routines
+  order: 2
+  title: "Build the *routine*, not the rescue."
+  body: "Heroics don't scale. I design the review, the checklist and the weekly meeting that let ordinary weeks get the job done."
+  exampleLabel: "Special education, Immaculate Conception"
+  exampleFigure: "36"
+  example: "An internal review process for the 36 students who needed special education coordination: every contribution complete and checked before it went to the Committee on Special Education."
+- id: repair
+  order: 3
+  title: "Repair harm, then hold the *line*."
+  body: "Clear shared expectations and restorative practices do more for a school's culture than exclusion does, and they teach the adults as much as the children."
+  exampleLabel: "Immaculate Conception School"
+  exampleFigure: "81%"
+  example: "Shared behavior expectations and restorative practices; major disciplinary incidents fell 81% in one year."
+- id: people
+  order: 4
+  title: "Carry people through *change*."
+  body: "When an organization changes shape, the people in it judge leadership by how well they were looked after."
+  exampleLabel: "A school closing, 2025"
+  exampleFigure: "All"
+  example: "Every student placed in a new school when Immaculate Conception closed; parent coaching meetings for families, and career coaching for staff."
