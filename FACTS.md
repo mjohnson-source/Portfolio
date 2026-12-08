@@ -151,3 +151,12 @@ Notes:
 - The site uses "about 400" (the résumé's figure) and "80%" as given. It does not convert 80% into a student count.
 - The building was leased to Brilla Charter Schools (confirmed).
 - ICS closed at the end of the 2024–25 school year (Morris: "the end of the 2025 school year"). The site says "at the end of the 2024–25 school year" and gives no exact day.
+
+## Special education coordination and student support (answered 2026-12-08)
+
+Morris's account:
+- 36 of 400 students required special education coordination. Which school this was is being confirmed (400 matches Immaculate Conception's enrollment; the question was about Mott Haven Academy).
+- Coordination involved content teachers, related service providers, the Committee on Special Education, and parents.
+- Morris built an internal review process: every party had to complete its contribution so it could be audited and adjusted before being sent to the Committee on Special Education on time.
+- At Brilla, Morris managed the MTSS process (multi-tiered system of supports) at one school, Caritas Elementary: staff questionnaires, behavioral and academic data review, and a Child Study protocol building a holistic picture of each student's academic, behavioral and social strengths and areas of growth, laying the groundwork for tier two and tier three supports under the RTI (response to intervention) model.
+- The Caritas Elementary work is not on the résumé.
