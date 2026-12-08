@@ -117,7 +117,7 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 
 - One headshot.
 - A few photographs (subjects to be listed with the Stage 2 shot list; no identifiable students).
-- The newsletter (which one is being confirmed).
+- The newsletter: the Lead Learner Newsletter (confirmed). The Immaculate Conception family newsletters are not part of the inventory.
 - The improvement plan: Morris asked for it to be removed. It is not shown as an artifact. The three-year improvement plan described on the old site is not on the résumé, so the new site does not mention it unless Morris adds it back.
 - Nothing to upload yet. Shot list arrives at the end of Stage 2.
 
