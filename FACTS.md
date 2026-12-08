@@ -162,3 +162,10 @@ Morris's account:
 - The Caritas Elementary work is not on the résumé.
 
 - At Mott Haven Academy (confirmed): special education coordination for about 30 students in a student body of about 150. Shown as "about 30 of about 150 students."
+
+## Training the adults: Mott Haven Academy (answered 2026-12-08)
+
+- After Morris led the restorative practices rollout, circles became the standard format for advisory groups at Mott Haven Academy. (Advisory: small, regular groups where a staff member meets the same students for check-ins and support.)
+- Morris led the school's equity work with representatives of NYU's Metro Center: monthly staff book clubs and workshops where staff did self-reflective work on racial equity, to inform planning around the care staff gave one another and their students.
+- Not given: how many staff were trained in restorative practices, or over what period. The site does not state a number.
+- Neither item is on the résumé.
