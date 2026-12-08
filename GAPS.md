@@ -17,7 +17,7 @@ Open items the site needs from Morris. Each is asked in Stage 1, one at a time. 
 | 11 | Licenses and certifications | The résumé lists none | Answered, see FACTS.md. No licenses or certifications shown |
 | 12 | Awards, publications, presentations, speaking | Credentials and Writing sections render only if real | Writing: Lead Learner Newsletter, published on the site (see FACTS.md). Needed: the drafts to publish at launch, by the start of Stage 4. No awards, publications or presentations; those sections do not render |
 | 13 | References or endorsements that may be quoted, with permission | "In their words" renders only if real | Reference letter from Abigail Akano received (see FACTS.md). Open: her permission to be quoted publicly by name; Assistant Principal title in the letter vs the résumé |
-| 14 | Consulting work that can be named | Contact welcomes consulting conversations | Open |
+| 14 | Consulting work that can be named | Contact welcomes consulting conversations | Answered, see FACTS.md (advisory work within the Brilla role) |
 | 15 | Image inventory: portrait, photographs, documents, frameworks you can share | Shot list in Stage 2 | Open |
 | 16 | Final set of case studies, and the detail each needs | Selected work | Open |
 | 17 | Evidence from Immaculate Conception or Brilla detailed enough for case studies | Case study depth | Open |

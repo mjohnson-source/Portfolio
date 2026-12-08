@@ -100,3 +100,9 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
   2. "I came to know Morris as a dependable and dedicated leader who could be trusted to follow through on commitments and shoulder significant responsibility."
 - Open: whether she has agreed to be quoted publicly, by name, on the site.
 - Open: the letter says Morris grew "from Academic Dean to Assistant Principal" at Sacred Heart. The résumé gives "Principal in Residence / Academic Dean" and no Assistant Principal title.
+
+## Consulting (answered 2026-12-08)
+
+- Morris's words: "I have consulted with school leaders throughout the Brilla Schools network particularly around data informed decision making, coaching cycles, and school culture planning."
+- Read as advisory work done within the Network Principal role (July 2025 to June 2026), not separate client engagements. Shown on the site as part of that role and as the basis for consulting conversations, not as a list of clients. Morris to correct if it was separate work.
+- Topics: data-informed decision making, coaching cycles, school culture planning.
