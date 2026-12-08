@@ -155,8 +155,10 @@ Notes:
 ## Special education coordination and student support (answered 2026-12-08)
 
 Morris's account:
-- 36 of 400 students required special education coordination. Which school this was is being confirmed (400 matches Immaculate Conception's enrollment; the question was about Mott Haven Academy).
-- Coordination involved content teachers, related service providers, the Committee on Special Education, and parents.
-- Morris built an internal review process: every party had to complete its contribution so it could be audited and adjusted before being sent to the Committee on Special Education on time.
+- At Immaculate Conception (confirmed): 36 of about 400 students required special education coordination.
+- At Immaculate Conception, coordination involved content teachers, related service providers, the Committee on Special Education, and parents.
+- At Immaculate Conception, Morris built an internal review process: every party had to complete its contribution so it could be audited and adjusted before being sent to the Committee on Special Education on time.
 - At Brilla, Morris managed the MTSS process (multi-tiered system of supports) at one school, Caritas Elementary: staff questionnaires, behavioral and academic data review, and a Child Study protocol building a holistic picture of each student's academic, behavioral and social strengths and areas of growth, laying the groundwork for tier two and tier three supports under the RTI (response to intervention) model.
 - The Caritas Elementary work is not on the résumé.
+
+- Mott Haven Academy's scale (number of students coordinated, agencies involved) is not yet known.
