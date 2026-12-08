@@ -10,7 +10,7 @@ Open items the site needs from Morris. Each is asked in Stage 1, one at a time. 
 | 4 | Month the Brilla role ended; correct name ("Brilla Schools Network" on the résumé, "Brilla Public Charter Schools" in the Zeta introduction) | Dates and names must match the résumé exactly | Answered, see FACTS.md |
 | 5 | Discipline: starting and ending counts, and which school year | Needed before the 81% result gets a chart | Decided: show 81% as stated, no counts. Unresolved: recalled counts (about 35 to 19, about 46%) do not match 81%; worth checking against a source before interviews. School years still unknown |
 | 6 | Proficiency: starting and ending rates, and whether 15 means percent or percentage points | Needed before the 15% result gets a chart | Decided: state as on résumé, no rates or chart |
-| 7 | After-school growth: the time span for about 80 to 120 students | Context for the 50% result | Open |
+| 7 | After-school growth: the time span for about 80 to 120 students | Context for the 50% result | Answered: 2023 to 2025, see FACTS.md |
 | 8 | Budget and operational scope as principal, if shareable | Scale for readers outside schools | Open |
 | 9 | Adults developed: confirm the wording (22 teachers coached and evaluated; 11 educators supervised and coached; 20 teacher candidates and 26 preservice teachers) | Proof at a glance | Open |
 | 10 | Budget management, grants and contracts, fundraising, board work | Program director roles ask; added only if you confirm | Open |

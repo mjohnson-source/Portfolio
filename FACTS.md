@@ -41,3 +41,8 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 
 - Stated exactly as on the résumé: ELA and math proficiency rose 15% over two years, through monthly professional development, coaching cycles, and MAP Growth data. "ELA" and "MAP Growth" get plain-language glosses.
 - No starting or ending rates and no chart. Whether 15 means percent or percentage points stays unspecified, so the site never says "points."
+
+## After-school participation (confirmed 2026-12-08)
+
+- Grew 50%, from about 80 to 120 students, between 2023 and 2025 (the two years as principal at Immaculate Conception), through enrichment programming and community partnerships.
+- Eligible for a simple before-and-after chart, labelled "about 80" and "about 120".
