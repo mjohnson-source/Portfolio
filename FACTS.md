@@ -54,3 +54,11 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 - Supervised 24 educators plus 27 other staff: related service providers, cafeteria staff, custodial staff, and after-school staff.
 - Not on the résumé. Morris may want to add it there too.
 - The site states "24 educators and 27 other staff" as given; it does not add them into a single total unless Morris confirms one.
+
+## Adults developed (confirmed 2026-12-08)
+
+- Sacred Heart: coached and evaluated 22 K–8 teachers.
+- Zeta: supervised and coached 11 educators in grades 6–8 (English and History).
+- Teachers College: designed certification-aligned seminar curricula for 20 teacher candidates.
+- Teachers College: led 12 workshops for 26 preservice teachers.
+- The 20 and the 26 are two different classes, so they are separate people. Wording confirmed as above.

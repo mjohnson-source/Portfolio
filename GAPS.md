@@ -12,7 +12,7 @@ Open items the site needs from Morris. Each is asked in Stage 1, one at a time. 
 | 6 | Proficiency: starting and ending rates, and whether 15 means percent or percentage points | Needed before the 15% result gets a chart | Decided: state as on résumé, no rates or chart |
 | 7 | After-school growth: the time span for about 80 to 120 students | Context for the 50% result | Answered: 2023 to 2025, see FACTS.md |
 | 8 | Budget and operational scope as principal, if shareable | Scale for readers outside schools | Answered, see FACTS.md |
-| 9 | Adults developed: confirm the wording (22 teachers coached and evaluated; 11 educators supervised and coached; 20 teacher candidates and 26 preservice teachers) | Proof at a glance | Open |
+| 9 | Adults developed: confirm the wording (22 teachers coached and evaluated; 11 educators supervised and coached; 20 teacher candidates and 26 preservice teachers) | Proof at a glance | Confirmed, see FACTS.md |
 | 10 | Budget management, grants and contracts, fundraising, board work | Program director roles ask; added only if you confirm | Open |
 | 11 | Licenses and certifications | The résumé lists none | Open |
 | 12 | Awards, publications, presentations, speaking | Credentials and Writing sections render only if real | Open |
