@@ -187,3 +187,8 @@ Morris's account:
 | Related service providers | specialists such as speech, occupational and counseling therapists |
 
 Zeta terms (spiral quiz, pass rate, full credit, standards codes) are settled in Stage 6.
+
+## Zeta verification checklist
+
+1. Permission to publish (2026-12-08): Morris confirms he has permission from Zeta to publish the aggregate data. Form of the permission not stated; Morris advised to keep a written record of it. The chapter may launch once the rest of the checklist and the evidence-check sign-off are complete.
+2. Brilla name: "Brilla Charter Schools" (answered earlier, see "Brilla name").
