@@ -149,4 +149,5 @@ Morris's account:
 
 Notes:
 - The site uses "about 400" (the résumé's figure) and "80%" as given. It does not convert 80% into a student count.
-- Open: who leased the building (Brilla?), and the closing date (assumed June 2025, the end of Morris's principalship; to confirm).
+- The building was leased to Brilla Charter Schools (confirmed).
+- Open: the closing date (assumed June 2025, the end of Morris's principalship; to confirm).
