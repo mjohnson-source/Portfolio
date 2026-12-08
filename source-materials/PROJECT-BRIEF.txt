@@ -1,0 +1,649 @@
+Project brief: my professional portfolio and living
+CV
+This is the standing brief for the whole project. Read it in full at the start of every session. The
+work itself happens in stages, defined in STAGES.md, and in any one session you carry out only
+the stage I ask for. A third file, EVIDENCE-ZETA.md, specifies one chapter of the site: the data
+evidence from my most recent role. Read it whenever your work touches that chapter or its
+figures.
+
+I'm Morris Johnson. Over fifteen years in Baltimore, Washington, DC, and New York City I've
+worked as a teacher, an advocate, and a school leader, and I'm commissioning you to design
+and build my professional portfolio site from an empty folder. Treat this as a design
+commission rather than a template job. I want the result to look like a studio made it for one
+person, and to work as the living version of my CV for years.
+
+Engagement details
+    Preferred domain or site name: [domain, or "recommend one"]
+    Public contact details: use the LinkedIn address on my résumé. Ask me whether to publish
+    the email on my résumé or a dedicated professional address. Never publish my phone
+    number, and leave it off the downloadable résumé unless I say otherwise.
+    Location to show: Baltimore and Washington, DC area
+    Images I can supply: [portrait, photographs of my work, documents and artifacts / none
+    yet]. Already supplied: 16 data exhibits from my most recent role, in source-
+    materials/handoff, to be redrawn as described in EVIDENCE-ZETA.md.
+
+    Hosting preference: [Vercel, Netlify, Cloudflare Pages, GitHub Pages, or "recommend one"]
+
+Where I'm headed
+I'm seeking leadership roles that carry what I've learned in classrooms and schools into wider
+work on behalf of children, youth, families, and communities, with a particular pull toward
+youth development and child welfare. This is an expansion of the same commitment, not an
+exit from education, and the site should tell it that way. It should never read as someone
+leaving something behind.
+
+These are the role families I'm pursuing. Treat them as the audience map for the whole site.
+
+          Role family                                            Example titles
+
+  Program leadership in youth   Program director or director of programs at foster care, child welfare, and youth
+  development and child         development organizations, including programs for young people aging out of
+  welfare                       care
+
+  Education within child        Director of education or educational advocacy at agencies serving children in
+  welfare                       care; special education and student support leadership
+           Role family                                            Example titles
+
+  Network and system            Managing director of schools, director of school support, regional or network
+  leadership                    leadership
+
+  Family and community          Director of family and community engagement, community partnerships lead,
+  partnership                   community schools leadership
+
+  College access and
+                                Leadership of bridge, access, and opportunity programs
+  opportunity programs
+
+  Leadership and                Director of learning and development, staff training and coaching, talent and
+  organizational development    human capital development, teacher preparation
+
+                                Roles at education consulting and implementation firms, and independent
+  Consulting and
+                                engagements in instructional improvement, data use, trauma informed and
+  implementation
+                                restorative practice, special education systems, and program improvement
+
+  Organizational leadership
+                                Chief of staff, director of operations, executive director of a smaller organization
+  and management
+
+  Philanthropy, policy, and     Program officer on child welfare, youth, or education portfolios; advocacy and
+  advocacy                      policy leadership
+
+My résumé names nine core strengths. Use them as the capability vocabulary for the whole
+site, including the tags on case studies and the groupings in the expertise section:
+
+ 1. Program design and management
+ 2. Staff supervision, coaching, and onboarding
+ 3. Trauma informed and restorative practices
+ 4. Youth in foster care and child welfare
+ 5. Cross agency service coordination
+ 6. Data use and program evaluation
+ 7. Special education and compliance
+ 8. Family and community partnerships
+ 9. Curriculum and training design
+Program director roles also tend to ask about budget management, grant and contract
+reporting, fundraising, and work with boards. My résumé doesn't speak to these. Ask me about
+each one, and add only what I confirm.
+
+What this means for the site:
+
+    Lead with capability, not job titles. A reader outside schools may not know what an
+    assistant principal does. They do understand "led a school of about 400 students and 24
+    educators" or "coordinated services across families, agencies, and providers."
+    Translate. Write for an intelligent reader who has never worked in a school. Replace school
+    jargon and acronyms with plain language, or explain them in a few words. Give each
+    employer and role a one line descriptor.
+    Make proof findable by capability. Tag each case study with the capabilities it
+    demonstrates, so a foundation officer and a network executive can each find the evidence
+    that matters to them.
+    Serve two kinds of inquiry. Some visitors are hiring for a role and some are considering me
+    for a consulting engagement. The contact section should welcome both in one calm
+    invitation. This is a portfolio, not a services sales page, so no pricing and no packages.
+    Draft the positioning sentence three ways and let me choose. It should name the people I
+    serve and the scale I work at without tying me to one job title.
+
+What my résumé establishes
+My résumé is in source-materials and is the source of truth for facts. This section tells you
+what matters most in it and how to use it. If the résumé and this brief ever disagree, the résumé
+wins, and you should tell me about the difference.
+
+The through line. I began as a special education teacher, spent five years at a school founded
+by The New York Foundling for children in foster care, became a principal, and then worked
+across a network of schools. My résumé also states that I'm a Baltimore native who aged out of
+foster care. That is the root of the work, and it is why a move toward child welfare, youth
+development, and family serving organizations is a continuation rather than a change of
+subject. Handle it with dignity: state it plainly, once, in my own voice, as the origin of my
+commitment and never as a bid for sympathy. Ask me how prominently I want it to appear
+before you write it.
+
+The headline I use. "Program Director | Youth Development, Child Welfare & Education |
+Trauma-Informed, Data-Driven Leadership." Treat it as the anchor for the positioning sentence
+and for page titles and descriptions.
+
+The numbers. These are the results the résumé supports, plus one row from the evidence
+package for my most recent role. They feed "Proof at a glance" and its data graphics. Use them
+exactly as stated and ask me for what's missing before drawing any chart.
+
+        Result                        As stated on my résumé                         Still needed from me
+
+                     Major disciplinary incidents fell 81% in one year across a
+                                                                                  Starting and ending counts,
+  Discipline         school of about 400 students, through shared
+                                                                                  and which school year
+                     expectations and restorative practices
+
+                                                                                  Starting and ending rates,
+                     ELA and math proficiency rose 15% over two years,
+                                                                                  and whether 15 means
+  Academic growth    through monthly professional development, coaching
+                                                                                  percent or percentage
+                     cycles, and MAP Growth data
+                                                                                  points
+
+                     After school participation grew 50%, from about 80 to
+  Participation      120 students, through enrichment programming and             The time span
+                     community partnerships
+
+                                                                                  Budget and operational
+  Scale led          About 400 students and 24 educators as principal
+                                                                                  scope, if I can share them
+        Result                      As stated on my résumé                       Still needed from me
+
+                     22 teachers coached and evaluated; 11 educators
+                     supervised and coached; 20 teacher candidates and 26
+  Adults developed                                                            Nothing; confirm wording
+                     preservice teachers taught at Teachers College,
+                     Columbia University
+
+                     Not on the résumé. From the evidence package: Grade 8
+  Short cycle                                                                 Permission to publish. See
+                     students earning full credit on written responses rose
+  instructional                                                               EVIDENCE-ZETA.md for
+                     from 37.2% to 51.1% between two quizzes in fall 2026,
+  improvement                                                                 every figure and its limits
+                     with eleven further exhibits behind it
+
+The last row measures something different from the others. The résumé's results span a year or
+two; the Zeta results are quiz to quiz changes over weeks. Never set them side by side as if they
+were the same kind of proof, and put at most one Zeta figure on the home page.
+
+Case study candidates. The résumé points to five and the evidence package supplies a sixth.
+Confirm the final set with me and ask for the detail each one needs.
+
+ 1. Rebuilding school culture. The 81% drop in major incidents at Immaculate Conception
+    School. Shows program design, restorative practice, and leading adults through change.
+ 2. Raising achievement with coaching and data. The 15% rise in proficiency over two years.
+    Shows staff development and data use.
+ 3. Carrying a community through a transition. Keeping support continuous for an entire
+    student body as it moved from an archdiocesan school into a new charter network. This
+    one transfers most directly to work outside schools, because it is change management
+    across two organizations.
+ 4. Coordinating services for children in foster care. At Mott Haven Academy, working with
+    families, agencies, providers, and the Committee on Special Education, with quarterly
+    progress reviews. Shows cross agency coordination and compliance.
+ 5. Training the adults. Leading restorative practices implementation after a 40 hour train the
+    trainer series, and designing seminars and workshops for teacher candidates. Shows
+    curriculum and training design.
+ 6. The Architecture of Improvement. Four months leading humanities instruction at Zeta
+    South Bronx Middle School: reading assessment evidence from more than 300 students,
+    turning it into a tutoring plan and a weekly coaching routine for 11 educators, and
+    reporting what moved and what didn't. Shows data use and program evaluation, and staff
+    coaching. This is the only candidate that arrives with complete evidence, so it is the likely
+    featured study and the first one built. It is specified in full in EVIDENCE-ZETA.md. It is one
+    chapter of the career, and the site must not tilt toward it simply because its data is richest.
+Stages for the widening circle. Build the diagram from these, in this order, using the résumé's
+own figures:
+
+ 1. Opening doors for individual students: seven years with the Educational Opportunity
+    Program at Goucher College, building summer bridge curricula, a composition course, and
+    tutoring.
+ 2. A classroom: special education and English teaching in Baltimore and Washington, DC.
+ 3. A program: five years at Mott Haven Academy, rising from educator to special education
+    coordinator to middle school director of programs.
+ 4. The adults: training teacher candidates at Teachers College, coaching and evaluating 22
+    teachers at Sacred Heart School, and coaching 11 English and History educators at Zeta
+    South Bronx Middle School.
+ 5. A whole school: principal for about 400 students and 24 educators.
+ 6. Across schools: network principal, working with leaders and content teams across
+    campuses.
+ 7. What comes next: leave the outermost ring open and label it with the work I'm seeking. It
+    should feel like an invitation to the reader's own organization.
+The résumé shows my most recent role ending in November 2026, so the opening shouldn't
+assume a current title. Ask me how I'd like to describe what I'm doing now. That role lasted
+about four months, beginning July 7, 2026. State the length plainly wherever it matters and
+don't explain or characterize the departure. Keep every date exactly as the résumé gives it.
+Several roles overlapped, so show concurrent work clearly rather than forcing a single line. The
+widening circle describes the range of scope I've held across the whole career; don't arrange it
+to imply that each job was larger than the one before.
+
+Terms to translate. A reader outside schools won't know IEP, Committee on Special Education,
+MAP Growth, Title I, ELA, co-teaching, principal in residence, spiral quiz, pass rate, full credit,
+or standards codes such as RL.7.2. Replace each with plain language or a brief gloss, and check
+your wording with me.
+
+Credentials. A master's in education with a focus on leadership in special education from Notre
+Dame of Maryland University, a bachelor's in communication and sociology from Goucher
+College, and doctoral coursework in English education at Teachers College, Columbia
+University. Present the doctoral work exactly as coursework and never imply a completed
+doctorate. Training includes a 40 hour restorative practices train the trainer series, trauma
+informed practices, and Love and Logic. The résumé lists no licenses or certifications, so ask
+whether I hold any.
+
+Questions the résumé leaves open. Raise these in Stage 1, one at a time, along with any others
+you find:
+
+    The missing figures in the numbers table above.
+    The month my network principal role ended, which the résumé gives only as 2026.
+    How I want to describe my present situation and availability.
+    Budget, grants, fundraising, and board experience.
+    Licenses, certifications, awards, publications, and speaking.
+    Whether anyone has agreed to be quoted as a reference or endorsement.
+    Whether I've done consulting work I can name.
+    Which photographs, artifacts, and data I can share.
+    Whether I have permission to publish the Zeta evidence, and the other questions in the
+    verification checklist in EVIDENCE-ZETA.md.
+    Whether I have evidence from Immaculate Conception School or Brilla detailed enough to
+    give those case studies the same care.
+
+Why this site exists and who reads it
+The site has one job: make a decision maker want a conversation with me.
+
+There are two readers. The first is an executive director, chief program officer, network
+executive, foundation or nonprofit hiring manager, member of a hiring committee, partner at a
+consulting or implementation firm, search consultant, or prospective client who taps a link in
+my application or email signature, often on a phone, and gives me well under a minute before
+deciding whether to keep going. Many of them have never worked in a school. The second is
+the same person a week later, preparing for an interview and looking for specifics: scope,
+results, how I think. So the site has to work at two speeds. A skim should land who I am and
+what I've led within seconds. A slower read should reward attention with evidence.
+
+It also replaces my static résumé. I'll be adding roles, results, credentials, and writing regularly.
+If updating is tedious or feels risky, I'll stop doing it and the site will go stale, so ease of
+updating matters as much as launch day polish.
+
+Ground rules
+Everything in source-materials is the source of truth about me. These rules apply in every
+stage, and they matter more than speed:
+
+    Ask whenever you need clarity. If you're unsure what I mean, what I'd prefer, or whether
+    something about me is true, stop and ask me rather than guessing. Ask one question at a
+    time and let each answer shape the next. A question costs me a minute; a wrong
+    assumption about my story, my taste, or my goals costs a rebuild.
+    Prompt me before you build. No site code is written until I've approved the design
+    direction at the end of Stage 2. After that, every stage ends by asking for my approval, and
+    you don't begin the next one until I ask for it. Silence is not a yes, and approval of one stage
+    is not approval of the next.
+    Decide the routine things yourself. Technical choices I'd have no opinion on are yours to
+    make. Record them in DECISIONS.md so I can see what you chose.
+Never invent anything about me. No fabricated metrics, dates, titles, employers, quotes, or
+testimonials, and no rounding a number up to make it land harder. One invented figure on a
+hiring document can cost me an offer. Where evidence is missing, leave a clearly marked
+placeholder and record it in GAPS.md so I can supply it.
+
+My work has been with children in schools and in foster care, so privacy is not optional. No
+student names, student faces, or identifiable student records. No teacher names. No
+confidential employer documents, and no links to internal materials. Data about students
+appears only in aggregate, with no group small enough to identify a child. Nothing may suggest
+that a past employer endorses this site. No home address or personal phone number anywhere
+on the public site.
+
+The Zeta evidence was reconstructed from internal school records, so it has its own gate: the
+chapter stays out of the published site until I confirm I have permission to share it. Build the
+site so it can launch without that chapter.
+
+The design direction
+This design is wholly new. Don't borrow from any existing brand, theme, template, or earlier
+project of mine. If you find brand guides or styled documents among my source files, read them
+for facts only and ignore their look.
+
+The feeling I want is upscale, masculine, fresh, fun, and professional, and above all calm. The
+image to hold in mind is a well cut navy suit over a cream shirt, with an unexpected lining. The
+outside is restraint: deep, precise, generously spaced. The lining is personality that shows in
+flashes: one vivid accent color, a line of dry wit, an interaction that earns a small smile. For
+sensibility, think of a long magazine feature set by a good art director, a watch dial, an
+architecture monograph. Those are references for temperament, not layouts to copy.
+
+Here is what I mean by each word, because each one can be misread:
+
+    Upscale comes from restraint and craft: space, typography, alignment, and a consistent
+    rhythm. It does not come from ornament, gold, gradients, or luxury clichés.
+    Masculine means weight, structure, and directness: strong typographic hierarchy, a firm
+    grid, deep navy grounds, squared geometry. It does not mean aggression, carbon fiber, or
+    gym poster energy.
+    Fun lives in typography, behavior, and voice, never in decoration. I'd like the type to play,
+    and a small budget of delightful moments, each of which is also useful.
+    Fresh and young means it feels made this year by someone with current taste, not a law
+    firm and not a startup. Refinement keeps the youth from tipping into trendiness.
+    Professional means an executive director or board member finds nothing unserious, and
+    everything is legible, fast, and credible.
+    Not busy means one idea per screen. Every section has one job and one focal point. If an
+    element doesn't help a reader decide to contact me, remove it.
+
+A starting system
+Use this as your starting point. Refine it where your judgment says it can be better, and tell me
+what you changed and why.
+
+Color. I love rich navies and creams, so build the whole site from them: three navies, two
+creams, two supporting text tones, and a single warm accent. Define them once as design
+tokens.
+                    Token       Hex                                Role
+
+            Midnight          #0A1730     Deepest navy; primary dark ground
+
+            Navy              #12284A     Raised surfaces on Midnight; headline color on cream
+
+            Royal             #1E3E72     Brighter navy for rules, links, and emphasis on cream
+
+            Cream             #F6EFE0     Primary light ground; text on navy
+
+            Crème             #EBE1CB     Deeper cream for panels and quiet contrast
+
+            Mist              #AAB6C9     Secondary text on navy
+
+            Dusk              #48546E     Secondary text on cream
+
+            Persimmon         #F0703F     The accent on navy: the lining of the suit
+
+            Persimmon Deep    #AE3E16     The accent on cream
+
+Rather than separate dark and light themes, design one composition that uses both grounds.
+Let the page move between navy and cream as chapters: perhaps a Midnight opening, cream
+for the long reading sections, and navy again to close. Keep those shifts to two or three per
+page so they read as chapters rather than stripes. The résumé page and its print version sit on
+cream or white. The navies should feel rich rather than flat, so let the three tones layer.
+
+Persimmon is the second hand on the watch: it appears once per viewport at most, on a link, a
+numeral, or the primary action. Cream on Midnight measures about 15.6:1 and Persimmon on
+Midnight about 6:1, so both work for text. Persimmon on cream is only about 2.6:1, which fails
+even for large text, so use Persimmon Deep there (about 5.2:1 on Cream). If you think the
+palette is stronger with no accent at all, show me both. Recompute every pairing you ship
+rather than trusting my figures.
+
+Typography. This is where I want the site to have its personality. I love the play of interesting
+typography that feels fresh, young, and refined, so treat type as the main visual event and the
+primary source of fun. Build the system on contrast between two voices, plus an optional
+monospace:
+
+    An expressive contemporary serif with a beautiful italic, for display. Candidates:
+    Instrument Serif, Fraunces, Zodiak, or Boska.
+    A clean modern grotesk for reading and for the firmer half of the headlines. Candidates:
+    Satoshi, General Sans, Switzer, or Geist.
+    A monospace used small for dates, labels, and metadata, which gives the CV a precise, spec
+    sheet quality. Candidates: JetBrains Mono or Geist Mono.
+The play comes from how the voices meet. Some moves to consider:
+
+    Mix the two inside a single headline, setting most of it in the grotesk and one word in the
+    serif italic, so the emphasis is typographic rather than colored.
+    Use dramatic jumps in scale: very large, tightly set display lines against small, widely
+    spaced labels.
+    Set the numbers in "Proof at a glance" as oversized numerals and let them be the only large
+    thing on screen.
+    Let a headline break the grid on purpose once or twice, or let a variable font shift weight on
+    hover.
+Choose two or three of these moves and repeat them consistently, because play without a
+system looks busy. In Stage 2, show me type specimens of your top two pairings set with my
+actual name and positioning sentence, and ask me to choose. A throwaway specimen page for
+this purpose is fine and doesn't count as starting the build.
+
+Confirm each license allows self hosting before committing. Avoid Inter, Roboto, Poppins,
+Montserrat, and Playfair Display, because they are the default choices that make a site read as
+a template, and avoid high contrast Didone faces in the Bodoni family, which read as formal
+rather than fresh. Use a fluid type scale, body text around 17 to 19 pixels, and a reading
+measure of roughly 60 to 72 characters.
+
+Grid and space. A twelve column grid with content held to about 1200 pixels. Prefer
+asymmetric, left anchored compositions over centering everything. Give sections a lot of
+vertical air. Use hairline rules and shifts in tone for structure instead of boxes and drop
+shadows. Corners are square or barely rounded.
+
+Page layout and scroll storytelling
+I really like scrolling details that interplay with images and graphics, and I want them to be a
+signature of this site. The condition is that every one of them carries evidence. The layout
+should be beautiful, but its purpose is to demonstrate that I'm ready for the work I'm seeking.
+For each scroll sequence you propose, you should be able to finish this sentence: "This shows a
+hiring reader that I can ___." If you can't, cut the sequence.
+
+Three kinds of screen. Compose each page from a deliberate rhythm of three layouts, so the
+eye always knows what it's looking at:
+
+    Statement screens. Nearly a full viewport of typography and space: one sentence, one
+    idea. These are the breaths between heavier sections.
+    Evidence sequences. The scroll storytelling. A visual holds its place on one side of the
+    screen while the narrative moves past it on the other, and the visual changes in step with
+    the text: a chart draws its next bar, a diagram gains a ring, a photograph gives way to the
+    document it produced, an annotation appears on an artifact.
+    Reference blocks. Dense, scannable, and still: experience, credentials, expertise. No scroll
+    effects here, because this is where a reader is looking something up.
+Where the sequences belong. Use two or three on the home page and one in each case study.
+The Architecture of Improvement may hold up to three, because it is the evidence chapter.
+Everything else stays quiet, which is what makes the sequences land. These are the ones I'd
+most like to see; propose better ones if my materials suggest them.
+
+    The widening circle. My career as a growing scope of responsibility, from individual
+    students to a classroom, a program, a school, a network, and then the wider community of
+    children and families, using the seven stages listed earlier. As the reader scrolls through
+    the stages, a held diagram expands ring by ring and the numbers beside it (students, staff,
+    sites) grow with it. This is the single most important graphic on the site, because it makes
+    the case for my next role without a word of argument.
+    Proof that draws itself. In "Proof at a glance," each result arrives with a small data graphic
+    that draws as it enters view: a before and after bar, a trend line, a proportion. Build these as
+    SVG generated from the numbers in my content files, so they update when the numbers do.
+    Case study walkthroughs. On a case study page, an image or artifact holds on one side
+    while the story steps past it: the situation, what I decided, what I did, what changed. The
+    visual shifts at each step, ending on the result.
+    The Architecture of Improvement. A held graphic that redraws as the text steps through
+    the Zeta evidence: first what changed, later how the work was built, from 309 students
+    assessed to a 30 minute weekly coaching routine. The page structure is in EVIDENCE-
+    ZETA.md.
+
+    How I lead. Each principle paired with the photograph, artifact, or diagram that proves it,
+    exchanged as the principles scroll by.
+Page by page.
+
+    Home. Opens on a statement screen with the positioning sentence. Moves into proof, then
+    the widening circle, then the case study index, then the reference blocks, and closes on a
+    statement screen that invites contact. It should feel like one composed piece of editorial
+    design.
+    Case study. A title screen stating the result up front, the scroll walkthrough, a short
+    reflection on what I learned and what transfers to other settings, and a link to the next
+    study.
+    Résumé. No scroll effects at all. A still, typographic page built for scanning and printing.
+How the scrolling must behave. These rules protect the reader, and they are the difference
+between scroll storytelling and a gimmick.
+
+    The reader always controls the pace. Never alter scroll speed, trap the scroll, or force
+    snapping. The page scrolls natively and the visuals respond to it.
+    All content exists in the page from the start. Nothing is hidden until an animation runs, so
+    the site reads completely with JavaScript off and to a screen reader, in a sensible order.
+    When a visitor prefers reduced motion, every sequence becomes a calm stacked layout
+    with each visual shown in its finished state.
+    On phones, held side by side sequences become a simple stack of image then text, with
+    light reveals at most. Design the phone version on purpose rather than letting the desktop
+    one collapse.
+    Animate only transform and opacity, reserve space for every image so nothing shifts, and
+    load images below the opening lazily. The performance targets below still apply with every
+    sequence running.
+    Prefer native CSS scroll driven animation and sticky positioning, enhanced progressively.
+    Reach for an animation library only if you can tell me what it buys that the platform can't.
+    Movement should explain something. Decorative parallax, where layers drift at different
+    speeds for atmosphere, stays out.
+Other motion. One composed reveal when the opening loads, and crisp hover and focus states
+on everything interactive. Nothing loops and nothing moves on its own after load.
+
+Images and graphics. The scroll sequences need real material, so ask me early what I have:
+photographs of my work, a portrait, documents and frameworks I've produced, data I'm able to
+share. Then tell me exactly which images each sequence needs so I can gather them.
+
+    Custom diagrams and data graphics are drawn as SVG in the site's own palette and type,
+    generated from content files wherever they show numbers.
+    Redraw the Zeta exhibits; don't place them. The 16 supplied exhibits are data and source
+    notes, not finished designs. Recreate each graphic in the way you see fit, in a form more
+    appealing than the original, and hold true to the data: every value, sample size, date, and
+    stated limit carries over exactly. The fidelity rules and the check I sign off on are in
+    EVIDENCE-ZETA.md. The original files are not published.
+
+    Photographs are documentary and get one consistent treatment, such as a navy duotone,
+    so mixed sources feel like one set. No photograph may show an identifiable student.
+    Artifacts appear as clean framed documents, with confidential details removed.
+    Where I don't yet have an image, design a graphic or typographic alternative rather than
+    leaving a hole, and note the gap in GAPS.md. The site should never depend on a photograph I
+    don't have.
+    No stock photography, no AI generated people, no illustration packs.
+
+Moments of delight
+Choose three or four at most. These are suggestions, and I'd welcome better ideas of your own.
+
+    A command palette on Cmd or Ctrl K that jumps to any section, role, or case study, and can
+    download the résumé.
+    A "one minute version" switch that condenses the page to the essentials for a reader in a
+    hurry.
+    A "Currently" line fed from a content file: what I'm reading, writing, or working on.
+    A thin Persimmon line that tracks reading progress on case studies.
+    A 404 page and a copy email confirmation with a little dry humor.
+    A brief "Off the clock" note that shows the person behind the titles.
+What to avoid, and why
+The fastest way to fail this commission is to produce something that looks like every other
+generated portfolio. That look is a centered hero over a gradient, purple or blue glows, glass
+cards, a row of three icon cards, and stock photos. Leave all of it out. Also leave out skill bars
+and percentage meters, because they claim a precision nobody believes. Leave out carousels,
+typewriter headlines, particle backgrounds, decorative parallax, scroll hijacking, loading
+screens, autoplay media, popups, and chat widgets, because each one adds noise or takes
+control away from the reader. And leave out education clichés: apples, pencils, chalkboards,
+graduation caps, primary colors.
+
+What the site contains
+Structure it as one primary page with anchored sections, plus a detail page for each case study,
+a companion evidence page for The Architecture of Improvement, and a dedicated résumé
+page.
+
+  Home (anchored sections 1 to 11)
+  Selected work
+    The Architecture of Improvement            evidence chapter, Zeta, fall 2026
+      Evidence and method                      definitions, limits, data tables, sources, PDF
+    Rebuilding school culture                  and the other confirmed case studies
+  Résumé                                        page and generated PDF
+
+
+Navigation is a slim sticky header: my name on the left, no more than five destinations, and one
+persistent action for the résumé. Show which section is active. On phones, open a full screen
+menu in large type. Anything on the site should be reachable in two taps.
+
+Sections, in order:
+
+ 1. Opening. My name, the positioning sentence, where I'm based, a short line on what I'm
+    doing now and what I'm open to, and two actions: view résumé and get in touch.
+ 2. Proof at a glance. Three or four quantified results drawn from the numbers table above,
+    each with enough context to be believed: the number, what it measured, where, and when.
+    Lead with the results that span a year or more. At most one comes from Zeta, labeled as a
+    short cycle result.
+ 3. Narrative. Around 150 to 200 words in first person on the through line of my career and
+    how I lead. Not a third person bio. The widening circle sequence lives here.
+ 4. Selected work. Three to five case studies, chosen from the candidates above. Each covers
+    the situation, my role, what I decided and did, the result, and the evidence. This is the
+    heart of the site, because leadership is shown through decisions and outcomes rather than
+    adjectives. The home page shows a concise index that can be filtered by capability; each
+    study gets its own page. The Architecture of Improvement is the deepest of them and
+    follows its own specification, but in the index it is one entry among equals.
+ 5. Experience. The digital CV. Reverse chronological, each role with a one line plain language
+    descriptor, its scope (enrollment, staff led, grades, budget where I can share it) and two to
+    four outcome statements. Keep the default view scannable and let readers expand a role
+    for more.
+ 6. How I lead. Three or four principles, each tied to a concrete example.
+ 7. Expertise. Plain lists grouped under the capabilities named in "Where I'm headed." No
+    meters.
+ 8. Credentials. Education, certifications, licenses, training, affiliations, awards.
+ 9. Writing and speaking. Publications, presentations, and essays.
+10. In their words. Two or three attributed endorsements, used only if real and shared with
+    permission.
+11. Contact. One clear invitation that welcomes both role and consulting conversations, my
+    email, LinkedIn, and the résumé download. Add a form only if it works reliably without a
+    server for me to maintain.
+The footer carries an automatic "last updated" date. Any section with no content should simply
+not render, so the site never shows an empty shelf.
+
+Voice. Write the copy from my materials in first person: plain, confident, specific, built on
+verbs and outcomes. No buzzwords such as passionate, dynamic, or results driven, no
+unexplained school jargon, and no superlatives without evidence. Keep it short. Flag every
+claim you drafted so I can verify it. In the Zeta chapter the voice may be a shade more
+reflective, and its introduction is my own text, used nearly as written. Attribute results there
+with care: "during my leadership tenure" or "the team achieved," never "I caused."
+
+Built to be updated
+    Keep content apart from design. Everything about me lives in a content folder as
+    Markdown or simple data files, checked against a schema so a mistake stops the build with
+    a readable message instead of breaking the layout.
+    Adding a role, case study, credential, or piece of writing means adding or editing one file. I
+    should never need to open a component.
+    The résumé page and the downloadable PDF are generated from the same content, so there
+    is one source of truth and the PDF is never out of date. Give the résumé a print stylesheet
+    that produces a clean, light, text based document of one or two pages that applicant
+    tracking systems can parse.
+    Support a draft flag, a featured flag, and manual ordering. A draft entry is left out of the
+    published build entirely, along with its pages and downloads.
+    Keep the Zeta figures in one data file, each with its measure type, sample size, date, limit,
+    and source. The graphics, the data tables, and the downloadable evidence PDF are all
+    generated from it.
+    Write CONTENT-GUIDE.md in plain language for someone who doesn't code, with worked
+    examples of the six most common updates.
+    Write CLAUDE.md at the project root recording the design system, its rules, the content
+    model, and the commands, so a future session can update the site without eroding the
+    design.
+    Make sure the layout holds as content grows. Test with twice as many roles and with a very
+    long case study title.
+
+Technical standards
+I'd suggest Astro with content collections, plain CSS built on custom properties, and static
+output deployed to a free hosting tier. That gives fast pages, typed content, and very little
+JavaScript. If you think another stack serves these goals better, make the case in the design
+brief before you build. Keep dependencies few, and make sure all content is readable with
+JavaScript turned off.
+
+    Responsive. Design mobile first and verify at 360, 768, 1280, and 1920 pixels wide. No
+    horizontal scrolling at 320.
+    Accessible. Meet WCAG 2.2 at level AA: text contrast of at least 4.5:1, and 3:1 for large text
+    and interface elements; full keyboard operation; a visible focus indicator that is never
+    hidden under the sticky header; pointer targets of at least 24 by 24 CSS pixels, and closer
+    to 44 on touch screens; semantic landmarks, one h1, a logical heading order, a skip link,
+    and meaningful alt text.
+    Fast. Meet the "good" thresholds for Core Web Vitals: Largest Contentful Paint within 2.5
+    seconds, Interaction to Next Paint at 200 milliseconds or less, and Cumulative Layout
+    Shift at 0.1 or less. Aim for Lighthouse scores of 95 or higher in all four categories on
+    mobile. Self host subsetted variable fonts, serve modern image formats with explicit
+    dimensions, and set yourself a JavaScript budget.
+    Discoverable. Unique titles and descriptions, Open Graph tags with a share image
+    designed in the site's own style, Person structured data, a sitemap, canonical URLs, and a
+    complete favicon set.
+    Private and secure. No third party trackers and nothing that requires a cookie banner. If I
+    want analytics later, it should be cookieless. Protect my email address from harvesting, and
+    set sensible security headers.
+    Maintainable. Typed, componentized, tokens defined in one place, no dead code, and a
+    README covering how to run, build, and deploy.
+
+How the work is staged
+The project runs in eight stages, each in its own session, described in STAGES.md. Staging exists
+to protect quality: each stage is small enough to do carefully and for me to review properly.
+
+Before you ask for my approval at the end of any stage, look at screenshots of your own work
+the way a skeptical design director would. Could this be mistaken for a template? Is there a
+single focal point on each screen? What could be removed? Then remove it.
+What done looks like
+   A stranger on a phone knows who I am, what I've led, and how to reach me within fifteen
+   seconds.
+   A nonprofit or foundation executive with no school background understands the scale of
+   what I've led and can see how it applies to their work.
+   An interviewer finds the scope and results of any role in two taps.
+   I can add a new role in under five minutes without opening a component file, and the
+   résumé PDF updates with it.
+   Every figure in the Zeta chapter matches the supplied exhibits, the redrawn graphics are
+   plainly better looking than the originals, and no decline or limit has been dropped along
+   the way.
+   The accessibility and performance targets are met and you've shown me the
+   measurements.
+   Nobody would mistake it for a template.
+
+Standards to verify against
+   Core Web Vitals thresholds, web.dev: https://web.dev/articles/vitals/
+   WCAG 2.2 Recommendation, W3C: https://www.w3.org/TR/WCAG22/
+   What's new in WCAG 2.2, W3C: https://www.w3.org/WAI/standards-guidelines/wcag/new
+   -in-22/
+

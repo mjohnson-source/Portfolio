@@ -1,0 +1,6 @@
+START HERE — PERPLEXITY PORTFOLIO HANDOFF
+1. Extract this ZIP.
+2. In the Perplexity conversation containing your existing portfolio prompt, attach Perplexity_Master_Portfolio_Prompt.md and Morris_Johnson_Complete_Graphics.pdf. Paste or submit the master prompt; ask Perplexity to integrate it with the existing prompt.
+3. Attach Portfolio_Introduction.md and Evidence_and_Graphic_Captions.txt separately if useful. Upload individual PNGs from the graphic folders if building a web portfolio or if Perplexity cannot read ZIP contents.
+4. Retain all PDFs for print and the portfolio appendix.
+This is a self-contained handoff, not a submission to Perplexity. The prior Perplexity master prompt was not available, so the integration instruction explicitly accounts for that. The source register is included, not the confidential original working documents.

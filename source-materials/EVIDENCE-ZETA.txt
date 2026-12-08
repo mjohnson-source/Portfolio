@@ -1,0 +1,765 @@
+Evidence chapter: The Architecture of Improvement
+This file works with PROJECT-BRIEF.md and STAGES.md. It specifies one chapter of my portfolio: the
+evidence from my most recent role, Assistant Principal of Humanities at Zeta South Bronx Middle
+School, July 7 to November 2026. The supporting package is in source-materials/handoff. It holds a
+written introduction, a caption and evidence brief, and 16 data exhibits (12 priority graphics and four
+full page exhibits).
+
+Zeta is a chapter, not the portfolio. The rest of the site follows the brief unchanged.
+
+What the chapter is for
+A hiring reader should finish it believing three things: that I can read evidence precisely, that I can
+turn it into a plan and a routine for the adults who do the work, and that I report results honestly,
+including the ones that went the wrong way. For readers outside schools, that is program evaluation,
+staff coaching, and continuous improvement. Translate it that way.
+
+    Title: The Architecture of Improvement
+    Subtitle: Selected works in instructional leadership, organizational development, and data
+    informed decision making
+    Scope to state up front: about four months, 11 English and History educators, grades 6 through
+    8, assessment evidence from more than 300 students
+    Where it lives: its own page under Selected work, with a companion page called Evidence and
+    method
+
+The introduction
+source-materials/handoff/Portfolio_Introduction.md is my own text. Use it as the opening of this
+chapter with as little change as possible. Preserve the title, the philosophy that data names priorities
+for learning and support rather than punishment, the scope, the three measured results, and the
+closing distinction between observed changes and causal claims. You may adjust punctuation to the
+site's conventions and resolve the employer name question in the checklist below. Any other change
+needs my approval, shown as a before and after.
+
+Redraw the graphics
+Treat the 16 supplied exhibits as data and source notes, not as finished designs. I want you to
+recreate every graphic in the way you see fit, holding true to the data, and presented in a more
+appealing way than the originals. The originals are competent report charts on white with teal bars.
+The site deserves better.
+
+What is yours to decide. Chart form, composition, scale, annotation, sequence, and whether to
+merge exhibits into one evolving graphic or split one into several. Use the site's palette, typefaces,
+and grid. Let numerals be large. Let graphics draw themselves on scroll under the rules in the brief. If
+a better form than a bar chart tells the truth more clearly, use it.
+
+What is fixed. Every item below travels with a figure wherever it appears:
+    The values, exactly as supplied. No rounding, no recalculating, no new figures derived from
+    them, and no points invented between checkpoints.
+    The measure type, named in plain words on or beside the graphic.
+    Sample sizes and dates where the source gives them.
+    The limit attached to that figure in the table below, in a visible note.
+    A source line.
+Honest presentation.
+
+    Bars start at zero, and percentage scales run to 100 unless the graphic clearly says otherwise.
+    A decline gets the same size, weight, and position as a gain. The Section B decline and the Grade
+    7 writing decline are part of the argument.
+    Where a checkpoint is missing, such as Grade 8 writing at Quiz 5, show a gap. Don't draw a line
+    through it.
+    Checkpoints are not evenly spaced in time and the exact Quiz 4 date is unknown. Label them by
+    name rather than plotting them on a time axis.
+    Never signal direction by color alone. Use position, labels, or pattern, and avoid red and green
+    coding.
+    Persimmon marks the one value a graphic is about. Everything else is navy, cream, and the
+    supporting tones.
+    Every graphic has alt text and a plain data table a screen reader can reach.
+    The figure 51.1% appears three times with three different meanings (exhibits 01, 05, and 08).
+    Don't conflate them.
+Proving fidelity. Transcribe every figure into a data file in the content folder, and generate the
+graphics from that file. Keep evidence-check.md: a table listing each figure, the exhibit it came from,
+the value in the data file, and the value rendered on the page. I sign off on that table before the
+chapter is built and again before launch.
+
+The supplied files stay in source-materials as the record. They are not published on the site unless I
+ask.
+
+Evidence hierarchy
+Lead with these five, in this order:
+
+ 1. Grade 8 full credit writing, up 13.9 percentage points
+ 2. Grade 6 multiple choice, up 25.0 points across four checkpoints
+ 3. Grade 8 written response, up 9.7 points across three checkpoints
+ 4. Matched students in two Grade 8 sections: up 18.5 in one, down 8.6 in the other
+ 5. English pass rate 5.4 points above available peers
+Then the work behind them (exhibits 06 to 09: benchmarking, intervention, coaching), then
+diagnostic rigor (exhibits 10 and 11). The timeline (exhibit 12) sits near the opening. Writing is the
+strongest claim, because it asks students to produce reasoning rather than recognize an answer.
+The figures
+Five kinds of measure appear. They are not interchangeable and must never be compared as if they
+were: average share of available points, share of students earning full credit, pass rates, raw points
+from proficiency, and changes in percentage points.
+
+  Exhibit      Measure                     Values                  Group and dates       Limit that travels with it
+
+            Share of
+            students
+                               Quiz 4: 37.2% (32 of 86).
+            earning full                                         Grade 8 English.       Different cohort sizes.
+                               Quiz 6: 51.1% (48 of 94).
+  01        credit on the                                        Reported October       Exact Quiz 4 date and item
+                               Change: +13.9 percentage
+            written                                              30, 2026               equivalence unavailable
+                               points
+            response (2 of
+            2 rubric points)
+
+                                                                                        Short cycle result, not
+                                                                                        annual proficiency. Quiz
+            Average share      Quiz 4: 67.7%. Quiz 5: 89.0%.
+                                                                 Grade 6 English. n =   difficulty and cohorts vary.
+            of multiple        Quiz 6: 82.9%. November 6
+  02                                                             106, 77, 101 for       November writing was
+            choice points      review: 92.7%. Change:
+                                                                 Quizzes 4 to 6         incomplete, with 63 scores
+            earned             +25.0. Final interval: +9.8
+                                                                                        pending. Keep the Quiz 6
+                                                                                        dip visible
+
+            Average share      Quiz 4: 56.4%. Quiz 6:            Grade 8 English. n =
+                                                                                        Quiz 5 writing unavailable.
+            of written         62.8%. November 6: 66.1%.         86 and 94.
+  03                                                                                    Quiz difficulty and cohorts
+            response           Change: +9.7. Final interval:     November n
+                                                                                        vary
+            points earned      +3.3                              unavailable
+
+            Change in                                            Grade 8 English.       Quiz equivalence and
+            average writing    Section A: +18.5 (n = 27).        Quiz 6 to November     cause unverified. Sections
+  04
+            score, matched     Section B: −8.6 (n = 29)          6, one weekly          stay anonymous. Show
+            students                                             reporting interval     both
+
+                                                                                        A local benchmark, not a
+                               English 68.0% against 62.6%
+                                                                                        ranking. Peer sets differ by
+                               for available peers (+5.4).       Week of October 26,
+            Reported                                                                    grade and subjects use
+                               Math 65.0% against 60.6%.         2026. Equal grade
+  05        weekly pass                                                                 different assessments.
+                               Science 51.1% against 58.8%.      weighting. Peer
+            rate                                                                        Grade 6 scoring concerns
+                               English against one peer          average is derived
+                                                                                        and a peer Science
+                               school alone: +0.7
+                                                                                        reporting conflict
+
+                                                                 Week of October 26.
+            Gap in English
+                               Grade 6: 70%, +12.3. Grade 7:     Grade 6 against        A snapshot, not growth.
+            pass rate
+  06                           70%, +6.0. Grade 8: 64%,          three peer schools,    Grade 6 short response
+            against grade
+                               −2.0                              Grades 7 and 8         scoring concerns
+            level peers
+                                                                 against one
+
+                                                                 Quarter 1 English
+                               309 assessed. 168 within                                 Groups are nested, not
+                                                                 midterm, September
+            Counts of          five raw points of proficiency.                          additive. These are
+                                                                 28. Report out
+  07        students,          67 within one or two.                                    candidates, not confirmed
+                                                                 October 6. Tutoring
+            nested             Baseline: 61.4% average, 32                              participants or proficiency
+                                                                 scheduled to begin
+                               of 309 proficient (10.4%)                                gains
+                                                                 October 26
+
+                                                                 September 28
+                               Grade 6, compare texts            midterm. Four week
+            Baseline score
+                               (RI.6.7): 35.0%. Grade 7,         plan: core             Baseline only. The plan's
+            on one
+  08                           explain theme (RL.7.2):           reteaching, targeted   completion and outcomes
+            standard per
+                               27.4%. Grade 8, analyze text      tutoring, weekly       are unverified
+            grade
+                               structure (RL.8.5): 51.1%         independent
+                                                                 evidence checks
+  Exhibit      Measure                     Values                 Group and dates        Limit that travels with it
+
+                                30 minutes weekly, one to
+                                one. Align, 5 minutes: name
+                                                                                        A reconstruction of the
+                                one actionable learning need.
+                                                                                        documented cadence. Not
+            A coaching          Rehearse, 20 minutes:           July to November
+  09                                                                                    a count of sessions held
+            routine             model, teach back, refine.      2026
+                                                                                        and not a measure of
+                                Commit, 5 minutes: define
+                                                                                        effect
+                                the next evidence check. 11
+                                English and History educators
+
+                                Writing: 56.1% at Quiz 4,
+                                59.2% at Quiz 6, 52.2% on                               A diagnostic signal, not a
+                                November 6 (−7.0 in the final                           growth claim. Response:
+            Average share                                       Grade 7 English.
+                                interval). Multiple choice:                             rehearse the step from
+  10        of points, and                                      October 30 and
+                                97.3% on November 6. 60 of                              evidence to claim, then
+            one count                                           November 6 reviews
+                                84 students with perfect                                check transfer on a fresh
+                                multiple choice scores                                  passage
+                                missed full writing credit
+
+                                                                                        One snapshot. No trend
+                                                                                        and no result after
+                                                                Grade 8 History, Unit
+            Share of                                                                    reteaching. Response:
+                                Writing average: 53.8%. Item    3. 93 fully graded
+  11        available credit,                                                           unpack item 11d, compare
+                                11a: 90.3%. Item 11d: 16.1%     tests. November 10
+            by item                                                                     responses against the
+                                                                review
+                                                                                        rubric, model the reasoning
+                                                                                        on a fresh prompt
+
+                                July 7: tenure begins.
+                                September 28: midterm.                                  About four months is the
+                                October 6: diagnosis and four                           tenure, not the length of
+                                week plan. October 26:                                  any intervention. October
+  12        Dates                                               2026
+                                tutoring launch scheduled.                              30 to November 6 is a
+                                October 30: quiz evidence                               reporting interval, not a
+                                and coaching review.                                    verified exposure period
+                                November 6: next review
+
+The four full page exhibits repeat these figures and add a few more, which belong on the Evidence
+and method page: the baseline by grade (Grade 6: 110 students, 59.3% average, 5.5% proficient, 31
+within one or two points, 78 within five; Grade 7: 104, 56.9%, 1.9%, 15, 44; Grade 8: 95, 68.8%, 25.3%,
+21, 46), Grade 8 overall scores rising from 78.7% to 80.8% in the November 6 review, a first scan of
+student work covering 10 sections from October 6 to 15, and tutoring planned for Mondays and
+Tuesdays after school. One next step was proposed and not achieved: calibrating six responses per
+class and aiming for a 10 point increase. If it appears at all, label it as a proposal.
+
+Asset placement
+Captions are the supplied caption bank with every figure and qualifier intact, adjusted only to the
+site's conventions. Alt text describes the data; change its opening words to match the form you
+choose.
+                      Source file                      Placement          Caption         Alt text
+
+                                                                       July to
+                                                                       November
+                                                                       2026: about
+                                                                       four months
+                                                                       of leadership,   Timeline of
+                                                                       with a           six dated
+                                                                       September 28     milestones
+                                                     Chapter           baseline,        in 2026,
+                                                     opening,          October 6        from the
+01_Priority_Graphics/12_Leadership_Timeline          directly after    diagnosis,       start of my
+                                                     the               October 26       tenure on
+                                                     introduction      planned          July 7 to the
+                                                                       tutoring         assessment
+                                                                       launch,          review on
+                                                                       October 30       November 6.
+                                                                       assessment
+                                                                       review, and
+                                                                       November 6
+                                                                       follow up.
+
+                                                                       Grade 8 full
+                                                                       credit writing
+                                                                       rose from
+                                                                       37.2% to         Chart
+                                                                       51.1% (+13.9     comparing
+                                                                       percentage       the share of
+                                                                       points)          Grade 8
+                                                                       between Quiz     students
+                                                     Sequence one,     4 and Quiz 6,    earning full
+                                                     step one. Also    reported         writing
+                                                     the one Zeta      October 30. A    credit: 37.2
+01_Priority_Graphics/01_Grade8_Full_Credit_Writing
+                                                     figure eligible   larger           percent on
+                                                     for the home      proportion of    Quiz 4, 32 of
+                                                     page              students         86 students,
+                                                                       produced         and 51.1
+                                                                       complete         percent on
+                                                                       written          Quiz 6, 48
+                                                                       responses in a   of 94
+                                                                       skill targeted   students.
+                                                                       by
+                                                                       instructional
+                                                                       coaching.
+                      Source file                 Placement         Caption         Alt text
+
+                                                                 Grade 6
+                                                                 multiple
+                                                                 choice
+                                                                 averages rose
+                                                                 from 67.7% to
+                                                                 92.7% (+25.0     Chart of
+                                                                 points) across   Grade 6
+                                                                 four             average
+                                                                 checkpoints,     multiple
+                                                                 with a 9.8       choice
+                                                 Sequence one,   point gain in    scores at
+01_Priority_Graphics/02_Grade6_Multiple_Choice
+                                                 step two        the final one    four
+                                                                 week             checkpoints:
+                                                                 reporting        67.7, 89.0,
+                                                                 interval. This   82.9, and
+                                                                 shows short      92.7
+                                                                 cycle            percent.
+                                                                 assessment
+                                                                 improvement,
+                                                                 not annual
+                                                                 proficiency
+                                                                 growth.
+
+                                                                 Grade 8
+                                                                 written          Chart of
+                                                                 response         Grade 8
+                                                                 averages         average
+                                                                 improved         written
+                                                                 from 56.4%       response
+                                                                 to 66.1% (+9.7   scores at
+                                                                 points) across   three
+                                                 Sequence one,
+01_Priority_Graphics/03_Grade8_Writing_Trend                     three            checkpoints:
+                                                 step three
+                                                                 available        56.4, 62.8,
+                                                                 checkpoints      and 66.1
+                                                                 through          percent. No
+                                                                 November 6.      writing
+                                                                 The final        score is
+                                                                 reporting        available for
+                                                                 interval added   Quiz 5.
+                                                                 3.3 points.
+                      Source file                        Placement         Caption         Alt text
+
+                                                                        Among 27
+                                                                        students with
+                                                                        matched
+                                                                        results in one
+                                                                        Grade 8
+                                                                                         Chart of the
+                                                                        section,
+                                                                                         change in
+                                                                        writing
+                                                                                         writing
+                                                                        improved by
+                                                                                         scores for
+                                                                        18.5 points
+                                                                                         matched
+                                                                        between Quiz
+                                                                                         students in
+                                                                        6 and the
+                                                                                         two Grade 8
+                                                                        November 6
+                                                        Sequence one,                    sections: a
+01_Priority_Graphics/04_Grade8_Matched_Section_Change                   review. A
+                                                        final step                       gain of 18.5
+                                                                        second
+                                                                                         points
+                                                                        section
+                                                                                         among 27
+                                                                        declined 8.6
+                                                                                         students
+                                                                        points (29
+                                                                                         and a
+                                                                        matched
+                                                                                         decline of
+                                                                        students),
+                                                                                         8.6 points
+                                                                        prompting
+                                                                                         among 29.
+                                                                        targeted
+                                                                        analysis of
+                                                                        stronger and
+                                                                        weaker
+                                                                        responses.
+
+                                                                        English
+                                                                        recorded a
+                                                                        68.0% pass       Chart
+                                                                        rate during      comparing
+                                                                        the week of      weekly pass
+                                                                        October 26,      rates for the
+                                                                        5.4 points       school and
+                                                                        above            available
+                                                                        available peer   peers.
+                                                                        schools and      English:
+                                                        Benchmarking,
+01_Priority_Graphics/05_English_Peer_Benchmark                          the highest of   68.0 against
+                                                        first figure
+                                                                        three            62.6
+                                                                        reported         percent.
+                                                                        subjects at      Math: 65.0
+                                                                        the school.      against
+                                                                        English was      60.6.
+                                                                        0.7 points       Science: 51.1
+                                                                        ahead of one     against
+                                                                        peer school      58.8.
+                                                                        considered
+                                                                        alone.
+                      Source file                   Placement         Caption          Alt text
+
+                                                                   English in
+                                                                                     Chart of the
+                                                                   Grade 6 led
+                                                                                     English pass
+                                                                   available
+                                                                                     rate gap
+                                                                   grade level
+                                                                                     against
+                                                                   peers by 12.3
+                                                                                     peers by
+                                                                   points and
+                                                                                     grade:
+                                                                   Grade 7 by
+                                                   Benchmarking,                     Grade 6
+01_Priority_Graphics/06_English_Grade_Benchmarks                   6.0, while
+                                                   second figure                     ahead by
+                                                                   Grade 8
+                                                                                     12.3 points,
+                                                                   trailed by 2.0.
+                                                                                     Grade 7
+                                                                   Comparative
+                                                                                     ahead by
+                                                                   performance
+                                                                                     6.0, Grade 8
+                                                                   guided
+                                                                                     behind by
+                                                                   differentiated
+                                                                                     2.0.
+                                                                   support.
+
+                                                                   Within four
+                                                                   weeks of the
+                                                                   September 28
+                                                                   midterm, the
+                                                                   assessment
+                                                                   of 309
+                                                                   students
+                                                                                     Diagram of
+                                                                   informed a
+                                                                                     three nested
+                                                                   targeted
+                                                                                     groups: 309
+                                                                   intervention
+                                                                                     students
+                                                                   plan: 168
+                                                                                     assessed,
+                                                                   students
+                                                                                     168 of them
+                                                                   within five
+                                                   Sequence two,                     within five
+01_Priority_Graphics/07_Intervention_Pipeline                      raw points of
+                                                   step one                          raw points
+                                                                   proficiency
+                                                                                     of
+                                                                   and 67 within
+                                                                                     proficiency,
+                                                                   one or two.
+                                                                                     and 67 of
+                                                                   Tutoring was
+                                                                                     those within
+                                                                   scheduled to
+                                                                                     one or two
+                                                                   begin October
+                                                                                     points.
+                                                                   26;
+                                                                   participation
+                                                                   and
+                                                                   subsequent
+                                                                   conversion to
+                                                                   proficiency
+                                                                   are unverified.
+                      Source file                Placement         Caption         Alt text
+
+                                                                                 Chart of
+                                                                Analysis by      baseline
+                                                                standard         scores on
+                                                                turned           one priority
+                                                                baseline gaps    skill per
+                                                                into a four      grade:
+                                                                week plan        comparing
+                                                                focused on       texts in
+                                                                comparing        Grade 6 at
+                                                                texts,           35.0
+                                                Sequence two,
+01_Priority_Graphics/08_Standards_Diagnosis                     explaining       percent,
+                                                step two
+                                                                theme, and       explaining
+                                                                analyzing        theme in
+                                                                structure,       Grade 7 at
+                                                                with             27.4
+                                                                independent      percent,
+                                                                work             analyzing
+                                                                proposed as      text
+                                                                the evidence     structure in
+                                                                of transfer.     Grade 8 at
+                                                                                 51.1 percent.
+
+                                                                                 Diagram of a
+                                                                A weekly 30      30 minute
+                                                                minute           coaching
+                                                                coaching         session in
+                                                                model            three parts:
+                                                                organized        5 minutes to
+                                                                evidence         align on one
+                                                                alignment,       learning
+                                                Sequence two,   teacher          need, 20
+01_Priority_Graphics/09_Weekly_Coaching_Cycle
+                                                final step      rehearsal, and   minutes to
+                                                                explicit next    rehearse the
+                                                                steps for 11     teaching
+                                                                English and      move, 5
+                                                                History          minutes to
+                                                                educators        commit to
+                                                                across grades    the next
+                                                                6 to 8.          evidence
+                                                                                 check.
+                      Source file                  Placement        Caption          Alt text
+
+                                                                                   Chart of
+                                                                 Grade 7
+                                                                                   Grade 7
+                                                                 multiple
+                                                                                   average
+                                                                 choice scores
+                                                                                   writing
+                                                                 reached
+                                                                                   scores at
+                                                                 97.3% on the
+                                                                                   three
+                                                                 November 6
+                                                                                   checkpoints,
+                                                                 review while
+                                                                                   56.1, 59.2,
+                                                                 writing
+                                                                                   and 52.2
+                                                                 declined to
+                                                                                   percent,
+                                                                 52.2%. Sixty
+                                                                                   beside a
+                                                 Diagnostic      of 84
+                                                                                   multiple
+01_Priority_Graphics/10_Grade7_Diagnostic        rigor, first    students with
+                                                                                   choice
+                                                 figure          perfect
+                                                                                   average of
+                                                                 multiple
+                                                                                   97.3
+                                                                 choice scores
+                                                                                   percent. Of
+                                                                 missed full
+                                                                                   84 students
+                                                                 writing credit,
+                                                                                   with perfect
+                                                                 sharpening
+                                                                                   multiple
+                                                                 the diagnosis
+                                                                                   choice
+                                                                 of transfer
+                                                                                   scores, 60
+                                                                 from
+                                                                                   missed full
+                                                                 recognition to
+                                                                                   writing
+                                                                 explanation.
+                                                                                   credit.
+
+                                                                 In 93 fully
+                                                                 graded Grade
+                                                                 8 History
+                                                                 tests, written    Chart
+                                                                 response          comparing
+                                                                 scores            two written
+                                                                 averaged          items on a
+                                                                 53.8%; item       Grade 8
+                                                 Diagnostic      11a earned        History test:
+01_Priority_Graphics/11_History_Item_Diagnosis   rigor, second   90.3% and         item 11a at
+                                                 figure          item 11d          90.3
+                                                                 earned 16.1%      percent of
+                                                                 of available      available
+                                                                 credit. This      credit and
+                                                                 gap informed      item 11d at
+                                                                 a specific        16.1 percent.
+                                                                 teach back
+                                                                 built on the
+                                                                 rubric.
+
+                                                                                   Summary of
+                                                 Evidence and                      English
+                                                                 Assessment
+                                                 method page,                      assessment
+                                                                 growth, with
+02_Complete_Exhibits/01_Assessment_Growth        and the                           trends for
+                                                                 the gaps in
+                                                 downloadable                      grades 6 to
+                                                                 view.
+                                                 PDF                               8, with a
+                                                                                   data table.
+
+                                                                                   Summary of
+                                                 Evidence and                      weekly pass
+                                                                 Benchmarking
+                                                 method page,                      rates by
+                                                                 against
+02_Complete_Exhibits/02_Peer_Benchmarking        and the                           subject and
+                                                                 available
+                                                 downloadable                      by grade,
+                                                                 peers.
+                                                 PDF                               with a data
+                                                                                   table.
+                            Source file                              Placement          Caption        Alt text
+
+                                                                                                     Summary of
+                                                                                                     the midterm
+                                                                   Evidence and
+                                                                                                     baseline by
+                                                                   method page,
+                                                                                     From baseline   grade and
+  02_Complete_Exhibits/03_Baseline_to_Intervention                 and the
+                                                                                     to action.      the nested
+                                                                   downloadable
+                                                                                                     intervention
+                                                                   PDF
+                                                                                                     groups, with
+                                                                                                     a data table.
+
+                                                                                                     Summary of
+                                                                                                     the weekly
+                                                                   Evidence and
+                                                                                                     coaching
+                                                                   method page,      Making
+                                                                                                     cycle and
+  02_Complete_Exhibits/04_Coaching_and_Improvement                 and the           improvement
+                                                                                                     the matched
+                                                                   downloadable      repeatable.
+                                                                                                     section
+                                                                   PDF
+                                                                                                     results, with
+                                                                                                     a data table.
+
+
+Page structure
+Storyboard this in Stage 2. The order below follows the evidence hierarchy. If you think a
+chronological telling is stronger, storyboard both and let me choose.
+
+ 1. Title screen. Title, subtitle, and the scope line. Then the introduction.
+ 2. Timeline. Six milestones, quiet and still. It orients everything that follows.
+ 3. Sequence one: what changed. One held graphic that redraws as the text steps through exhibits
+    01 to 04, ending on the two sections that moved in opposite directions. This shows a hiring
+    reader that I can move a demanding outcome in a short cycle and report it straight.
+ 4. Benchmarking. Exhibits 05 and 06 as two still figures under one statement: the advantage was
+    real and it was not uniform.
+ 5. Sequence two: how the work was built. The held graphic moves from 309 students to the groups
+    closest to proficiency, to the three priority skills, to the 30 minute coaching cycle. This shows a
+    hiring reader that I can turn data into a plan and a routine for adults.
+ 6. Diagnostic rigor. Exhibits 10 and 11, presented as what the evidence told us to fix next. This
+    shows that I look hardest at what isn't working.
+ 7. What transfers. A short reflection in plain language on what this means for programs outside
+    schools.
+ 8. Link to Evidence and method, then to the next case study.
+Three sequences at most. Everything else on the page is still.
+
+Evidence and method page
+A reference page with no scroll effects. It holds the measure definitions, every limit listed above, the
+data tables, the additional figures from the full page exhibits, a source register, and the research
+context. It offers one downloadable PDF of the redrawn graphics, generated from the same data file
+and grouped under the four headings of the full page exhibits, so every exhibit remains available.
+
+Source register. Describe sources by type and date, such as "humanities quiz review, October 30,
+2026" and "instructional leadership review, November 10, 2026." Don't publish internal file names or
+link to internal documents.
+
+Research context. Two studies explain why coaching and tutoring were the chosen levers. Cite them
+as context only.
+
+    Kraft, Blazar, and Hogan (2018), Review of Educational Research 88(4), 547 to 588. A meta
+    analysis of 60 causal studies of teacher coaching, with pooled effects of 0.49 standard deviations
+    on instruction and 0.18 on achievement. https://doi.org/10.3102/0034654318759268
+    Nickow, Oreopoulos, and Quan (2024), American Educational Research Journal 61(1), 74 to 107. A
+    meta analysis of tutoring field experiments, with a pooled effect of 0.288 standard deviations. ht
+    tps://doi.org/10.3102/00028312231208687
+These cannot be compared numerically with local quiz results. Say so on the page.
+
+Impact summary
+A draft for my approval, for the case study index and the résumé entry. I haven't verified this wording
+yet.
+
+       From July to November 2026 I led humanities instruction at a South Bronx middle school: 11
+       English and History teachers, grades 6 through 8, and assessment evidence from more than
+       300 students. During that tenure the share of eighth graders earning full credit on written
+       responses rose from 37.2% to 51.1%, sixth grade multiple choice averages rose from 67.7% to
+       92.7%, and a midterm diagnosis of 309 students became a tutoring plan within four weeks.
+       Results were uneven, and the chapter shows where. These are short cycle results observed
+       during my tenure, not a causal estimate.
+
+Language rules
+    Write "during my leadership tenure" or "the team achieved." Never "I caused," and never imply
+    every gain was mine alone.
+    Never convert these results into effect sizes, months of learning, national ranks, percentiles, or
+    causal estimates.
+    Never describe the tutoring plan or the coaching model as having a measured effect. They show
+    scale and design.
+    Never present a proposed target as an achieved result.
+    Never use the figure labeled ZET Phase I anywhere. Its measurement and comparison interval
+    were not recovered.
+    Don't state exact instructional exposure or the date of Quiz 4.
+    State the four month tenure plainly. Don't explain or characterize my departure.
+    The voice here can be a shade more reflective than the rest of the site, but it stays first person,
+    plain, and free of jargon.
+Confidentiality and permission
+    Aggregate, anonymous evidence only. No student names, no teacher names, no section names.
+    Nothing on the site may suggest that Zeta Charter Schools endorses or sponsors this portfolio.
+    No logos.
+    The exhibits were reconstructed from internal school records. I need to confirm that I may share
+    this data publicly. Until I tell you I have, the chapter and its companion page carry the draft flag
+    and are left out of the published build. The rest of the site must be able to launch without them.
+
+Where the handoff and the brief differed
+The handoff asked that its constraints be preserved and that conflicts be named. These are the ones
+I found and how each is settled.
+
+                           Difference                                                  Settled as
+
+                                                                Redraw every graphic in the site's style. The handoff's
+  The handoff said to place the original PNG files and not
+                                                                purpose, that no value changes, is kept through the
+  recreate the charts. I've since decided otherwise
+                                                                fidelity rules and evidence-check.md
+
+  The handoff suggested teal and navy accents if no branding    Branding exists. The site's navy, cream, and Persimmon
+  existed                                                       system governs
+
+  The handoff asked for a scholarly voice; the brief asks for   Plain first person, a shade more reflective in this
+  plain first person                                            chapter. My introduction is used nearly as written
+
+  The handoff opens the portfolio with the introduction; the    The introduction opens this chapter. Its philosophy is a
+  brief opens the home page with a positioning sentence         candidate for "How I lead." Ask me if I want the title
+  aimed at youth development and child welfare                  used more widely
+
+                                                                One PDF of the redrawn graphics is offered instead. Ask
+  The handoff offered the original files for download
+                                                                me if I also want the originals available
+
+  The introduction says "Brilla Public Charter Schools"; my
+                                                                The résumé stands until I answer
+  résumé says "Brilla Schools Network"
+
+
+Verification checklist
+Ask me these in Stage 1, one at a time.
+
+ 1. Do I have permission from Zeta to publish this aggregate data, and in what form was it given?
+ 2. Which name is correct for Brilla?
+ 3. May peer schools be named? The sources abbreviate them. The default is "available peer schools"
+    with no names or abbreviations.
+ 4. One source title appears to include a person's surname. The default is to describe it as a weekly
+    academic report. Confirm.
+ 5. Exhibit 05 shows Math and Science at my own school beside English. Do I want those shown, or
+    only English against its peers?
+ 6. Should the school be named in the chapter, or described as a South Bronx charter middle school?
+ 7. Should the home page carry one Zeta figure in "Proof at a glance," and is the full credit writing
+    result the right one?
+ 8. Is this chapter the featured case study, and should its title be used for the Selected work section
+    as a whole?
+ 9. Can I supply the missing details: the Quiz 4 date, November sample sizes, and whether tutoring
+    ran as scheduled?
+10. Do I have comparable evidence from Immaculate Conception School or Brilla, so the other case
+    studies can be shown with similar care?
+

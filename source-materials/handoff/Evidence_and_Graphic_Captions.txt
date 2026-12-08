@@ -1,0 +1,37 @@
+MORRIS JOHNSON | THE ARCHITECTURE OF IMPROVEMENT
+Instructional Leadership Portfolio • Fall 2026
+
+HOW TO USE THIS COLLECTION
+01_Priority_Graphics contains 12 standalone landscape exhibits in high-resolution PNG (2400 x 1500 pixels) and vector PDF. The first five are the strongest outcome and comparative evidence. 02_Complete_Exhibits preserves the four original portfolio pages as PDF and high-resolution PNG. The combined PDF contains all 16 pages. Use graphics 01-05 first in interviews, 07-09 for implementation/MTSS roles, and 10-11 to demonstrate assessment judgment. Graphic 12 situates all work in the approximately four-month tenure.
+
+PORTFOLIO CAPTIONS (COPY AND PASTE)
+01 — Grade 8 full-credit writing rose from 37.2% to 51.1% (+13.9 percentage points) between Quiz 4 and Quiz 6, reported October 30. A larger proportion of students demonstrated complete written responses in a skill targeted by instructional coaching.
+02 — Grade 6 multiple-choice averages rose from 67.7% to 92.7% (+25.0 points) across four checkpoints, with a 9.8-point gain in the final one-week reporting interval. This demonstrates short-cycle assessment improvement, not annual proficiency growth.
+03 — Grade 8 written-response averages improved from 56.4% to 66.1% (+9.7 points) across three available assessment checkpoints through November 6. The final reporting interval added 3.3 points.
+04 — Among 27 students with matched results in one Grade 8 section, writing improved by 18.5 points between Quiz 6 and the November 6 review. A second section declined 8.6 points (29 matched students), prompting targeted analysis of stronger and weaker responses.
+05 — English recorded a 68.0% pass rate during the week of October 26, 5.4 points above available peer schools and the highest of three reported subjects at the school. English was 0.7 points ahead of MHMS alone.
+06 — English Grade 6 led available grade-level peers by 12.3 points, Grade 7 by 6.0, and Grade 8 trailed by 2.0. Comparative performance guided differentiated support.
+07 — Within four weeks of the September 28 midterm, the assessment of 309 students informed a targeted intervention plan: 168 students within five raw points of proficiency and 67 within one or two. Tutoring was scheduled to begin October 26; participation and subsequent conversion are unverified.
+08 — Standards-level analysis translated baseline gaps into a four-week plan focused on comparing texts, explaining theme, and analyzing structure, with independent work proposed as the evidence of transfer.
+09 — A weekly 30-minute coaching model organized evidence alignment, teacher rehearsal, and explicit next steps for 11 English and History educators across grades 6-8.
+10 — Grade 7 multiple-choice scores reached 97.3% on the November 6 review while writing declined to 52.2%. Sixty of 84 perfect MC scorers missed full writing credit, sharpening the diagnosis of transfer from recognition to explanation.
+11 — In 93 fully graded Grade 8 History tests, written-response scores averaged 53.8%; item 11a earned 90.3% and item 11d earned 16.1% of available credit. This discrepancy informed a specific rubric-based teach-back.
+12 — July-November 2026: approximately four months of leadership, with a September 28 baseline, October 6 diagnosis, October 26 planned tutoring launch, October 30 assessment review and November 6 follow-up.
+
+WHAT IS ACTUALLY IMPRESSIVE? RESEARCH CONTEXT
+The strongest distinction is improvement in writing, a demanding skill that requires independent production rather than recognition. Full-credit writing and average writing scores both moved in a positive direction, while the Grade 6 multiple-choice trend offers the largest broad score change. The matched-student analysis is methodologically stronger than comparing unmatched class averages, but it represents one section and the other section declined. The English peer advantage is useful local comparative evidence, not a national ranking. Intervention and coaching graphics establish scale and leadership design, not measured impact.
+
+Kraft, Blazar & Hogan (2018), a meta-analysis of 60 causal studies, reports average effects of teacher coaching of 0.49 standard deviations on instruction and 0.18 on achievement. https://doi.org/10.3102/0034654318759268
+Nickow, Oreopoulos & Quan (2024), a published meta-analysis of tutoring field experiments, reports an average learning effect of 0.288 standard deviations. https://doi.org/10.3102/00028312231208687
+These research estimates support the importance of instructional coaching and tutoring but cannot be numerically compared with raw local quiz percentage-point gains. No national percentile, causal effect size, or equivalent months of learning can be calculated without comparable tests, score variability, a comparison group, and more complete student-level evidence. The observed short-cycle movements are promising; they do not prove unusually large causal effects relative to other leaders.
+
+EVIDENCE AND RELEASE NOTES
+The October 30 and November 6 reviews are separated by seven calendar days; actual assessment administration dates and duration of intervention exposure are not established for every quiz. The precise date of Quiz 4 is unavailable. Quiz difficulty, scoring quality and changing cohorts may affect observed changes. Grade 6 November writing was incomplete. The Grade 6 peer comparison has scoring concerns, and peer group composition differs across grades. Use 'during my leadership tenure' or 'the team achieved' rather than 'I caused.' Aggregate data only; no student or teacher names. Confirm employer data-sharing and confidentiality permissions before public release. The ZET Phase I figure is omitted from standalone outcome graphics because its underlying measurement and comparison interval were not recovered.
+
+SOURCE RECORDS
+- Humanities_Spiral_Quiz_Performance_RELOADED.pptx, October 30 agenda (slides 1-3)
+- Morris_Johnson_BXMS_Instructional_Leadership_Brief.docx, November 10, 2026 (pp. 1-2)
+- ELA_Q1_Meeting_Report_Out_QA(1).docx, October 2026 (pp. 1-2, 6)
+- Initial_Response_to_Data_Protocol_FINAL2.docx, September 30, 2026
+- Humanities_Deliverables_Sept17-30_2026.docx
+- Fall 2026 context record and resume for tenure and coaching scope
