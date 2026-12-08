@@ -89,7 +89,7 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 
 ## Endorsements (confirmed 2026-12-08)
 
-- None. The "In their words" section does not render. It can be added later through the content files if Morris gathers quotes with permission.
+- Superseded: Morris later supplied a reference letter. See "Reference letter" below.
 
 ## Reference letter (received 2026-12-08)
 
