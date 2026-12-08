@@ -161,4 +161,4 @@ Morris's account:
 - At Brilla, Morris managed the MTSS process (multi-tiered system of supports) at one school, Caritas Elementary: staff questionnaires, behavioral and academic data review, and a Child Study protocol building a holistic picture of each student's academic, behavioral and social strengths and areas of growth, laying the groundwork for tier two and tier three supports under the RTI (response to intervention) model.
 - The Caritas Elementary work is not on the résumé.
 
-- Mott Haven Academy's scale (number of students coordinated, agencies involved) is not yet known.
+- At Mott Haven Academy (confirmed): special education coordination for about 30 students in a student body of about 150. Shown as "about 30 of about 150 students."
