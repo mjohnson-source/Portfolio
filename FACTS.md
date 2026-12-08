@@ -120,3 +120,9 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 - The newsletter (which one is being confirmed).
 - The improvement plan: Morris asked for it to be removed. It is not shown as an artifact. The three-year improvement plan described on the old site is not on the résumé, so the new site does not mention it unless Morris adds it back.
 - Nothing to upload yet. Shot list arrives at the end of Stage 2.
+
+## Improvement plan, Immaculate Conception (answered 2026-12-08)
+
+- Mentioned in words only, in the Immaculate Conception case study. The document itself is not shown.
+- Morris wrote it. It covered two years (the old site said three; corrected).
+- Still to confirm: superintendent approval, and the focus areas (old site: cultural maintenance, cultural lift, accelerated learning).
