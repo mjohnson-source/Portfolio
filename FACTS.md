@@ -72,6 +72,6 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 
 ## Licenses and certifications (confirmed 2026-12-08)
 
-- Maryland State teaching license: lapsed. Whether to show it is open.
+- Maryland State teaching license: lapsed. Left off the site at Morris's request.
 - Restorative practices: trained (40-hour train-the-trainer series, per the résumé), not a certificate program. The site calls it training, never a certification.
 - No other licenses or certifications.

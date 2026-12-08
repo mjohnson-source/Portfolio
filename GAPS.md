@@ -14,7 +14,7 @@ Open items the site needs from Morris. Each is asked in Stage 1, one at a time. 
 | 8 | Budget and operational scope as principal, if shareable | Scale for readers outside schools | Answered, see FACTS.md |
 | 9 | Adults developed: confirm the wording (22 teachers coached and evaluated; 11 educators supervised and coached; 20 teacher candidates and 26 preservice teachers) | Proof at a glance | Confirmed, see FACTS.md |
 | 10 | Budget management, grants and contracts, fundraising, board work | Program director roles ask; added only if you confirm | Answered, see FACTS.md. Board and committee service left off the site at Morris's request |
-| 11 | Licenses and certifications | The résumé lists none | Answered, see FACTS.md. Open: whether to show the lapsed Maryland license |
+| 11 | Licenses and certifications | The résumé lists none | Answered, see FACTS.md. No licenses or certifications shown |
 | 12 | Awards, publications, presentations, speaking | Credentials and Writing sections render only if real | Open |
 | 13 | References or endorsements that may be quoted, with permission | "In their words" renders only if real | Open |
 | 14 | Consulting work that can be named | Contact welcomes consulting conversations | Open |
