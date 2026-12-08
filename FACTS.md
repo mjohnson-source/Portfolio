@@ -36,3 +36,8 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 - The site states the result exactly as on the résumé: major disciplinary incidents fell 81% in one year, across a school of about 400 students, through shared expectations and restorative practices.
 - No incident counts are shown, and no chart uses counts.
 - Morris also recalled the counts as "about 35" falling to 19. That is a drop of about 46%, which does not match 81%. Morris chose to keep 81% and leave the counts out. The mismatch is unresolved and logged in GAPS.md.
+
+## Proficiency (decided 2026-12-08)
+
+- Stated exactly as on the résumé: ELA and math proficiency rose 15% over two years, through monthly professional development, coaching cycles, and MAP Growth data. "ELA" and "MAP Growth" get plain-language glosses.
+- No starting or ending rates and no chart. Whether 15 means percent or percentage points stays unspecified, so the site never says "points."
