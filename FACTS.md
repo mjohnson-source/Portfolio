@@ -25,3 +25,8 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 ## Brilla role dates (confirmed 2026-12-08)
 
 - Network Principal, July 2025 to June 2026. The résumé gives the end only as "2026"; Morris confirmed June.
+
+## Brilla name (confirmed 2026-12-08)
+
+- Use "Brilla Charter Schools" everywhere on the site, including the résumé page, the generated résumé PDF, and the Zeta introduction (the spec allows this one change to the introduction).
+- Differs from the December 2026 résumé ("Brilla Schools Network") and the Zeta introduction ("Brilla Public Charter Schools"). Morris's answer overrides both.
