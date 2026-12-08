@@ -150,4 +150,4 @@ Morris's account:
 Notes:
 - The site uses "about 400" (the résumé's figure) and "80%" as given. It does not convert 80% into a student count.
 - The building was leased to Brilla Charter Schools (confirmed).
-- Open: the closing date (assumed June 2025, the end of Morris's principalship; to confirm).
+- ICS closed at the end of the 2024–25 school year (Morris: "the end of the 2025 school year"). The site says "at the end of the 2024–25 school year" and gives no exact day.
