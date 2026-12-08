@@ -1,5 +1,7 @@
 # Round 2 review: what Morris needs to check
 
+**Status: approved by Morris on 2026-12-08 ("Approved"), all items as written.** Item 8: no network size given, so ring 6 has no figure. Item 17: the December letter stays published as is.
+
 Everything below was drafted by Claude from FACTS.md, the résumé and the evidence package. Nothing here is a new fact, but the wording is new. Please confirm or correct each item; a short reply ("all fine except 4 and 9") is enough.
 
 ## Home page
