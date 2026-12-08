@@ -4,7 +4,7 @@ Open items the site needs from Morris. Each is asked in Stage 1, one at a time. 
 
 | # | Item | Why it matters | Status |
 |---|---|---|---|
-| 1 | How to describe your present situation and availability | The opening states what you're doing now and what you're open to; the résumé shows the most recent role ending November 2026 | Open |
+| 1 | How to describe your present situation and availability | The opening states what you're doing now and what you're open to | Answered, see FACTS.md |
 | 2 | How prominently to state that you aged out of foster care | The brief calls it the root of the work; you choose where and how often it appears | Open |
 | 3 | Which email to publish: the résumé address or a dedicated professional one | Contact section and résumé download | Open |
 | 4 | Month the Brilla role ended; correct name ("Brilla Schools Network" on the résumé, "Brilla Public Charter Schools" in the Zeta introduction) | Dates and names must match the résumé exactly | Open |

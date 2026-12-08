@@ -1,0 +1,14 @@
+# Confirmed facts
+
+Answers Morris has given in Stage 1, in his words, plus anything the site adds to the résumé. The résumé in `source-materials/` remains the source of truth for everything else.
+
+## Present situation and availability (confirmed 2026-12-08)
+
+> I have recently relocated to the Baltimore metropolitan area and am exploring opportunities throughout the Baltimore–Washington corridor, as well as remote and hybrid positions. I am particularly interested in roles that leverage my experience in instructional leadership, organizational development, strategic implementation, and data-informed decision-making. I am available to begin immediately and have the flexibility to accommodate an employer's preferred start date and onboarding timeline.
+
+- Location: Baltimore metropolitan area, recently relocated
+- Open to: the Baltimore–Washington corridor, remote and hybrid
+- Emphasis: instructional leadership, organizational development, strategic implementation, data-informed decision-making
+- Availability: immediately, flexible to the employer's start date and onboarding timeline
+
+Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Open to leadership roles across the Baltimore–Washington corridor, remote or hybrid, and available now."
