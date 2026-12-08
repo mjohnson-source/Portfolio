@@ -125,4 +125,5 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 
 - Mentioned in words only, in the Immaculate Conception case study. The document itself is not shown.
 - Morris wrote it. It covered two years (the old site said three; corrected).
-- Still to confirm: superintendent approval, and the focus areas (old site: cultural maintenance, cultural lift, accelerated learning).
+- Approved by the Archdiocese's superintendent of schools. Focus areas: cultural maintenance, cultural lift, accelerated learning (confirmed).
+- Draft wording (to verify in Stage 5): "I wrote a two-year improvement plan, approved by the Archdiocese's superintendent of schools, focused on maintaining the school's culture, lifting it, and accelerating learning."
