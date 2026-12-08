@@ -112,3 +112,11 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 - "Academic Dean" was the archdiocesan title; "Principal in Residence" was the title from Morris's direct employer, Partnership Schools. One role, two titles from two entities. The site keeps the résumé's "Principal in Residence / Academic Dean" and can explain it in the role's one-line descriptor.
 - Explained: in Morris's second year at Sacred Heart his title was changed to Assistant Principal as a professional courtesy, because it reads better to other organizations. He did not move into a principal role. This is why the reference letter says "Assistant Principal."
 - Decision (default, Morris may override): the site keeps the résumé's title, "Principal in Residence / Academic Dean," so the site and résumé match. The excerpts quoted from the letter do not mention titles.
+
+## Image inventory (answered 2026-12-08)
+
+- One headshot.
+- A few photographs (subjects to be listed with the Stage 2 shot list; no identifiable students).
+- The newsletter (which one is being confirmed).
+- The improvement plan: Morris asked for it to be removed. It is not shown as an artifact. The three-year improvement plan described on the old site is not on the résumé, so the new site does not mention it unless Morris adds it back.
+- Nothing to upload yet. Shot list arrives at the end of Stage 2.
