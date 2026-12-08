@@ -14,6 +14,6 @@ capabilities:
 custom: true
 featured: true
 order: 1
-# Stays a draft until Morris signs off evidence-check.md. Drafts are left out of the published site.
-draft: true
+# Morris signed off the figures, introduction and wording on 2026-12-08 (src/content/evidence/signoff.json).
+draft: false
 ---

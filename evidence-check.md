@@ -9,12 +9,12 @@ For each figure: the value as supplied (EVIDENCE-ZETA and the 16 exhibits), the 
 
 ## Sign-off
 
-- [ ] Morris has checked this table against his exhibits (before the chapter is built into the live site)
+- [x] Morris has checked this table against his exhibits (before the chapter is built into the live site) (2026-12-08)
 - [ ] Morris has checked it again before launch
-- [ ] Introduction wording changes approved (school name removed; "Brilla Charter Schools")
-- [ ] Draft wording on the chapter page approved (step text, "What transfers", measure definitions)
+- [x] Introduction wording changes approved (school name removed; "Brilla Charter Schools") (2026-12-08)
+- [x] Draft wording on the chapter page approved (step text, "What transfers", measure definitions) (2026-12-08)
 
-Signed: ______________________  Date: ____________
+Sign-offs are recorded in `src/content/evidence/signoff.json` when Morris gives them; this file is regenerated from it.
 
 ## Chapter figures
 

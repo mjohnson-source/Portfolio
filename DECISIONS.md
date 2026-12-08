@@ -29,3 +29,4 @@ Routine choices made along the way, recorded so Morris can see them.
   - Fonts: only the Latin subsets are self-hosted (about 92 KB in all); the @fontsource packages were removed after copying.
   - Security: strict CSP. The one inline script is allowed by hash; the email address is assembled by script, with a "[at]" text fallback.
   - Locations shown only where the résumé gives them.
+- **2026-12-08** Morris signed off the Zeta chapter in conversation: "Figures checked, intro approved, chapter wording approved." Recorded in `src/content/evidence/signoff.json`; the chapter's `draft` flag is now false. The build fails if the chapter is published without a figures sign-off. Pre-launch re-check still to come (Round 3).

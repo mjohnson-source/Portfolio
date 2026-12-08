@@ -6,9 +6,12 @@
  * Writes evidence-check.md for Morris to sign off, and fails the build on any mismatch.
  */
 import { readFile, writeFile } from 'node:fs/promises';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 
 // [key, exhibit, what the figure is, value as supplied]
+const SIGN = JSON.parse(readFileSync(new URL('../src/content/evidence/signoff.json', import.meta.url), 'utf8'));
+const box = (d, t) => (d ? `- [x] ${t} (${d})` : `- [ ] ${t}`);
+
 const SUPPLIED = [
   ['e01.q4.pct', '01', 'Grade 8 full credit, Quiz 4 (%)', '37.2'],
   ['e01.q4.count', '01', 'Grade 8 full credit, Quiz 4, students', '32'],
@@ -99,6 +102,10 @@ const get = (key) => {
 };
 const PAGE = 'dist/work/the-architecture-of-improvement/index.html';
 const built = existsSync(PAGE);
+if (built && !process.env.SHOW_DRAFTS && !SIGN.figures) {
+  console.error('evidence-check: the Zeta chapter is in the published build but Morris has not signed off the figures (src/content/evidence/signoff.json).');
+  process.exit(1);
+}
 const rendered = new Map();
 if (built) {
   const html = await readFile(PAGE, 'utf8');
@@ -146,12 +153,12 @@ ${built ? '' : '\n> The chapter page was not in this build (it is a draft). Run 
 
 ## Sign-off
 
-- [ ] Morris has checked this table against his exhibits (before the chapter is built into the live site)
-- [ ] Morris has checked it again before launch
-- [ ] Introduction wording changes approved (school name removed; "Brilla Charter Schools")
-- [ ] Draft wording on the chapter page approved (step text, "What transfers", measure definitions)
+${box(SIGN.figures, 'Morris has checked this table against his exhibits (before the chapter is built into the live site)')}
+${box(SIGN.prelaunch, 'Morris has checked it again before launch')}
+${box(SIGN.intro, 'Introduction wording changes approved (school name removed; "Brilla Charter Schools")')}
+${box(SIGN.wording, 'Draft wording on the chapter page approved (step text, "What transfers", measure definitions)')}
 
-Signed: ______________________  Date: ____________
+Sign-offs are recorded in \`src/content/evidence/signoff.json\` when Morris gives them; this file is regenerated from it.
 
 ## Chapter figures
 

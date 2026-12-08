@@ -33,5 +33,5 @@ Open items the site needs from Morris. Each is asked in Stage 1, one at a time. 
 | 22 | Headshot and photographs | Morris | Not yet sent. Designed alternatives in place; headshot slot is beside the name in the opening |
 | 23 | Brilla network size (schools, students or leaders) for ring 6 of the widening circle | Morris | Optional; ring shows no figure until given |
 | 24 | Drafted wording to confirm | Morris | See REVIEW-ROUND-2.md |
-| 25 | evidence-check.md sign-off | Morris | Required before the Zeta chapter goes live |
+| 25 | evidence-check.md sign-off | Morris | Figures, introduction and chapter wording signed off 2026-12-08. Pre-launch re-check due in Round 3 |
 | 26 | More Lead Learner Letter issues | Morris | Welcome any time; one Markdown file each |
