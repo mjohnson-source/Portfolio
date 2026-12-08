@@ -192,3 +192,4 @@ Zeta terms (spiral quiz, pass rate, full credit, standards codes) are settled in
 
 1. Permission to publish (2026-12-08): Morris confirms he has permission from Zeta to publish the aggregate data. Form of the permission not stated; Morris advised to keep a written record of it. The chapter may launch once the rest of the checklist and the evidence-check sign-off are complete.
 2. Brilla name: "Brilla Charter Schools" (answered earlier, see "Brilla name").
+3. Peer schools: not named. Described only as "available peer schools," with no names or abbreviations.
