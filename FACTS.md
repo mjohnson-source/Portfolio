@@ -69,3 +69,9 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 - Boards and committees: Morris served on the board of Mother Seton Academy and on Goucher College's strategic planning committee. At his request, both are left off the site.
 - Grant writing: no experience. Morris wants to develop it. Not stated on the site.
 - None of this is on the résumé.
+
+## Licenses and certifications (confirmed 2026-12-08)
+
+- Maryland State teaching license: lapsed. Whether to show it is open.
+- Restorative practices: trained (40-hour train-the-trainer series, per the résumé), not a certificate program. The site calls it training, never a certification.
+- No other licenses or certifications.
