@@ -196,3 +196,4 @@ Zeta terms (spiral quiz, pass rate, full credit, standards codes) are settled in
 4. Source with a surname in its title: described as "a weekly academic report" with its date, no name.
 5. Exhibit 05: show all three subjects (English, Math, Science) against available peers, with English marked as Morris's area.
 6. The chapter does not name the school; it says "a South Bronx charter middle school." The experience section and résumé still name Zeta as the employer. Morris's introduction names "Zeta South Bronx Middle School," so it needs one wording change; shown to Morris as a before and after for approval in Stage 6.
+7. Home page "Proof at a glance" carries one Zeta figure: Grade 8 students earning full credit on written responses rose from 37.2% to 51.1% between two fall 2026 quizzes, labelled as a short-cycle result and never set beside the multi-year results as the same kind of proof.
