@@ -200,3 +200,12 @@ Zeta terms (spiral quiz, pass rate, full credit, standards codes) are settled in
 8. The Architecture of Improvement is the featured case study. The section stays named "Selected work"; the chapter title is not used for the section.
 9. Quiz 4 date, November 6 sample sizes, and whether tutoring ran as scheduled: unknown. The chapter states each as unavailable, as the exhibits do.
 10. Comparable evidence from Immaculate Conception or Brilla: no documents. Detail gathered by interview (see the case study entries above).
+
+## Lead Learner Letter, December 2026 issue (received 2026-12-08)
+
+- File: `source-materials/newsletter/2026-12_Lead_Learner_Letter.pdf`. Ten pages: "What We Carry Forward."
+- Sections: opening reflection ("The Wisdom of Winter"), featured essay ("The Courage to Begin Again," in four parts), the Lead Learner Framework ("Reflective Stewardship"), a practical tool ("The Year-End Leadership Examen," 30 minutes), a worksheet ("My Leadership Commitments for 2027"), a recommended resource (William Bridges, *Transitions*), and a closing invitation.
+- Masthead name: "The Lead Learner Letter." Tagline: "Lead with clarity. Learn with humility. Build for becoming." Byline line: "Education Leadership & Culture."
+- Privacy review: no student, teacher or employer names, and no internal or confidential details. Clear to publish.
+- Note for Morris: the featured essay's themes (endings, a title changing, "an institution can cease to be our professional home," "a difficult season") could be read by a hiring manager as commentary on a recent departure, since the issue is dated just after the Zeta role ended. The essay names no employer. Morris's call whether to publish as is.
+- On the site, the newsletter uses its masthead name, "The Lead Learner Letter." The worksheet page becomes a simple, printable section.
