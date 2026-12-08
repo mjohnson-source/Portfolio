@@ -62,3 +62,11 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 - Teachers College: designed certification-aligned seminar curricula for 20 teacher candidates.
 - Teachers College: led 12 workshops for 26 preservice teachers.
 - The 20 and the 26 are two different classes, so they are separate people. Wording confirmed as above.
+
+## Fundraising, boards and grants (confirmed 2026-12-08)
+
+- Fundraising: consistently raised funds to cover the costs of extracurricular activities at Immaculate Conception, about $65,000 for the 2024–25 school year.
+- Boards: previously served on the board of Mother Seton Academy (Morris's middle school alma mater). Dates and role to confirm.
+- Committees: member of the strategic planning committee at Goucher College (undergraduate alma mater). Dates to confirm.
+- Grant writing: no experience. Morris wants to develop it. Not stated on the site.
+- None of this is on the résumé.

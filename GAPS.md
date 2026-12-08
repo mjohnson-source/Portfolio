@@ -13,7 +13,7 @@ Open items the site needs from Morris. Each is asked in Stage 1, one at a time. 
 | 7 | After-school growth: the time span for about 80 to 120 students | Context for the 50% result | Answered: 2023 to 2025, see FACTS.md |
 | 8 | Budget and operational scope as principal, if shareable | Scale for readers outside schools | Answered, see FACTS.md |
 | 9 | Adults developed: confirm the wording (22 teachers coached and evaluated; 11 educators supervised and coached; 20 teacher candidates and 26 preservice teachers) | Proof at a glance | Confirmed, see FACTS.md |
-| 10 | Budget management, grants and contracts, fundraising, board work | Program director roles ask; added only if you confirm | Open |
+| 10 | Budget management, grants and contracts, fundraising, board work | Program director roles ask; added only if you confirm | Answered, see FACTS.md. Open: dates and roles for the Mother Seton board and the Goucher committee |
 | 11 | Licenses and certifications | The résumé lists none | Open |
 | 12 | Awards, publications, presentations, speaking | Credentials and Writing sections render only if real | Open |
 | 13 | References or endorsements that may be quoted, with permission | "In their words" renders only if real | Open |
