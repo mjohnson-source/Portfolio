@@ -210,7 +210,7 @@ Zeta terms (spiral quiz, pass rate, full credit, standards codes) are settled in
 - Note for Morris: the featured essay's themes (endings, a title changing, "an institution can cease to be our professional home," "a difficult season") could be read by a hiring manager as commentary on a recent departure, since the issue is dated just after the Zeta role ended. The essay names no employer. Morris's call whether to publish as is.
 - On the site, the newsletter uses its masthead name, "The Lead Learner Letter." The worksheet page becomes a simple, printable section.
 
-## Positioning sentence (chosen 2026-12-08)
+## Positioning sentence (draft A chosen 2026-12-08, then reopened to combine parts)
 
 > I build support systems for children, youth and families, across fifteen years in classrooms, a school for children in foster care, a 400-student school and a network of schools.
 

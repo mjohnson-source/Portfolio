@@ -23,5 +23,5 @@ Open items the site needs from Morris. Each is asked in Stage 1, one at a time. 
 | 17 | Evidence from Immaculate Conception or Brilla detailed enough for case studies | Case study depth | No documents beyond the headshot, photos and newsletter. Detail gathered by interview, see FACTS.md |
 | 18 | Glossary wording for school terms (IEP, Committee on Special Education, MAP Growth, Title I, ELA, co-teaching, principal in residence, spiral quiz, pass rate, full credit, standards codes) | Plain language for readers outside schools | Approved, see FACTS.md. Zeta terms in Stage 6 |
 | 19 | Zeta checklist: permission to publish and its form; naming peer schools; source title with a surname; Math and Science in exhibit 05; naming the school; a Zeta figure on the home page; featured study; Quiz 4 date, November sample sizes, whether tutoring ran | Zeta chapter stays a draft until settled | All ten settled, see FACTS.md |
-| 20 | Positioning sentence: three drafts to choose from | Opening, titles, descriptions | Chosen: draft A, see FACTS.md |
+| 20 | Positioning sentence: three drafts to choose from | Opening, titles, descriptions | Reopened: Morris wants parts combined. Combined drafts offered |
 | 21 | Domain and hosting | Stage 8 | Open |
