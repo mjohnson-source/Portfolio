@@ -46,3 +46,11 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 
 - Grew 50%, from about 80 to 120 students, between 2023 and 2025 (the two years as principal at Immaculate Conception), through enrichment programming and community partnerships.
 - Eligible for a simple before-and-after chart, labelled "about 80" and "about 120".
+
+## Scope as principal, Immaculate Conception (confirmed 2026-12-08)
+
+- Budget: $2.5 million (Morris's figure).
+- Responsible for facilities, enrollment and admissions, and overseeing the coordination of special education services.
+- Supervised 24 educators plus 27 other staff: related service providers, cafeteria staff, custodial staff, and after-school staff.
+- Not on the résumé. Morris may want to add it there too.
+- The site states "24 educators and 27 other staff" as given; it does not add them into a single total unless Morris confirms one.
