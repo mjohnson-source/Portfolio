@@ -169,3 +169,21 @@ Morris's account:
 - Morris led the school's equity work with representatives of NYU's Metro Center: monthly staff book clubs and workshops where staff did self-reflective work on racial equity, to inform planning around the care staff gave one another and their students.
 - Not given: how many staff were trained in restorative practices, or over what period. The site does not state a number.
 - Neither item is on the résumé.
+
+## Glossary (approved 2026-12-08)
+
+| Term | Plain language on the site |
+|---|---|
+| IEP | an individualized education plan: the legal plan setting out a student's special education services |
+| Committee on Special Education | the New York City body that approves special education plans and services |
+| MAP Growth | a national reading and math test given several times a year to track progress |
+| Title I | federal funding for schools serving many low-income families |
+| ELA | English language arts (reading and writing) |
+| Co-teaching | two teachers, one general and one special education, sharing a class |
+| Principal in residence | a principal-in-training role, leading alongside a sitting principal |
+| MTSS / RTI | a schoolwide system for spotting students who need extra help and matching them to it |
+| Tier two and three supports | small-group and one-on-one help beyond regular class teaching |
+| Advisory | small groups where one staff member meets the same students regularly for check-ins and support |
+| Related service providers | specialists such as speech, occupational and counseling therapists |
+
+Zeta terms (spiral quiz, pass rate, full credit, standards codes) are settled in Stage 6.
