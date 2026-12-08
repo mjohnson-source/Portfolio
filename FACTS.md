@@ -66,7 +66,6 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 ## Fundraising, boards and grants (confirmed 2026-12-08)
 
 - Fundraising: consistently raised funds to cover the costs of extracurricular activities at Immaculate Conception, about $65,000 for the 2024–25 school year.
-- Boards: previously served on the board of Mother Seton Academy (Morris's middle school alma mater). Dates and role to confirm.
-- Committees: member of the strategic planning committee at Goucher College (undergraduate alma mater). Dates to confirm.
+- Boards and committees: Morris served on the board of Mother Seton Academy and on Goucher College's strategic planning committee. At his request, both are left off the site.
 - Grant writing: no experience. Morris wants to develop it. Not stated on the site.
 - None of this is on the résumé.
