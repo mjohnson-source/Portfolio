@@ -194,3 +194,4 @@ Zeta terms (spiral quiz, pass rate, full credit, standards codes) are settled in
 2. Brilla name: "Brilla Charter Schools" (answered earlier, see "Brilla name").
 3. Peer schools: not named. Described only as "available peer schools," with no names or abbreviations.
 4. Source with a surname in its title: described as "a weekly academic report" with its date, no name.
+5. Exhibit 05: show all three subjects (English, Math, Science) against available peers, with English marked as Morris's area.
