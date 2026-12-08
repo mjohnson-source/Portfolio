@@ -10,3 +10,10 @@ Routine choices made along the way, recorded so Morris can see them.
 - **2026-12-08** Stage 1 facts are recorded in FACTS.md, with Morris's own words kept where he gave them. Where a figure is approximate, the site says "about."
 - **2026-12-08** No figure is derived from another (for example, 80% of students is never converted into a count, and the discipline result is never paired with counts).
 - **2026-12-08** Hosting recommendation: Netlify free plan. Domain to be registered by Morris before Stage 8.
+- **2026-12-08** Round 1 (design) approved, all recommendations taken:
+  1. Type: pairing A. Instrument Serif (display, with its italic), Geist (reading and firm headlines), Geist Mono (small labels, dates). All SIL Open Font License, self-hosted.
+  2. Persimmon accent kept: once per screen at most. Persimmon Deep on cream.
+  3. Zeta chapter in evidence-first order, as the spec gives it.
+  4. Moments of delight: Ctrl/Cmd K jump menu, one-minute version switch, reading progress line on case studies, dry humour on the 404 page and copy-email confirmation.
+  5. No other changes. Palette kept as given; Royal never used for text or meaningful lines on Midnight or Navy (1.69:1 on Midnight).
+- **2026-12-08** Stack: Astro with content collections, plain CSS on custom properties, static output, Netlify free plan. Résumé PDF and the Zeta exhibits PDF generated at build from the same content. No contact form at launch.
