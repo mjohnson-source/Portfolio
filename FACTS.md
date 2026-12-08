@@ -210,12 +210,13 @@ Zeta terms (spiral quiz, pass rate, full credit, standards codes) are settled in
 - Note for Morris: the featured essay's themes (endings, a title changing, "an institution can cease to be our professional home," "a difficult season") could be read by a hiring manager as commentary on a recent departure, since the issue is dated just after the Zeta role ended. The essay names no employer. Morris's call whether to publish as is.
 - On the site, the newsletter uses its masthead name, "The Lead Learner Letter." The worksheet page becomes a simple, printable section.
 
-## Positioning sentence (draft A chosen 2026-12-08, then reopened to combine parts)
+## Positioning sentence (chosen 2026-12-08)
 
-> I build support systems for children, youth and families, across fifteen years in classrooms, a school for children in foster care, a 400-student school and a network of schools.
+> I build support systems for children, youth and families, from classrooms and a school for children in foster care to a $2.5 million school of about 400 students and a network of schools. I turn evidence into plans, and plans into routines adults can sustain.
 
-- Draft A of three. Used under Morris's name in the opening, and as the basis for page titles and descriptions alongside the résumé headline.
-- Wording note for Stage 4: "a 400-student school" matches "about 400" elsewhere; final wording checked then.
+- Combination of drafts A, B and C, Claude's recommendation, chosen by Morris.
+- Design note: the second sentence is set smaller, as a supporting line.
+- Used under Morris's name in the opening, and as the basis for page titles and descriptions alongside the résumé headline.
 
 ## Domain and hosting (2026-12-08)
 
