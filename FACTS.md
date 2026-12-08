@@ -216,3 +216,8 @@ Zeta terms (spiral quiz, pass rate, full credit, standards codes) are settled in
 
 - Draft A of three. Used under Morris's name in the opening, and as the basis for page titles and descriptions alongside the résumé headline.
 - Wording note for Stage 4: "a 400-student school" matches "about 400" elsewhere; final wording checked then.
+
+## Domain and hosting (2026-12-08)
+
+- Morris wants a custom domain. Which one is open: Morris checks availability at a registrar and registers it before Stage 8 (launch). Candidates suggested: morrisjohnson.com, morrisajohnson.com, morrisjohnson.org, morrisjohnsonleads.com.
+- Hosting: Netlify free plan recommended (current site's host; supports the contact form without a server). To confirm with the domain.
