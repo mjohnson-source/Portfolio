@@ -132,7 +132,7 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 
 1. Leading a school through change (Immaculate Conception). Merges the brief's "culture" and "achievement" candidates: the two-year plan, 81% drop in major incidents, 15% proficiency rise, after-school growth, about $65,000 raised.
 2. Carrying a community through a transition (Immaculate Conception students moving into Brilla Charter Schools).
-3. Coordinating services for children in foster care (Mott Haven Academy).
+3. Building support systems for children who need more (broadened, approved 2026-12-08): Mott Haven Academy's foster care work at its heart (about 30 of about 150 students), Immaculate Conception (36 of about 400 students, internal review process), and Caritas Elementary at Brilla (MTSS and Child Study protocol).
 4. Training the adults (restorative practices rollout, Teachers College seminars, coaching 22 teachers at Sacred Heart, advising school leaders across the Brilla network).
 5. The Architecture of Improvement (Zeta). Built last; draft-flagged and left out of the published build until Morris confirms permission to publish the data.
 
