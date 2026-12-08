@@ -21,3 +21,7 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 ## Public email (confirmed 2026-12-08)
 
 - morrisaj451@gmail.com, the address on the résumé. Used in the contact section and on the downloadable résumé, protected from harvesting.
+
+## Brilla role dates (confirmed 2026-12-08)
+
+- Network Principal, July 2025 to June 2026. The résumé gives the end only as "2026"; Morris confirmed June.
