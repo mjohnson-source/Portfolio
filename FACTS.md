@@ -17,3 +17,7 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 
 - Stated once on the site, in Morris's own voice, as the first line of the first-person narrative on the home page (the section that holds the widening circle).
 - Not in the opening, not repeated on the Mott Haven case study or elsewhere. It also stays on the résumé.
+
+## Public email (confirmed 2026-12-08)
+
+- morrisaj451@gmail.com, the address on the résumé. Used in the contact section and on the downloadable résumé, protected from harvesting.
