@@ -82,3 +82,7 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 - Decision: publish it on the portfolio site itself (Option A). Each issue is one content file; the home page Writing section shows the latest three, with an archive page.
 - Before any issue is published, it is reviewed against the privacy rules (no student or teacher names, no confidential or internal school details), with changes flagged for Morris.
 - Subscriptions by email are not part of launch; possible later.
+
+## Awards, publications, presentations (confirmed 2026-12-08)
+
+- None. The site shows no awards, publications or speaking sections. Writing shows only the Lead Learner Newsletter.
