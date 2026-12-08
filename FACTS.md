@@ -90,3 +90,13 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 ## Endorsements (confirmed 2026-12-08)
 
 - None. The "In their words" section does not render. It can be added later through the content files if Morris gathers quotes with permission.
+
+## Reference letter (received 2026-12-08)
+
+- From Abigail Akano, Former Principal, Sacred Heart School; Founding Principal, Brilla Pax Middle School. Morris's supervisor at Sacred Heart, his coach as executive principal in his first year as a school leader, later a colleague at Brilla.
+- File: `source-materials/references/Reference_Sacred_Heart_former_principal.pdf`. Addressed "To Whom It May Concern." The full letter is not published.
+- Proposed excerpts for "In their words," quoted word for word:
+  1. "He was particularly effective at managing large bodies of work, maintaining focus on priorities, and ensuring that important tasks and projects moved forward."
+  2. "I came to know Morris as a dependable and dedicated leader who could be trusted to follow through on commitments and shoulder significant responsibility."
+- Open: whether she has agreed to be quoted publicly, by name, on the site.
+- Open: the letter says Morris grew "from Academic Dean to Assistant Principal" at Sacred Heart. The résumé gives "Principal in Residence / Academic Dean" and no Assistant Principal title.
