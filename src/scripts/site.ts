@@ -96,9 +96,10 @@ if (palette) {
     none.hidden = vis.length > 0;
     if (status) status.textContent = vis.length ? `${vis.length} ${vis.length === 1 ? 'result' : 'results'}` : 'No results';
   };
+  const fold = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const filter = () => {
-    const q = input.value.trim().toLowerCase();
-    for (const li of items) li.hidden = !!q && !(li.dataset.search || '').includes(q);
+    const q = fold(input.value.trim());
+    for (const li of items) li.hidden = !!q && !fold(li.dataset.search || '').includes(q);
     active = 0; paint();
   };
   const open = () => { input.value = ''; filter(); palette.showModal(); input.focus(); };
