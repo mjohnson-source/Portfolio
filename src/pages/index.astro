@@ -50,7 +50,7 @@ const span = (r: (typeof roles)[number]) => {
 const alongside = (r: (typeof roles)[number]) =>
   roles.filter((o) => o.id !== r.id).filter((o) => {
     const a = span(r), b = span(o);
-    return Math.min(a.end, b.end) - Math.max(a.start, b.start) > 0.25;
+    return (r.data.concurrent || o.data.concurrent) && Math.min(a.end, b.end) - Math.max(a.start, b.start) > 0.75;
   }).map((o) => o.data.org.split(',')[0]);
 const credGroups = ['Education', 'Training', 'License', 'Certification', 'Affiliation', 'Award'].map((k) => ({ k, items: credentials.filter((c) => c.data.kind === k) })).filter((g) => g.items.length);
 const nameParts = s.name.split(s.nameItalic);
@@ -60,9 +60,16 @@ const nameParts = s.name.split(s.nameItalic);
   <section class="opening g-midnight" aria-labelledby="name">
     <div class="wrap">
       <div class="grid reveal">
-        <p class="label where"><span class="dot">●</span> {s.location} · {s.availability}</p>
+        <p class="label where"><span class="dot">●</span> {s.roleLabel} · {s.location} · {s.availability}</p>
         <h1 id="name">{nameParts[0]}<em>{s.nameItalic}</em>{nameParts[1]}</h1>
         <p class="pos">{s.positioning}</p>
+        <div class="hero-cta">
+          <p class="now">{s.now}</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#contact">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn" href="/resume/">Résumé</a>
+          </div>
+        </div>
         {heroQuote && (
           <figure class="hero-quote">
             <blockquote><p>{heroQuote.data.quote}</p></blockquote>
@@ -72,11 +79,6 @@ const nameParts = s.name.split(s.nameItalic);
         <div class="side">
           <Image class="portrait" src={portrait} alt="Morris Johnson, smiling, in a mauve suit and floral tie." widths={[420, 840]} sizes="(min-width: 64rem) 30vw, 80vw" loading="eager" fetchpriority="high" />
           <p class="pos2">{s.positioningSupport}</p>
-          <p class="now">{s.now}</p>
-          <div class="actions">
-            <a class="btn btn--primary" href="#contact">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
-            <a class="btn" href="/resume/">Résumé</a>
-          </div>
           <button class="brief-toggle" type="button" data-brief-toggle aria-pressed="false" hidden><span class="track" aria-hidden="true"></span>One-minute version</button>
         </div>
       </div>
@@ -292,8 +294,12 @@ const nameParts = s.name.split(s.nameItalic);
     <section class="section g-cream" id="expertise" aria-labelledby="xp-h" data-long>
       <div class="wrap">
         <div class="section-head"><p class="label">Expertise</p><h2 class="h2 mix" id="xp-h">What I can <em>do</em> for you.</h2></div>
+        <div class="fit">
+          <h3 class="fit-h">Roles I’m pursuing</h3>
+          <ul class="fit-list">{s.roleFamilies.map((f) => <li>{f}</li>)}</ul>
+        </div>
         <div class="ref-grid">
-          {expertise.map((x) => <div><h3>{x.data.capability}</h3><ul>{x.data.items.map((i) => <li>{i}</li>)}</ul></div>)}
+          {expertise.map((x) => <div><h3>{x.data.capability}</h3>{x.data.translation && <p class="xlate">{x.data.translation}</p>}<ul>{x.data.items.map((i) => <li>{i}</li>)}</ul></div>)}
         </div>
       </div>
     </section>

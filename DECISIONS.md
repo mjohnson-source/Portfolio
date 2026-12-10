@@ -80,3 +80,12 @@ Routine choices made along the way, recorded so Morris can see them.
 
 ## 2026-12-10: Loom design not adopted
 - Morris reviewed the Loom preview (branch claude/loom-preview) and chose to keep the current navy, cream and persimmon design. The branch is kept for reference only; nothing from it was merged.
+
+## 2026-12-10: Executive recruiter's audit (branch claude/recruiter-audit)
+- Full report in AUDIT-2026-12-10.md. Score 7.3 → 8.2 (weighted, out of 10).
+- Opening: "Program and school leader" label; availability line and buttons moved beside the opening sentence so they sit on the first screen at every size tested.
+- Expertise: "Roles I'm pursuing" (role families from the brief) and an "Outside schools" translation for each capability.
+- Experience: "Alongside" now shows only for genuinely part-time roles (`concurrent: true`: Teachers College, Goucher).
+- How I lead: data habit evidenced by the Zeta method, no figures (removes a third repetition of 15%).
+- Title and description broadened; long case-study descriptions trimmed for search.
+- Open for Morris: the 81% discrepancy, baselines for 15%, more references, context for short recent roles, board service, headshot, AI example.

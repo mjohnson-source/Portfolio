@@ -25,8 +25,8 @@ Morris Johnson's portfolio. Astro (static), content collections, plain CSS. Read
 ## Content model (`src/content/`, schemas in `src/content.config.ts`)
 | File | What |
 |---|---|
-| `site.yaml` | name, positioning, narrative, contact copy, email, LinkedIn |
-| `roles/*.yaml` | one employer per file; positions, descriptor, scope, outcomes, more, résumé bullets |
+| `site.yaml` | name, role label, page-title line, roles pursued, positioning, narrative, contact copy, email, LinkedIn |
+| `roles/*.yaml` | one employer per file; positions, descriptor, scope, outcomes, more, résumé bullets; `concurrent: true` only for part-time roles held alongside a main job |
 | `results.yaml` | Proof at a glance; `span: short-cycle` limits Zeta to one |
 | `work/*.md` | case studies with four steps (Situation, Decision, Action, Result) |
 | `evidence/zeta.json` | every Zeta figure, as text, exactly as supplied |

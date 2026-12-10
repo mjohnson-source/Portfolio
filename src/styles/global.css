@@ -229,13 +229,14 @@ button { font: inherit; color: inherit; }
 /* ---- Opening (statement) ------------------------------------------------- */
 .opening { min-height: calc(100svh - var(--header-h)); display: flex; align-items: center; padding-block: clamp(3rem, 7vw, 6rem); position: relative; }
 .opening .grid { row-gap: clamp(1.5rem, 3vw, 2.5rem); align-items: end; width: 100%; }
-.opening .where { grid-column: 1 / -1; margin: 0; }
+.opening .where { grid-column: 1 / -1; margin: 0; max-width: none; }
 .opening h1 { grid-column: 1 / -1; font-family: var(--serif); font-weight: 400; font-size: clamp(4rem, 1rem + 13vw, 14rem); letter-spacing: -0.045em; line-height: .82; margin-left: -.04em; }
 .opening h1 em { font-style: italic; }
 .opening .pos { grid-column: 1 / -1; font-size: clamp(1.375rem, 1.05rem + 1.25vw, 2.125rem); line-height: 1.22; letter-spacing: -0.02em; font-weight: 450; max-width: 32ch; margin: 0; }
 .opening .side { grid-column: 1 / -1; display: grid; gap: 1.25rem; }
 .opening .pos2 { color: var(--ink); font-family: var(--serif); font-style: italic; font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); line-height: 1.15; max-width: 22ch; margin: 0; }
-.opening .now { color: var(--ink-2); font-size: var(--t-sm); max-width: 40ch; margin: 0; }
+.opening .hero-cta { grid-column: 1 / -1; display: grid; gap: 1rem; }
+.opening .now { color: var(--ink-2); font-size: var(--t-sm); max-width: 52ch; margin: 0; }
 .opening .actions { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
 .opening .portrait { display: block; width: 100%; max-width: 26rem; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
 .photo { display: block; width: 100%; height: auto; }
@@ -246,10 +247,11 @@ button { font: inherit; color: inherit; }
 .photo-strip img { display: block; width: 100%; height: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 @media (min-width: 64rem) { .photo-strip { grid-template-columns: repeat(4, 1fr); } }
 @media (min-width: 64rem) {
-  .opening .grid { grid-template-rows: auto auto min-content 1fr; }
+  .opening .grid { grid-template-rows: auto auto min-content min-content 1fr; }
+  .opening .hero-cta { grid-column: 1 / span 7; grid-row: 4; align-self: start; }
   .opening .pos { grid-column: 1 / span 7; grid-row: 3; align-self: start; }
-  .opening .side { grid-column: 9 / -1; grid-row: 3 / span 2; align-self: start; padding-top: .4rem; }
-  .opening .hero-quote { grid-column: 1 / span 6; grid-row: 4; align-self: start; margin-top: clamp(1rem, 3vw, 2.5rem); }
+  .opening .side { grid-column: 9 / -1; grid-row: 3 / span 3; align-self: start; padding-top: .4rem; }
+  .opening .hero-quote { grid-column: 1 / span 6; grid-row: 5; align-self: start; margin-top: clamp(1rem, 3vw, 2.5rem); }
 }
 .brief-toggle { display: inline-flex; align-items: center; gap: .75rem; background: none; border: 0; padding: .5rem 0; cursor: pointer; color: var(--ink-2); font-size: var(--t-sm); min-height: 2.75rem; }
 .brief-toggle .track { width: 2.5rem; height: 1.375rem; border: 1px solid currentColor; position: relative; flex: none; }
@@ -780,3 +782,12 @@ figure.pc { margin: 0; }
   .principle { grid-template-columns: 1fr; }
   .principle .ex { border-left: 0; padding-left: 0; }
 }
+
+/* Roles pursued and outside-schools translations (recruiter audit, 2026-12-10) */
+.fit { margin: 0 0 3rem; padding: 1.5rem 0; border-top: var(--hairline) solid var(--rule); border-bottom: var(--hairline) solid var(--rule); }
+.fit-h { font-size: var(--t-sm); font-weight: 600; margin-bottom: .9rem; }
+.fit-list { list-style: none; display: grid; gap: .55rem var(--gap); }
+@media (min-width: 48rem) { .fit-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.fit-list li { padding-left: 1rem; position: relative; }
+.fit-list li::before { content: ""; position: absolute; left: 0; top: .72em; width: .4rem; height: 1px; background: var(--ink-2); }
+.xlate { font-size: var(--t-sm); font-style: italic; color: var(--ink); margin: -.25rem 0 .75rem; max-width: none; }

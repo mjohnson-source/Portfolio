@@ -46,6 +46,9 @@ const site = defineCollection({
     name: z.string(),
     nameItalic: z.string().describe('The part of the name set in serif italic'),
     headline: z.string(),
+    roleLabel: z.string().describe('Short professional label shown above the name'),
+    titleLine: z.string().describe('Words after the name in the browser tab and search results'),
+    roleFamilies: z.array(z.string()).min(1).describe('The kinds of roles Morris is pursuing'),
     positioning: z.string(),
     positioningSupport: z.string(),
     location: z.string(),
@@ -80,6 +83,7 @@ const roles = defineCollection({
     more: z.array(z.string()).default([]),
     resume: z.array(z.string()).default([]).describe('Bullets for the résumé page and PDF'),
     resumeGroup: z.enum(['main', 'earlier']).default('main'),
+    concurrent: z.boolean().default(false).describe('A part-time role held alongside a main job; only these show "Alongside"'),
     caseStudy: reference('work').optional(),
     ...flags,
   }),
@@ -168,7 +172,7 @@ const principles = defineCollection({
 /* ---- Expertise ----------------------------------------------------------- */
 const expertise = defineCollection({
   loader: file('src/content/expertise.yaml'),
-  schema: z.object({ capability, items: z.array(z.string()).min(1), ...flags }),
+  schema: z.object({ capability, translation: z.string().optional().describe('The same capability in words used outside schools'), items: z.array(z.string()).min(1), ...flags }),
 });
 
 /* ---- The widening circle ------------------------------------------------- */
