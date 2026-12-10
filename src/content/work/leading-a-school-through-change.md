@@ -1,8 +1,8 @@
 ---
 title: Leading a school through *change*
 shortTitle: Leading a school through change
-result: "In two years as principal, major disciplinary incidents fell 81% in one year (about 35 to about 7), reading and math proficiency rose 15%, and after-school participation grew from about 80 to about 120 students."
-summary: "Immaculate Conception School: a two-year plan, 81% fewer major incidents, and a 15% rise in proficiency."
+result: "In two years as principal, major disciplinary incidents fell 81% in one year (about 35 to about 7), reading and math proficiency rose from 47% to 62%, and after-school participation grew from about 80 to about 120 students."
+summary: "Immaculate Conception School: a two-year plan, 81% fewer major incidents, and proficiency up from 47% to 62%."
 where: Immaculate Conception School, Archdiocese of New York
 when: September 2023 – June 2025
 role: Principal
@@ -45,12 +45,12 @@ steps:
         - { k: "Funding", b: "About $65,000 raised in 2024–25 for extracurriculars" }
   - kind: Result
     heading: What changed
-    body: "Major disciplinary incidents fell 81% in one year, from about 35 to about 7. Reading and math proficiency rose 15% over two years. After-school participation grew 50%, from about 80 to about 120 students."
+    body: "Major disciplinary incidents fell 81% in one year, from about 35 to about 7. Reading and math proficiency rose from 47% to 62% over two years, a gain of 15 percentage points. After-school participation grew 50%, from about 80 to about 120 students."
     visual:
       type: figures
       items:
         - { big: "81%", cap: "fewer major disciplinary incidents, year over year", key: true }
-        - { big: "15%", cap: "rise in reading and math proficiency over two years" }
+        - { big: "47→62%", cap: "reading and math proficiency, over two years" }
         - { big: "~80 → ~120", cap: "students in after-school programs" }
 reflection: "Most of what moved came from a few routines kept every week."
 transfers: "Organizations serving young people often face the same problem: too many priorities, and adults stretched across all of them. A short written plan, a handful of shared expectations, and coaching tied to evidence work the same way in a youth program, a residential setting or a family services agency."

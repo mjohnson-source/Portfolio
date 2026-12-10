@@ -93,3 +93,7 @@ Routine choices made along the way, recorded so Morris can see them.
 ## 2026-12-10: 81% counts confirmed
 - Morris confirmed from his records that major disciplinary incidents at Immaculate Conception fell from about 35 to about 7 (81%). This supersedes his earlier recollection of 35 to 19.
 - Counts now appear beside the 81% on the home page, in the case study and in the Immaculate Conception entry. The résumé bullet and summary keep the 81% alone, as on his own résumé.
+
+## 2026-12-10: Proficiency rates confirmed
+- Morris confirmed reading and math proficiency at Immaculate Conception went from 47% to 62% over two years. That is a 15 percentage-point gain (about 32% relative), so the earlier "rose 15%" understated the rates and misnamed the unit.
+- Home page shows "+15 pts" with "from 47% to 62%"; case study, Experience and résumé now say "from 47% to 62%".

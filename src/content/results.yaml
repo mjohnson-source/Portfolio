@@ -11,9 +11,9 @@
   chart: { type: reduction, percent: 81, caption: "Major incidents, year over year" }
 - id: proficiency
   order: 1
-  figure: "15"
-  unit: "%"
-  headline: "Rise in reading and math proficiency over two years"
+  figure: "+15"
+  unit: "pts"
+  headline: "Reading and math proficiency, from 47% to 62% over two years"
   context: "Immaculate Conception School, 2023–2025, through monthly professional development, coaching cycles and MAP Growth data (a national reading and math test given several times a year)."
   span: multi-year
   chart: { type: span, from: "2023", to: "2025", caption: "Two school years" }

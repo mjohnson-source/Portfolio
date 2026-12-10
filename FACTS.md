@@ -39,7 +39,7 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 
 ## Proficiency (decided 2026-12-08)
 
-- Stated exactly as on the résumé: ELA and math proficiency rose 15% over two years, through monthly professional development, coaching cycles, and MAP Growth data. "ELA" and "MAP Growth" get plain-language glosses.
+- Confirmed by Morris on 2026-12-10: ELA and math proficiency rose from 47% to 62% over two years, a gain of 15 percentage points (the résumé's "15%"), through monthly professional development, coaching cycles, and MAP Growth data. "ELA" and "MAP Growth" get plain-language glosses.
 - No starting or ending rates and no chart. Whether 15 means percent or percentage points stays unspecified, so the site never says "points."
 
 ## After-school participation (confirmed 2026-12-08)
@@ -130,7 +130,7 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 
 ## Case studies (approved 2026-12-08)
 
-1. Leading a school through change (Immaculate Conception). Merges the brief's "culture" and "achievement" candidates: the two-year plan, 81% drop in major incidents, 15% proficiency rise, after-school growth, about $65,000 raised.
+1. Leading a school through change (Immaculate Conception). Merges the brief's "culture" and "achievement" candidates: the two-year plan, 81% drop in major incidents, proficiency rise from 47% to 62%, after-school growth, about $65,000 raised.
 2. Carrying a community through a transition (Immaculate Conception students moving into Brilla Charter Schools).
 3. Building support systems for children who need more (broadened, approved 2026-12-08): Mott Haven Academy's foster care work at its heart (about 30 of about 150 students), Immaculate Conception (36 of about 400 students, internal review process), and Caritas Elementary at Brilla (MTSS and Child Study protocol).
 4. Training the adults (restorative practices rollout, Teachers College seminars, coaching 22 teachers at Sacred Heart, advising school leaders across the Brilla network).
