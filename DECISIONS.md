@@ -45,3 +45,8 @@ Routine choices made along the way, recorded so Morris can see them.
 - A student's first name on a sign in 02 is blurred.
 - School life section (after Experience): "Lead with students" (01, 03, 04), "Show how a school works" (05–08, with the PDF's intro line), "Round out the story" (09–12). No event names or dates, per the PDF.
 - Contact background video is built in but only renders when public/media/baltimore.mp4 exists; that folder is git-ignored until the licensed, unwatermarked Artlist file replaces the preview copy.
+
+## 2026-12-10 · Captions and opening quote
+- Morris asked for captions that fit the site's flow and tone instead of the shortlist titles. New captions describe only what is visible (e.g. the "Go 8th Graders" signs support "cheering on the graduating class"); no event names or dates.
+- School life groups retitled: "The adults who make it work" (intro: "Every adult in the building is part of the system around a child.") and "Milestones and places".
+- Abigail Akano's "dependable and dedicated leader" quote moved from "In their words" to the opening, beside the portrait; the other quote stays in "In their words".

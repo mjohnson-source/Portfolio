@@ -36,7 +36,9 @@ const roles = await published('roles');
 const principles = await published('principles');
 const expertise = await published('expertise');
 const credentials = await published('credentials');
-const endorsements = await published('endorsements');
+const allEndorsements = await published('endorsements');
+const heroQuote = allEndorsements.find((e) => e.id === 'akano-2');
+const endorsements = allEndorsements.filter((e) => e !== heroQuote);
 const writing = (await published('writing')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime()).slice(0, 3);
 const rings = (await getCollection('circle')).sort((a, b) => a.data.ring - b.data.ring);
 
@@ -64,6 +66,12 @@ const nameParts = s.name.split(s.nameItalic);
         <p class="label where"><span class="dot">●</span> {s.location} · {s.availability}</p>
         <h1 id="name">{nameParts[0]}<em>{s.nameItalic}</em>{nameParts[1]}</h1>
         <p class="pos">{s.positioning}</p>
+        {heroQuote && (
+          <figure class="hero-quote">
+            <blockquote><p>{heroQuote.data.quote}</p></blockquote>
+            <figcaption><b>{heroQuote.data.name}</b>, {heroQuote.data.role.split(';')[0]}</figcaption>
+          </figure>
+        )}
         <div class="side">
           <Image class="portrait" src={portrait} alt="Morris Johnson, smiling, in a mauve suit and floral tie." widths={[420, 840]} sizes="(min-width: 64rem) 30vw, 80vw" loading="eager" fetchpriority="high" />
           <p class="pos2">{s.positioningSupport}</p>
@@ -83,7 +91,7 @@ const nameParts = s.name.split(s.nameItalic);
     <div class="wrap">
       <figure class="lead-photo">
         <Image src={p02} alt="A suited school leader stands in a decorated hallway as students pass." widths={[800, 1400, 2000]} sizes="(min-width: 80rem) 76rem, 100vw" />
-        <figcaption>Principal among students</figcaption>
+        <figcaption>Cheering the eighth graders through the hallway.</figcaption>
       </figure>
       <div class="section-head">
         <p class="label">Proof at a glance</p>
@@ -245,28 +253,28 @@ const nameParts = s.name.split(s.nameItalic);
       </div>
       <div class="life-group">
         <div class="life-grid life-grid--3">
-            <figure><Image src={p01} alt="Students dressed in jackets and ties pose together in a school hallway." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Students in jackets and ties</figcaption></figure>
-            <figure><Image src={p03} alt="An older and a younger student work together at a classroom table." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Learning side by side</figcaption></figure>
-            <figure><Image src={p04} alt="Students carry colorful handmade signs through a decorated school hallway." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Students lead the celebration</figcaption></figure>
+            <figure><Image src={p01} alt="Students dressed in jackets and ties pose together in a school hallway." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Students, dressed for the occasion.</figcaption></figure>
+            <figure><Image src={p03} alt="An older and a younger student work together at a classroom table." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Older students working alongside younger ones.</figcaption></figure>
+            <figure><Image src={p04} alt="Students carry colorful handmade signs through a decorated school hallway." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Students cheering on the graduating class.</figcaption></figure>
         </div>
       </div>
       <div class="life-group">
-        <h3>Show how a school works</h3>
-        <p class="life-intro">Classroom practice, the adults who support it, the work behind events, and community participation.</p>
+        <h3>The adults who make it work</h3>
+        <p class="life-intro">Every adult in the building is part of the system around a child.</p>
         <div class="life-grid">
-            <figure><Image src={p05} alt="An educator smiles with one hand raised toward a whiteboard." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>An educator at the board</figcaption></figure>
-            <figure><Image src={p06} alt="Three staff members in matching maroon uniforms pose together." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>The adults who make school work</figcaption></figure>
-            <figure><Image src={p07} alt="Several adults prepare a school hallway with a ladder and supplies nearby." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" style="object-position:50% 65%" /><figcaption>The work behind the scenes</figcaption></figure>
-            <figure><Image src={p08} alt="Adults and children gather around a long table covered with supplies." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>A gathering built around participation</figcaption></figure>
+            <figure><Image src={p05} alt="An educator smiles with one hand raised toward a whiteboard." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>A teacher at the board, mid-lesson.</figcaption></figure>
+            <figure><Image src={p06} alt="Three staff members in matching maroon uniforms pose together." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>The food service team.</figcaption></figure>
+            <figure><Image src={p07} alt="Several adults prepare a school hallway with a ladder and supplies nearby." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" style="object-position:50% 65%" /><figcaption>Staff decorating the halls together.</figcaption></figure>
+            <figure><Image src={p08} alt="Adults and children gather around a long table covered with supplies." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Students lining up at a school sale.</figcaption></figure>
         </div>
       </div>
       <div class="life-group">
-        <h3>Round out the story</h3>
+        <h3>Milestones and places</h3>
         <div class="life-grid">
-            <figure><Image src={p09} alt="Students line a railing and look into the space below on an excursion." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" style="object-position:50% 70%" /><figcaption>Learning beyond the classroom</figcaption></figure>
-            <figure><Image src={p10} alt="A line of students walks along a sidewalk carrying large bags." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Students taking responsibility</figcaption></figure>
-            <figure><Image src={p11} alt="Graduates in blue and gold gather inside a church." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>A graduation milestone</figcaption></figure>
-            <figure><Image src={p12} alt="A blue-and-gold eagle mural fills a school hallway wall." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>The school’s visual identity</figcaption></figure>
+            <figure><Image src={p09} alt="Students line a railing and look into the space below on an excursion." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" style="object-position:50% 70%" /><figcaption>On a trip to a historic site.</figcaption></figure>
+            <figure><Image src={p10} alt="A line of students walks along a sidewalk carrying large bags." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Students carrying bags together down the block.</figcaption></figure>
+            <figure><Image src={p11} alt="Graduates in blue and gold gather inside a church." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Graduation, in blue and gold.</figcaption></figure>
+            <figure><Image src={p12} alt="A blue-and-gold eagle mural fills a school hallway wall." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>The Eagle’s Nest mural.</figcaption></figure>
         </div>
       </div>
     </div>

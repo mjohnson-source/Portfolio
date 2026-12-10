@@ -222,8 +222,10 @@ button { font: inherit; color: inherit; }
 .photo-strip img { display: block; width: 100%; height: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 @media (min-width: 64rem) { .photo-strip { grid-template-columns: repeat(4, 1fr); } }
 @media (min-width: 64rem) {
-  .opening .pos { grid-column: 1 / span 7; align-self: start; }
-  .opening .side { grid-column: 9 / -1; align-self: start; padding-top: .4rem; }
+  .opening .grid { grid-template-rows: auto auto min-content 1fr; }
+  .opening .pos { grid-column: 1 / span 7; grid-row: 3; align-self: start; }
+  .opening .side { grid-column: 9 / -1; grid-row: 3 / span 2; align-self: start; padding-top: .4rem; }
+  .opening .hero-quote { grid-column: 1 / span 6; grid-row: 4; align-self: start; margin-top: clamp(1rem, 3vw, 2.5rem); }
 }
 .brief-toggle { display: inline-flex; align-items: center; gap: .75rem; background: none; border: 0; padding: .5rem 0; cursor: pointer; color: var(--ink-2); font-size: var(--t-sm); min-height: 2.75rem; }
 .brief-toggle .track { width: 2.5rem; height: 1.375rem; border: 1px solid currentColor; position: relative; flex: none; }
@@ -713,3 +715,11 @@ figure.pc { margin: 0; }
 @media (min-width: 40rem) { .life-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 64rem) { .life-grid { grid-template-columns: repeat(4, 1fr); } .life-grid--3 { grid-template-columns: repeat(3, 1fr); } }
 .life-group h3 + .life-grid { margin-top: 1.5rem; }
+
+/* ---- Opening: a word from a colleague beside the portrait ---------------- */
+.hero-quote { grid-column: 1 / -1; margin: 0; padding-left: 1.25rem; border-left: 1px solid var(--rule); max-width: 34ch; }
+.hero-quote blockquote { margin: 0; font-family: var(--serif); font-size: clamp(1.375rem, 1.1rem + 1vw, 1.875rem); line-height: 1.2; letter-spacing: -0.01em; color: var(--ink); }
+.hero-quote blockquote p { margin: 0; }
+.hero-quote blockquote p::before { content: "\201C"; } .hero-quote blockquote p::after { content: "\201D"; }
+.hero-quote figcaption { margin-top: 1rem; font-size: var(--t-sm); color: var(--ink-2); }
+.hero-quote figcaption b { color: var(--ink); font-weight: 600; }
