@@ -89,3 +89,7 @@ Routine choices made along the way, recorded so Morris can see them.
 - How I lead: data habit evidenced by the Zeta method, no figures (removes a third repetition of 15%).
 - Title and description broadened; long case-study descriptions trimmed for search.
 - Open for Morris: the 81% discrepancy, baselines for 15%, more references, context for short recent roles, board service, headshot, AI example.
+
+## 2026-12-10: 81% counts confirmed
+- Morris confirmed from his records that major disciplinary incidents at Immaculate Conception fell from about 35 to about 7 (81%). This supersedes his earlier recollection of 35 to 19.
+- Counts now appear beside the 81% on the home page, in the case study and in the Immaculate Conception entry. The résumé bullet and summary keep the 81% alone, as on his own résumé.

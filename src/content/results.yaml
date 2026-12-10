@@ -5,7 +5,7 @@
   figure: "81"
   unit: "%"
   headline: "Fewer major disciplinary incidents, year over year"
-  context: "Immaculate Conception School, about 400 students, while I was principal (2023–2025), through shared behavior expectations and restorative practices."
+  context: "Immaculate Conception School, about 400 students, while I was principal (2023–2025): from about 35 major incidents to about 7, through shared behavior expectations and restorative practices."
   span: one-year
   focus: true
   chart: { type: reduction, percent: 81, caption: "Major incidents, year over year" }

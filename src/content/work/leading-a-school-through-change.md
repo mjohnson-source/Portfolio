@@ -1,7 +1,7 @@
 ---
 title: Leading a school through *change*
 shortTitle: Leading a school through change
-result: "In two years as principal, major disciplinary incidents fell 81% in one year, reading and math proficiency rose 15%, and after-school participation grew from about 80 to about 120 students."
+result: "In two years as principal, major disciplinary incidents fell 81% in one year (about 35 to about 7), reading and math proficiency rose 15%, and after-school participation grew from about 80 to about 120 students."
 summary: "Immaculate Conception School: a two-year plan, 81% fewer major incidents, and a 15% rise in proficiency."
 where: Immaculate Conception School, Archdiocese of New York
 when: September 2023 – June 2025
@@ -45,7 +45,7 @@ steps:
         - { k: "Funding", b: "About $65,000 raised in 2024–25 for extracurriculars" }
   - kind: Result
     heading: What changed
-    body: "Major disciplinary incidents fell 81% in one year. Reading and math proficiency rose 15% over two years. After-school participation grew 50%, from about 80 to about 120 students."
+    body: "Major disciplinary incidents fell 81% in one year, from about 35 to about 7. Reading and math proficiency rose 15% over two years. After-school participation grew 50%, from about 80 to about 120 students."
     visual:
       type: figures
       items:

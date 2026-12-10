@@ -34,8 +34,8 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 ## Major disciplinary incidents (decided 2026-12-08)
 
 - The site states the result exactly as on the résumé: major disciplinary incidents fell 81% in one year, across a school of about 400 students, through shared expectations and restorative practices.
-- No incident counts are shown, and no chart uses counts.
-- Morris also recalled the counts as "about 35" falling to 19. That is a drop of about 46%, which does not match 81%. Morris chose to keep 81% and leave the counts out. The mismatch is unresolved and logged in GAPS.md.
+- Counts confirmed by Morris from his records on 2026-12-10: about 35 major incidents falling to about 7 (81%). Shown beside the 81% on the home page, the case study and the Immaculate Conception entry.
+- An earlier recollection of "about 35 to 19" (about 46%) was superseded on 2026-12-10, when Morris confirmed from his records that the counts were about 35 to about 7. Mismatch resolved.
 
 ## Proficiency (decided 2026-12-08)
 
