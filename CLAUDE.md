@@ -32,6 +32,7 @@ Morris Johnson's portfolio. Astro (static), content collections, plain CSS. Read
 | `evidence/zeta.json` | every Zeta figure, as text, exactly as supplied |
 | `principles.yaml`, `expertise.yaml`, `credentials.yaml`, `endorsements.yaml`, `circle.yaml`, `glossary.yaml` | the rest of the home page |
 | `writing/*.md` | Lead Learner Letter issues (`privacyChecked: true` required) |
+| `src/data/leadership-philosophy.md` | Morris's leadership philosophy essay, shown at /leadership-philosophy/ |
 
 Flags: `draft` (left out of the build), `featured`, `order`. Empty sections don't render.
 

@@ -97,3 +97,8 @@ Routine choices made along the way, recorded so Morris can see them.
 ## 2026-12-10: Proficiency rates confirmed
 - Morris confirmed reading and math proficiency at Immaculate Conception went from 47% to 62% over two years. That is a 15 percentage-point gain (about 32% relative), so the earlier "rose 15%" understated the rates and misnamed the unit.
 - Home page shows "+15 pts" with "from 47% to 62%"; case study, Experience and résumé now say "from 47% to 62%".
+
+## 2026-12-10: Leadership philosophy page
+- Morris supplied "Leadership Is Love in Action" (docx) and asked for it on the appropriate page. It is published in full at /leadership-philosophy/, linked from the How I lead section, the Jump search and the sitemap. Source text: src/data/leadership-philosophy.md.
+- The essay was written for a Care Navigation role at one organization. Five phrases were made general so the page does not name or address a prospective employer: "Care Navigation" → "any work that connects families to support"; "navigator(s)" → "staff member" / "staff"; "supervising Care Navigators" → "supervising staff who work directly with families"; "At Think of Us" → "In any organization I lead". Everything else is his wording, with curly apostrophes.
+- The essay mentions his time in foster care in several paragraphs. The brief's rule is "stated once"; this page is his own first-person essay and was added at his request. Pending his confirmation.
