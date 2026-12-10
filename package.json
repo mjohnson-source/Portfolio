@@ -14,6 +14,10 @@
     "node": ">=22"
   },
   "dependencies": {
+    "@astryxdesign/cli": "^0.7.22",
+    "@astryxdesign/core": "^0.7.22",
+    "@astryxdesign/theme-neutral": "^0.7.22",
+    "@stylexjs/stylex": "^0.19.2",
     "astro": "7.4.14"
   },
   "devDependencies": {
