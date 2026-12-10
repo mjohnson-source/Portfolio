@@ -50,7 +50,7 @@ steps:
       type: figures
       items:
         - { big: "81%", cap: "fewer major disciplinary incidents, year over year", key: true }
-        - { big: "47→62%", cap: "reading and math proficiency, over two years" }
+        - { big: "47 → 62%", cap: "reading and math proficiency, over two years" }
         - { big: "~80 → ~120", cap: "students in after-school programs" }
 reflection: "Most of what moved came from a few routines kept every week."
 transfers: "Organizations serving young people often face the same problem: too many priorities, and adults stretched across all of them. A short written plan, a handful of shared expectations, and coaching tied to evidence work the same way in a youth program, a residential setting or a family services agency."

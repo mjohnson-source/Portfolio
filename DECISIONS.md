@@ -105,3 +105,8 @@ Routine choices made along the way, recorded so Morris can see them.
 
 ## 2026-12-10: Zeta Exhibit 02, November 6 sample size
 - Morris supplied the Grade 6 count for the November 6 review: 101 students. Added to Exhibit 02 (zeta.json `e02.points.3.n`) and to the evidence check's supplied list, so it is verified three ways like every other figure. The "unavailable" list now says November 6 sample sizes are unknown except Grade 6 multiple choice. No chapter wording changed.
+
+## 2026-12-10: Text fit fixes across the site
+- Morris reported figures running outside their boxes and overlapping text on the "Leading a school through change" case study.
+- Fixed: case-study label lists (labels like "After school" ran into the text) now size the label column to the longest label; case-study figure cards scale to their card and break long figures at the arrow or plus sign ("47 → 62%" now has spaces); Zeta charts on phones under 34rem put each label above its bar so bars and axis ticks keep the full width; column-chart notes hyphenate on narrow screens; column charts have headroom for the top value label.
+- Checked every page at 320, 390, 768, 1024, 1280, 1440 and 1920 wide with a script that flags overlapping text, text outside its box and sideways page scrolling. All clear, except the evidence page's wide exhibit table, which scrolls sideways inside its own box on phones by design.

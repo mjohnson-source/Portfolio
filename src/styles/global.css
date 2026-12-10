@@ -529,14 +529,16 @@ figure.pc { margin: 0; }
 
 /* Case study diagrams (typographic visuals) */
 .dgm { width: 100%; display: grid; gap: 1rem; }
-.dgm-card { padding: clamp(1.25rem, 3vw, 2rem); background: var(--raised); border: 1px solid var(--rule); }
-.dgm-big { font-family: var(--serif); font-size: clamp(3rem, 2rem + 4vw, 5.5rem); line-height: .9; letter-spacing: -0.04em; }
+.dgm-card { padding: clamp(1.25rem, 3vw, 2rem); background: var(--raised); border: 1px solid var(--rule); container-type: inline-size; min-width: 0; }
+/* Sized to the card; long figures break at their arrow or plus sign instead of spilling out */
+.dgm-big { font-family: var(--serif); font-size: min(clamp(3rem, 2rem + 4vw, 5.5rem), 30cqi); line-height: .95; letter-spacing: -0.04em; overflow-wrap: normal; }
 .dgm-big.is-key { color: var(--accent); }
 .dgm-cap { font-size: var(--t-sm); color: var(--ink-2); margin-top: .5rem; max-width: 34ch; }
-.dgm-row { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); }
-.dgm-list { list-style: none; display: grid; gap: .6rem; }
-.dgm-list li { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); gap: .75rem; padding-block: .75rem; border-top: 1px solid var(--rule); }
-.dgm-list li .k { font-family: var(--mono); font-size: var(--t-xs); color: var(--ink-2); padding-top: .2rem; }
+.dgm-row { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); }
+/* Label column sizes to its longest label (subgrid), so labels never run into the text */
+.dgm-list { list-style: none; display: grid; grid-template-columns: minmax(2.25rem, max-content) minmax(0, 1fr); column-gap: 1rem; row-gap: .6rem; }
+.dgm-list li { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; padding-block: .75rem; border-top: 1px solid var(--rule); }
+.dgm-list li .k { font-family: var(--mono); font-size: var(--t-xs); color: var(--ink-2); padding-top: .2rem; max-width: 7rem; }
 .dgm-list li b { display: block; font-weight: 600; }
 .dgm-list li span.d { font-size: var(--t-sm); color: var(--ink-2); }
 
@@ -590,7 +592,7 @@ figure.pc { margin: 0; }
 .legend i.key { background: var(--accent); }
 
 /* Column chart by named checkpoint (not a time axis) */
-.cb { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); gap: .5rem; }
+.cb { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); gap: .5rem; padding-top: 1.75rem; }
 .cb-axis { display: flex; flex-direction: column; justify-content: space-between; font-family: var(--mono); font-size: 11px; color: var(--ink-2); height: 15rem; text-align: right; transform: translateY(-.5em); }
 .cb-plot { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: clamp(.5rem, 2vw, 1.5rem); height: 15rem; border-bottom: 1px solid var(--ink); background: repeating-linear-gradient(0deg, var(--rule) 0 1px, transparent 1px 25%); background-position: bottom; }
 .cb-col { position: relative; display: flex; align-items: flex-end; justify-content: center; }
@@ -791,3 +793,15 @@ figure.pc { margin: 0; }
 .fit-list li { padding-left: 1rem; position: relative; }
 .fit-list li::before { content: ""; position: absolute; left: 0; top: .72em; width: .4rem; height: 1px; background: var(--ink-2); }
 .xlate { font-size: var(--t-sm); font-style: italic; color: var(--ink); margin: -.25rem 0 .75rem; max-width: none; }
+
+/* Small phones: chart labels sit above their bars, so bars and axis ticks keep the full width */
+@media (max-width: 34rem) {
+  .hb-row, .hb-group .hb-row { grid-template-columns: minmax(0, 1fr) 4.5rem; row-gap: .35rem; }
+  .hb-row > .hb-label { grid-column: 1 / -1; }
+  .hb-scale { grid-template-columns: minmax(0, 1fr) 4.5rem; }
+  .hb-scale > span:first-child { display: none; }
+  .db-row { grid-template-columns: minmax(0, 1fr); row-gap: .35rem; }
+  .db-scale { grid-template-columns: minmax(0, 1fr); }
+  .db-scale > span:first-child { display: none; }
+  .cb-gap, .cb-x small { hyphens: auto; -webkit-hyphens: auto; }
+}
