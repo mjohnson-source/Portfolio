@@ -26,8 +26,8 @@
   title: The adults
   where: Teachers College, Sacred Heart School, Zeta South Bronx Middle School
   when: 2017–2026
-  body: "Training teacher candidates, coaching and evaluating teachers, and coaching English and History educators."
-  facts: [ { n: "20 + 26", what: "teacher candidates and preservice teachers" }, { n: "22", what: "teachers coached" }, { n: "11", what: "educators coached" } ]
+  body: "Teaching pre-service teachers, leading a graduate speaker series, coaching and evaluating teachers, and coaching English and History educators."
+  facts: [ { n: "20", what: "pre-service teachers taught" }, { n: "26", what: "graduate students in a speaker series" }, { n: "22", what: "teachers coached" }, { n: "11", what: "educators coached" } ]
 - id: r5
   ring: 5
   title: A whole school

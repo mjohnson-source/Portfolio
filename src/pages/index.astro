@@ -1,8 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
 import Email from '../components/Email.astro';
-import ProofChart from '../components/ProofChart.astro';
-import Circle from '../components/Circle.astro';
 import { Image } from 'astro:assets';
 import { existsSync } from 'node:fs';
 const hasVideo = existsSync('public/media/baltimore.mp4');
@@ -40,10 +38,9 @@ const allEndorsements = await published('endorsements');
 const heroQuote = allEndorsements.find((e) => e.id === 'akano-2');
 const endorsements = allEndorsements.filter((e) => e !== heroQuote);
 const writing = (await published('writing')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime()).slice(0, 3);
-const rings = (await getCollection('circle')).sort((a, b) => a.data.ring - b.data.ring);
+const rings = (await getCollection('circle')).sort((a, b) => a.data.ring - b.data.ring).filter((r) => !r.data.open);
 
 const longResults = results.filter((r) => r.data.span !== 'short-cycle');
-const shortResults = results.filter((r) => r.data.span === 'short-cycle').slice(0, 1); // at most one Zeta figure
 const usedCaps = CAPABILITIES.filter((c) => work.some((w) => w.data.capabilities.includes(c)));
 
 const span = (r: (typeof roles)[number]) => {
@@ -97,27 +94,15 @@ const nameParts = s.name.split(s.nameItalic);
         <p class="label">Proof at a glance</p>
         <h2 class="h2 mix" id="proof-h">Results, and <em>exactly</em> what they measured.</h2>
       </div>
-      <ol class="proof-list">
+      <ol class="stat-row">
         {longResults.map((r) => (
-          <li class={`proof${r.data.focus ? ' is-focus' : ''}`}>
+          <li class="stat">
             <div class="numeral">{r.data.figure}<span class="unit">{r.data.unit}</span></div>
-            <div><h3>{r.data.headline}</h3><p class="ctx">{r.data.context}</p></div>
-            <div class="chart"><ProofChart chart={r.data.chart} /></div>
+            <h3>{r.data.headline}</h3>
+            <p class="ctx">{r.data.context}</p>
           </li>
         ))}
       </ol>
-      {shortResults.map((r) => (
-        <div class="proof-divider">
-          <p class="label">A different kind of measure: a short-cycle result over weeks, not years</p>
-          <div class="proof" style="border-bottom:1px solid var(--rule)">
-            <div class="numeral" style="font-size:clamp(3.5rem,2rem + 6vw,7rem)">{r.data.figure}<span class="unit">{r.data.unit}</span></div>
-            <div><span class="tag-short">Short cycle · fall 2026</span><h3>{r.data.headline}</h3><p class="ctx">{r.data.context}</p>
-              {work.some((w) => w.id === 'the-architecture-of-improvement') && <p class="ctx"><a class="textlink" href="/work/the-architecture-of-improvement/">See the evidence, including what didn't move</a></p>}
-            </div>
-            <div class="chart"><ProofChart chart={r.data.chart} /></div>
-          </div>
-        </div>
-      ))}
       <div class="brief-only" style="margin-top:3rem">
         <p class="label">In one minute</p>
         <ul class="lead" style="list-style:none;display:grid;gap:.75rem;max-width:52ch">
@@ -130,33 +115,32 @@ const nameParts = s.name.split(s.nameItalic);
     </div>
   </section>
 
-  <!-- 3 · Narrative and the widening circle (sequence) -->
+  <!-- 3 · Narrative and career path -->
   <section class="section g-midnight" id="story" aria-labelledby="story-h" data-long style="padding-top:0">
     <div class="wrap">
       <div class="section-head" style="margin-bottom:clamp(2rem,4vw,3rem)">
         <p class="label">The through line</p>
-        <h2 class="h2 mix" id="story-h">A widening <em>circle</em> of care.</h2>
+        <h2 class="h2 mix" id="story-h">One thread: <em>care</em>, at every scale.</h2>
       </div>
-      <div class="seq seq--stage-right">
-        <div class="seq-stage"><div class="panel-host" style="width:100%"><Circle offset={1} /></div></div>
-        <ol class="seq-steps">
-          <li class="seq-step narrative-step">
-            <div class="narrative">{s.narrative.map((p) => <p>{p}</p>)}</div>
-            <Image class="photo photo--story" src={balloons} alt="Morris in a red patterned shirt, holding a bunch of navy and white balloons." widths={[480, 960]} sizes="(min-width: 64rem) 28rem, 90vw" />
-          </li>
+      <div class="story-grid">
+        <div class="narrative-col">
+          <div class="narrative">{s.narrative.map((p) => <p>{p}</p>)}</div>
+          <Image class="photo photo--story" src={balloons} alt="Morris in a red patterned shirt, holding a bunch of navy and white balloons." widths={[480, 960]} sizes="(min-width: 64rem) 24rem, 90vw" />
+        </div>
+        <ol class="path">
           {rings.map((r) => (
-            <li class="seq-step">
-              <p class="label">Ring {r.data.ring} · {r.data.when}</p>
-              <h3 class={r.data.open ? 'accent' : ''}>{r.data.title}</h3>
-              <p class="small" style="margin-bottom:.5rem;color:var(--ink)">{r.data.where}</p>
-              <p>{r.data.body}</p>
-              {r.data.facts.length > 0 && <ul class="ring-facts">{r.data.facts.map((f) => <li><b>{f.n}</b>{f.what}</li>)}</ul>}
-              {r.data.open && <p><a class="textlink" href="#contact">Start a conversation</a></p>}
+            <li>
+              <p class="label">{r.data.when}</p>
+              <div>
+                <h3>{r.data.title}</h3>
+                <p class="where">{r.data.where}</p>
+                <p>{r.data.body}</p>
+                {r.data.facts.length > 0 && <ul class="ring-facts">{r.data.facts.map((f) => <li><b>{f.n}</b>{f.what}</li>)}</ul>}
+              </div>
             </li>
           ))}
         </ol>
       </div>
-      <p class="small muted" style="margin-top:2rem;max-width:60ch">The rings show the range of scope I've held, not a ladder: several roles overlapped, and each ring's dates say when.</p>
     </div>
   </section>
 
@@ -294,7 +278,6 @@ const nameParts = s.name.split(s.nameItalic);
               <div><h3 class="mix" set:html={mix(p.data.title)} /><p class="lead muted" style="margin-top:1.25rem">{p.data.body}</p></div>
               <div class="ex">
                 <p class="label">{p.data.exampleLabel}</p>
-                {p.data.exampleFigure && <p class="fig-num">{p.data.exampleFigure}</p>}
                 <p>{p.data.example}</p>
               </div>
             </li>

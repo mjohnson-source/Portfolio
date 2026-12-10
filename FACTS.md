@@ -59,9 +59,9 @@ Draft opening line (to verify in Stage 4): "Recently relocated to Baltimore. Ope
 
 - Sacred Heart: coached and evaluated 22 K–8 teachers.
 - Zeta: supervised and coached 11 educators in grades 6–8 (English and History).
-- Teachers College: designed certification-aligned seminar curricula for 20 teacher candidates.
-- Teachers College: led 12 workshops for 26 preservice teachers.
-- The 20 and the 26 are two different classes, so they are separate people. Wording confirmed as above.
+- Teachers College: adjunct professor for 20 pre-service teachers through their student teaching (Morris, 2026-12-10).
+- Teachers College: led a speaker/lecture series that served 26 graduate students (Morris, 2026-12-10). This replaces the earlier "12 workshops" wording.
+- The 20 and the 26 are separate groups.
 
 ## Fundraising, boards and grants (confirmed 2026-12-08)
 

@@ -51,3 +51,9 @@ Routine choices made along the way, recorded so Morris can see them.
 - School life groups retitled: "The adults who make it work" (intro: "Every adult in the building is part of the system around a child.") and "Milestones and places".
 - Abigail Akano's "dependable and dedicated leader" quote moved from "In their words" to the opening, beside the portrait; the other quote stays in "In their words".
 - Revised the same day at Morris's request: captions are now short ethos lines in his voice rather than descriptions, drawn from his principles and the Lead Learner Letter ("Build the routine, not the rescue", "Build for becoming"). Set in serif italic.
+
+## 2026-12-10: Data and layout made more compact
+- At Morris's request: proof charts removed; the home page shows three headline figures (15%, 81%, 50%) in one row, with no charts. The Zeta short-cycle figure is no longer on the home page (it stays in the chapter); the evidence check now accepts that.
+- The concentric "widening circle" visual is removed from the story section and the share image; the career path is a compact dated list beside the narrative.
+- "How I lead" is two columns on wide screens, without the repeated figures. Section spacing tightened site-wide.
+- Teachers College corrected by Morris: Adjunct Professor for 20 pre-service teachers (student teaching), and led a speaker series serving 26 graduate students. Replaces "seminar curricula" and "12 workshops".

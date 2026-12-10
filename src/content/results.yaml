@@ -1,16 +1,16 @@
 # Proof at a glance. Lead with results that span a year or more.
 # At most one short-cycle (Zeta) result, and it is labelled as such.
 - id: discipline
-  order: 1
+  order: 2
   figure: "81"
   unit: "%"
-  headline: "Fewer major disciplinary incidents in one year"
-  context: "Immaculate Conception School, a school of about 400 students, through shared expectations and restorative practices. Year over year, during my two years as principal (2023–2025)."
+  headline: "Fewer major disciplinary incidents, year over year"
+  context: "Immaculate Conception School, about 400 students, while I was principal (2023–2025), through shared behavior expectations and restorative practices."
   span: one-year
   focus: true
   chart: { type: reduction, percent: 81, caption: "Major incidents, year over year" }
 - id: proficiency
-  order: 2
+  order: 1
   figure: "15"
   unit: "%"
   headline: "Rise in reading and math proficiency over two years"

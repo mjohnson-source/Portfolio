@@ -42,7 +42,7 @@
   --wrap: 75rem;                                       /* 1200px */
   --gutter: clamp(1.25rem, 4vw, 3rem);
   --gap: clamp(1rem, 2vw, 2rem);
-  --space-section: clamp(5rem, 10vw, 10rem);
+  --space-section: clamp(3.5rem, 7vw, 6.5rem);
   --header-h: 4rem;
   --hairline: 1px;
   --ease: cubic-bezier(.2, .7, .2, 1);
@@ -247,7 +247,7 @@ button { font: inherit; color: inherit; }
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 
 /* ---- Section headings ---------------------------------------------------- */
-.section-head { display: grid; gap: 1rem; margin-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+.section-head { display: grid; gap: 1rem; margin-bottom: clamp(2rem, 4vw, 3.25rem); }
 .section-head .h2 { max-width: 18ch; }
 .section-head p { color: var(--ink-2); max-width: 52ch; margin: 0; }
 
@@ -405,9 +405,9 @@ figure.pc { margin: 0; }
 
 /* ---- How I lead ---------------------------------------------------------- */
 .principles { list-style: none; counter-reset: p; display: grid; gap: 0; }
-.principle { display: grid; gap: 1rem 2rem; padding-block: clamp(2.5rem, 6vw, 5rem); border-top: 1px solid var(--rule); }
+.principle { display: grid; gap: 1rem 2rem; padding-block: clamp(1.75rem, 3.5vw, 2.75rem); border-top: 1px solid var(--rule); }
 @media (min-width: 56rem) { .principle { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: start; } }
-.principle h3 { font-size: clamp(1.875rem, 1.3rem + 2.4vw, 3.25rem); letter-spacing: -0.03em; line-height: 1.04; }
+.principle h3 { font-size: clamp(1.625rem, 1.2rem + 1.6vw, 2.5rem); letter-spacing: -0.03em; line-height: 1.04; }
 .principle .ex { border-left: 1px solid var(--rule); padding-left: 1.5rem; }
 .principle .ex p { color: var(--ink-2); font-size: var(--t-sm); }
 .principle .ex .label { margin-bottom: .5rem; }
@@ -724,3 +724,35 @@ figure.pc { margin: 0; }
 .hero-quote blockquote p::before { content: "\201C"; } .hero-quote blockquote p::after { content: "\201D"; }
 .hero-quote figcaption { margin-top: 1rem; font-size: var(--t-sm); color: var(--ink-2); }
 .hero-quote figcaption b { color: var(--ink); font-weight: 600; }
+
+/* Proof: compact row of headline figures (no charts) */
+.stat-row { list-style: none; display: grid; gap: 0; border-top: 1px solid var(--rule); }
+.stat { padding-block: clamp(1.5rem, 3vw, 2.25rem); border-bottom: 1px solid var(--rule); }
+.stat .numeral { font-size: clamp(3.75rem, 2.5rem + 4vw, 6rem); color: var(--ink); line-height: .9; }
+.stat:first-child .numeral { color: var(--accent); }
+.stat h3 { font-size: var(--t-h3); line-height: 1.2; font-weight: 550; margin-top: 1rem; max-width: 24ch; }
+.stat .ctx { color: var(--ink-2); font-size: var(--t-sm); margin: .6rem 0 0; max-width: 40ch; }
+@media (min-width: 56rem) {
+  .stat-row { grid-template-columns: repeat(3, minmax(0, 1fr)); border-bottom: 1px solid var(--rule); }
+  .stat { border-bottom: 0; padding-inline: 0 clamp(1.5rem, 3vw, 2.5rem); }
+  .stat + .stat { border-left: 1px solid var(--rule); padding-left: clamp(1.5rem, 3vw, 2.5rem); }
+}
+
+/* Story: narrative beside a compact career path */
+.story-grid { display: grid; gap: clamp(2rem, 5vw, 4rem); }
+.narrative-col .photo--story { margin-top: 2rem; max-width: 24rem; }
+.path { list-style: none; display: grid; border-top: 1px solid var(--rule); }
+.path > li { display: grid; gap: .25rem 1.5rem; padding-block: 1.25rem; border-bottom: 1px solid var(--rule); }
+.path h3 { font-size: var(--t-h3); line-height: 1.2; font-weight: 550; }
+.path .where { color: var(--ink); font-size: var(--t-sm); margin: .25rem 0 .5rem; }
+.path p { color: var(--ink-2); font-size: var(--t-sm); margin: 0; }
+.path .ring-facts { margin-top: .75rem; }
+@media (min-width: 40rem) { .path > li { grid-template-columns: 8rem minmax(0, 1fr); } }
+@media (min-width: 64rem) { .story-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; } }
+
+/* How I lead: two columns on wide screens */
+@media (min-width: 64rem) {
+  .principles { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(2rem, 4vw, 3.5rem); }
+  .principle { grid-template-columns: 1fr; }
+  .principle .ex { border-left: 0; padding-left: 0; }
+}
