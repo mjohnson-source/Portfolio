@@ -31,3 +31,10 @@ Routine choices made along the way, recorded so Morris can see them.
   - Locations shown only where the résumé gives them.
 - **2026-12-08** Morris signed off the Zeta chapter in conversation: "Figures checked, intro approved, chapter wording approved." Recorded in `src/content/evidence/signoff.json`; the chapter's `draft` flag is now false. The build fails if the chapter is published without a figures sign-off. Pre-launch re-check still to come (Round 3).
 - **2026-12-08** Morris approved all drafted wording in REVIEW-ROUND-2.md as written ("Approved"). Locations, the KIPP figure and the December letter stay as they are; ring 6 stays without a figure.
+
+## 2026-12-10 · Photographs
+- Morris chose the photos from his Drive folder "Professional Portfolio Images".
+- **Brief change, from Morris:** photos of Morris with students may be used; he confirmed photo-use permissions have been given. Still no student names (captions, cards, name tags) and no photos beside the Zeta chapter.
+- Hero portrait: the graduation photo in the suit, cropped to Morris alone, shown large (his request).
+- Story: balloons selfie. Experience: the "ICS Forever" gym photo as a full-width band (his pick), then a strip of four (classroom birthday, church celebration, ivy selfie, community event close-up).
+- No captions. Location data is stripped from every photo.

@@ -10,7 +10,7 @@ Morris Johnson's portfolio. Astro (static), content collections, plain CSS. Read
 
 ## Ground rules (from the brief, non-negotiable)
 - Never invent a fact, figure, date, title, quote or testimonial. If it isn't in FACTS.md or the résumé, ask.
-- Never publish the phone number, a home address, student or teacher names, or anything implying an employer endorses the site.
+- Never publish the phone number, a home address, student or teacher names, or anything implying an employer endorses the site. Photos of Morris with students are allowed (permissions given, see DECISIONS.md 2026-12-10); never show a student name.
 - Aged out of foster care: stated once, as the first line of the narrative (and on the résumé). Nowhere else.
 - Zeta: the school is "a South Bronx charter middle school" in the chapter; peers are "available peer schools"; sources by type and date only; never "I caused"; never the ZET Phase I figure; at most one Zeta figure on the home page.
 

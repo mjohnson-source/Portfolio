@@ -3,6 +3,14 @@ import Base from '../layouts/Base.astro';
 import Email from '../components/Email.astro';
 import ProofChart from '../components/ProofChart.astro';
 import Circle from '../components/Circle.astro';
+import { Image } from 'astro:assets';
+import portrait from '../assets/photos/portrait-suit.jpg';
+import balloons from '../assets/photos/balloons.jpg';
+import community from '../assets/photos/community.jpg';
+import birthday from '../assets/photos/birthday.jpg';
+import celebration from '../assets/photos/celebration.jpg';
+import trip from '../assets/photos/trip.jpg';
+import gathering from '../assets/photos/gathering.jpg';
 import { getCollection } from 'astro:content';
 import { CAPABILITIES } from '../content.config';
 import { published, site as getSite, mix, plain, range, ymNum, monthYear } from '../lib/content';
@@ -43,6 +51,7 @@ const nameParts = s.name.split(s.nameItalic);
         <h1 id="name">{nameParts[0]}<em>{s.nameItalic}</em>{nameParts[1]}</h1>
         <p class="pos">{s.positioning}</p>
         <div class="side">
+          <Image class="portrait" src={portrait} alt="Morris Johnson, smiling, in a mauve suit and floral tie." widths={[420, 840]} sizes="(min-width: 64rem) 30vw, 80vw" loading="eager" fetchpriority="high" />
           <p class="pos2">{s.positioningSupport}</p>
           <p class="now">{s.now}</p>
           <div class="actions">
@@ -107,6 +116,7 @@ const nameParts = s.name.split(s.nameItalic);
         <ol class="seq-steps">
           <li class="seq-step narrative-step">
             <div class="narrative">{s.narrative.map((p) => <p>{p}</p>)}</div>
+            <Image class="photo photo--story" src={balloons} alt="Morris in a red patterned shirt, holding a bunch of navy and white balloons." widths={[480, 960]} sizes="(min-width: 64rem) 28rem, 90vw" />
           </li>
           {rings.map((r) => (
             <li class="seq-step">
@@ -168,6 +178,9 @@ const nameParts = s.name.split(s.nameItalic);
         <h2 class="h2 mix" id="exp-h">Fifteen years in <em>three</em> cities.</h2>
         <p>Most recent first. Open a role for its scope and outcomes.</p>
       </div>
+      <figure class="photo-band">
+        <Image src={community} alt="A full school gym: Morris stands with the staff at the front while the audience raises their hands toward them." widths={[800, 1400, 2000]} sizes="(min-width: 80rem) 76rem, 100vw" />
+      </figure>
       <ol class="roles">
         {roles.map((r) => {
           const p = r.data.positions;
@@ -196,6 +209,12 @@ const nameParts = s.name.split(s.nameItalic);
           );
         })}
       </ol>
+      <ul class="photo-strip" aria-label="Photographs from school life">
+        <li><Image src={birthday} alt="Morris at his desk holding a handmade birthday card, surrounded by laughing students." widths={[500, 1000]} sizes="(min-width: 64rem) 25vw, 50vw" /></li>
+        <li><Image style="object-position:75% 15%" src={celebration} alt="Morris cheering with a crowd of students in a church after a celebration." widths={[500, 1000]} sizes="(min-width: 64rem) 25vw, 50vw" /></li>
+        <li><Image src={trip} alt="Morris and a student taking a selfie in front of an ivy wall on a trip." widths={[500, 1000]} sizes="(min-width: 64rem) 25vw, 50vw" /></li>
+        <li><Image src={gathering} alt="Morris smiling at a school community event." widths={[500, 1000]} sizes="(min-width: 64rem) 25vw, 50vw" /></li>
+      </ul>
     </div>
   </section>
 
