@@ -448,7 +448,7 @@ figure.pc { margin: 0; }
 .contact { min-height: 80svh; display: flex; align-items: center; }
 .contact.has-media { position: relative; overflow: hidden; isolation: isolate; }
 .contact-media { position: absolute; inset: 0; z-index: -1; background: var(--navy); }
-.contact-media video { width: 100%; height: 100%; object-fit: cover; opacity: .2; filter: grayscale(.5); }
+.contact-media video { width: 100%; height: 100%; object-fit: cover; opacity: .32; filter: grayscale(.3) brightness(.85); }
 .contact.has-media .lead, .contact.has-media .email-line, .contact.has-media .email-line a, .contact.has-media .label { color: var(--ink); }
 .contact .wrap { position: relative; }
 .video-toggle { position: absolute; right: clamp(1rem, 3vw, 2rem); bottom: clamp(1rem, 3vw, 2rem); background: none; border: 1px solid var(--rule); color: var(--ink-2); font-family: var(--mono, monospace); font-size: var(--t-xs, .75rem); padding: .5rem .75rem; min-height: 2.75rem; cursor: pointer; }

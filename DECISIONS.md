@@ -58,3 +58,7 @@ Routine choices made along the way, recorded so Morris can see them.
 - "How I lead" is two columns on wide screens, without the repeated figures. Section spacing tightened site-wide.
 - Teachers College corrected by Morris: Adjunct Professor for 20 pre-service teachers (student teaching), and led a speaker series serving 26 graduate students. Replaces "seminar curricula" and "12 workshops".
 - Same day: "The adults" entry (three places, 2017–2026, four figures) confused Morris. Split into one dated entry per role: Teachers College (2017–2019), Sacred Heart (2021–2023) and Zeta (2026), each with its own figures, in date order.
+
+## 2026-12-10: Contact background video
+- Generated on Morris's Artlist account (AI, 12 s, 1080p, no audio, 1,200 credits, approved by Morris): a slow aerial drift over Baltimore rowhouses toward the harbor at blue hour. No people, text or logos. It is an atmospheric backdrop, not a claim about any place Morris worked.
+- Made into a 20-second forward-and-back loop (1280px, ~1.7 MB, silent) with a still frame. It plays only while on screen, never under reduced motion or data saver, and is hidden in print. The watermarked stock preview is no longer used; `public/media/` is now committed.
