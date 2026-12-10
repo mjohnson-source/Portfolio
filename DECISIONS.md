@@ -57,3 +57,4 @@ Routine choices made along the way, recorded so Morris can see them.
 - The concentric "widening circle" visual is removed from the story section and the share image; the career path is a compact dated list beside the narrative.
 - "How I lead" is two columns on wide screens, without the repeated figures. Section spacing tightened site-wide.
 - Teachers College corrected by Morris: Adjunct Professor for 20 pre-service teachers (student teaching), and led a speaker series serving 26 graduate students. Replaces "seminar curricula" and "12 workshops".
+- Same day: "The adults" entry (three places, 2017–2026, four figures) confused Morris. Split into one dated entry per role: Teachers College (2017–2019), Sacred Heart (2021–2023) and Zeta (2026), each with its own figures, in date order.

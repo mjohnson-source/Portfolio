@@ -1,5 +1,4 @@
-# The widening circle: the range of scope held across the career, not a ladder.
-# Roles overlapped; dates show it.
+# Career path on the home page, one entry per role, in date order. Roles overlapped; dates show it.
 - id: r1
   ring: 1
   title: Opening doors for individual students
@@ -23,27 +22,41 @@
   facts: [ { n: "~30", what: "of about 150 students with coordinated services" } ]
 - id: r4
   ring: 4
-  title: The adults
-  where: Teachers College, Sacred Heart School, Zeta South Bronx Middle School
-  when: 2017–2026
-  body: "Teaching pre-service teachers, leading a graduate speaker series, coaching and evaluating teachers, and coaching English and History educators."
-  facts: [ { n: "20", what: "pre-service teachers taught" }, { n: "26", what: "graduate students in a speaker series" }, { n: "22", what: "teachers coached" }, { n: "11", what: "educators coached" } ]
-- id: r5
+  title: Teaching new teachers
+  where: Teachers College, Columbia University
+  when: 2017–2019
+  body: "Adjunct professor in student teaching, alongside my work at Mott Haven, and leader of a speaker series for graduate students."
+  facts: [ { n: "20", what: "pre-service teachers taught" }, { n: "26", what: "graduate students in the speaker series" } ]
+- id: r4b
   ring: 5
+  title: Coaching teachers
+  where: Sacred Heart School
+  when: 2021–2023
+  body: "Principal in residence and academic dean: a principal-in-training role, coaching and evaluating teachers alongside a sitting principal."
+  facts: [ { n: "22", what: "teachers coached and evaluated" } ]
+- id: r5
+  ring: 6
   title: A whole school
   where: Immaculate Conception School
   when: 2023–2025
   body: "Principal: teaching, operations, budget, buildings, admissions and families."
   facts: [ { n: "~400", what: "students" }, { n: "24 + 27", what: "educators and other staff" }, { n: "$2.5M", what: "budget" } ]
 - id: r6
-  ring: 6
+  ring: 7
   title: Across schools
   where: Brilla Charter Schools
   when: 2025–2026
   body: "Network principal, working with school leaders and content teams across campuses."
   facts: []
+- id: r6b
+  ring: 8
+  title: Coaching a humanities team
+  where: Zeta South Bronx Middle School
+  when: "2026"
+  body: "Assistant principal of humanities, coaching English and History educators in grades 6–8."
+  facts: [ { n: "11", what: "educators coached" } ]
 - id: r7
-  ring: 7
+  ring: 9
   title: What comes next
   where: Your organization
   when: Now
