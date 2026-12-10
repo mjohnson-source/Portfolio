@@ -137,6 +137,8 @@ button { font: inherit; color: inherit; }
 .btn:hover { background: var(--ink); color: var(--bg); }
 .btn--primary { background: var(--accent); border-color: var(--accent); color: var(--midnight); }
 .g-cream .btn--primary, .g-creme .btn--primary { color: var(--cream); }
+/* Dark grounds use Persimmon, which needs dark text (cream on Persimmon is 2.6:1). Later rule wins when grounds nest. */
+.g-midnight .btn--primary, .g-navy .btn--primary { color: var(--midnight); }
 .btn--primary:hover { background: var(--ink); border-color: var(--ink); color: var(--bg); }
 .btn .arrow { transition: transform .2s var(--ease); }
 .btn:hover .arrow { transform: translateX(3px); }
@@ -321,7 +323,7 @@ figure.pc { margin: 0; }
     min-height: calc(100vh - var(--header-h) - 4rem); order: 0;
   }
   .js .seq-steps { padding-block: 22vh 32vh; gap: 0; }
-  .js .seq-step { min-height: 62vh; display: flex; flex-direction: column; justify-content: center; opacity: .32; transition: opacity .5s var(--ease); }
+  .js .seq-step { min-height: 62vh; display: flex; flex-direction: column; justify-content: center; opacity: .86; transition: opacity .5s var(--ease); }
   .js .seq-step.is-active { opacity: 1; }
   .js .seq--inline .seq-step .inline-visual { display: none; }
   .js .seq-stage .panel { display: block; position: absolute; inset: 0; opacity: 0; transform: translateY(10px); transition: opacity .55s var(--ease), transform .55s var(--ease); pointer-events: none; }

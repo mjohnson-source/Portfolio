@@ -103,7 +103,7 @@ const jump = [
         </ul>
       </nav>
       <div class="header-tools">
-        <button class="kbd-btn" type="button" data-palette-open hidden aria-label="Jump to anything (Control or Command K)">Jump <span aria-hidden="true">⌘K</span></button>
+        <button class="kbd-btn" type="button" data-palette-open hidden aria-keyshortcuts="Control+K Meta+K">Jump<span class="sr-only"> to anything</span> <span aria-hidden="true">⌘K</span></button>
         <a class="btn resume-btn" href="/resume/" aria-current={Astro.url.pathname.startsWith('/resume') ? 'page' : undefined}>Résumé</a>
         <button class="menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="menu">Menu</button>
       </div>
