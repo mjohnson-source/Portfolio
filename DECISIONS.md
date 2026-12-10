@@ -77,3 +77,6 @@ Routine choices made along the way, recorded so Morris can see them.
 - Ran Hallmark's sloplint over the site source and the live page (report only). 90 FAIL, 20 REFLEX, 23 WARN before; 60 FAIL after.
 - Applied only fixes that keep the approved design: every translucent and print colour lifted into named tokens in :root; search popup width uses 100% not 100vw; tabular figures on numerals; a 1px press state on buttons; unit-grid gap on the 4px scale; curly apostrophes in three template strings.
 - Deliberately not changed (Hallmark's own house style, contradicting the approved system in CLAUDE.md): small mono labels above headings ("eyebrows"), one serif italic word in headlines, arrows on link labels, en dashes in date ranges. Several other FAILs were false positives: focus rings and overflow-x: clip are set globally in global.css, which the linter checks per file; #fff in print is paper; og.astro is a fixed-size capture.
+
+## 2026-12-10: Loom design not adopted
+- Morris reviewed the Loom preview (branch claude/loom-preview) and chose to keep the current navy, cream and persimmon design. The branch is kept for reference only; nothing from it was merged.
