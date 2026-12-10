@@ -5,7 +5,7 @@ result: "Across a decade I've trained the people who work with children: 20 pre-
 summary: "Seminars for future teachers, coaching for working ones, and a restorative practices rollout that stuck."
 where: Teachers College, Mott Haven Academy, Sacred Heart School, Brilla Charter Schools
 when: 2017 – 2026
-role: Instructor, Director of Programs, Principal in Residence, Network Principal
+role: Adjunct Professor, Director of Programs, Principal in Residence, Network Principal
 capabilities:
   - Curriculum and training design
   - Staff supervision, coaching, and onboarding
@@ -25,7 +25,7 @@ steps:
         - { big: "11", cap: "English and History educators coached at Zeta" }
   - kind: Decision
     heading: Train the trainer, then build the routine
-    body: "I completed a 40-hour restorative practices train-the-trainer series so I could lead the work myself rather than bring in a one-off workshop. Training only lasts when it becomes a routine, so the goal was a format staff would use every week."
+    body: "I completed a 40-hour restorative practices train-the-trainer series so I could lead the work myself, with the goal of a format staff would use every week."
     visual:
       type: quote
       text: "Training lasts when it becomes a routine."
@@ -42,7 +42,7 @@ steps:
         - { k: "Brilla", b: "Advising leaders on coaching cycles and culture" }
   - kind: Result
     heading: A practice that stuck
-    body: "At Mott Haven Academy, circles became the standard format for advisory groups, the small groups where one staff member meets the same students for regular check-ins. The training had become part of the week."
+    body: "At Mott Haven Academy, circles became the standard format for advisory groups, the small groups where one staff member meets the same students for regular check-ins."
     visual:
       type: quote
       text: "Circles became the standard format for advisory groups."

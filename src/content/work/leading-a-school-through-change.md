@@ -52,6 +52,6 @@ steps:
         - { big: "81%", cap: "fewer major disciplinary incidents, year over year", key: true }
         - { big: "15%", cap: "rise in reading and math proficiency over two years" }
         - { big: "~80 → ~120", cap: "students in after-school programs" }
-reflection: "Most of what moved came from a few routines kept every week, not from a single initiative."
-transfers: "Any organization serving young people faces the same problem: too many priorities, and adults stretched across all of them. A short written plan, a handful of shared expectations, and coaching tied to evidence work the same way in a youth program, a residential setting or a family services agency."
+reflection: "Most of what moved came from a few routines kept every week."
+transfers: "Organizations serving young people often face the same problem: too many priorities, and adults stretched across all of them. A short written plan, a handful of shared expectations, and coaching tied to evidence work the same way in a youth program, a residential setting or a family services agency."
 ---

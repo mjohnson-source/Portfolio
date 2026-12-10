@@ -47,5 +47,5 @@ steps:
         - { pct: 20, label: "Other schools" }
       note: "All students placed in a new school."
 reflection: "A closing is a change-management problem across two organizations, and the people affected judge it by how well they were looked after."
-transfers: "Program mergers, site closures and agency handoffs all carry the same risk: the people being served fall through the gap between organizations. The answer is the same too: one-to-one support for each family's decision, practical help for staff, and someone accountable on both sides of the handoff."
+transfers: "Program mergers, site closures and agency handoffs all carry the same risk: the people being served fall through the gap between organizations. Each needs one-to-one support for each family's decision, practical help for staff, and someone accountable on both sides of the handoff."
 ---

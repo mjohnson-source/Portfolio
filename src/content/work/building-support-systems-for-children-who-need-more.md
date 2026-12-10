@@ -44,12 +44,12 @@ steps:
         - { k: "Immaculate Conception", b: "Internal review before submission", d: "Every contribution complete and checked first" }
         - { k: "Caritas", b: "MTSS and a Child Study protocol", d: "Groundwork for small-group and one-on-one support" }
   - kind: Result
-    heading: Support that didn't depend on luck
+    heading: A visible next step at each school
     body: "Each school ended up with a routine that made the next step visible: who owed what, by when, and what the evidence said a child needed. At Caritas, the Child Study work laid the groundwork for small-group and one-on-one support under the response-to-intervention model."
     visual:
       type: quote
       text: "Every party completes their part, so it can be checked and adjusted before it is due."
       cap: "The rule behind each review routine"
-reflection: "Children in care meet more adults than most, and every handoff between them is a place to lose time. A routine everyone has to complete is the cheapest protection a child can have."
-transfers: "This is case management by another name. Child welfare agencies, youth programs and family services organizations run on the same coordination across families, agencies and providers, with the same deadlines and the same need for one clear review routine."
+reflection: "Children in care meet more adults than most, and every handoff between them is a place to lose time."
+transfers: "Child welfare agencies, youth programs and family services organizations call this case management: the same coordination across families, agencies and providers, with the same deadlines and the same need for one clear review routine."
 ---
