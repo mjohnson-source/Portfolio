@@ -27,6 +27,7 @@ const SUPPLIED = [
   ['e02.points.0.n', '02', 'n, Quiz 4', '106'],
   ['e02.points.1.n', '02', 'n, Quiz 5', '77'],
   ['e02.points.2.n', '02', 'n, Quiz 6', '101'],
+  ['e02.points.3.n', '02', 'n, Nov 6 review (supplied by Morris 2026-12-10)', '101'],
   ['e02.change', '02', 'Change, Quiz 4 to Nov 6', '+25.0'],
   ['e02.finalInterval', '02', 'Final interval', '+9.8'],
   ['e02.pendingWriting', '02', 'Grade 6 writing scores pending', '63'],

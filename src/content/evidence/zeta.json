@@ -91,7 +91,7 @@
           {
             "label": "Nov 6 review",
             "pct": "92.7",
-            "n": null
+            "n": "101"
           }
         ],
         "change": "+25.0",
@@ -495,7 +495,7 @@
     "proposal": "Calibrate six responses per class and aim for a 10-point increase in the designated work-scan category. Proposed as the next evidence check; not achieved.",
     "unavailable": [
       "The exact date of Quiz 4.",
-      "Sample sizes for the November 6 review.",
+      "Sample sizes for the November 6 review, except Grade 6 multiple choice (101 students).",
       "Whether tutoring ran as scheduled, who took part, and any later change in proficiency.",
       "Grade 8 writing scores for Quiz 5.",
       "Actual administration dates and the length of instructional exposure for every quiz."
