@@ -705,7 +705,8 @@ figure.pc { margin: 0; }
 /* ---- Photographs: lead image and School life ---------------------------- */
 .lead-photo { margin: 0 0 clamp(3rem, 6vw, 5rem); }
 .lead-photo img { display: block; width: 100%; height: auto; }
-.lead-photo figcaption, .life-grid figcaption { font-family: var(--mono); font-size: var(--t-xs); color: var(--ink-2); margin-top: .75rem; letter-spacing: .02em; }
+.lead-photo figcaption, .life-grid figcaption { font-family: var(--serif); font-style: italic; font-size: clamp(1.125rem, 1rem + .4vw, 1.375rem); line-height: 1.25; color: var(--ink); margin-top: .75rem; max-width: 34ch; }
+.lead-photo figcaption { font-size: clamp(1.375rem, 1.1rem + 1vw, 2rem); max-width: 30ch; }
 .life-group + .life-group { margin-top: clamp(3rem, 6vw, 5rem); }
 .life-group h3 { font-size: clamp(1.375rem, 1.1rem + 1vw, 2rem); letter-spacing: -0.02em; margin: 0 0 .5rem; }
 .life-intro { color: var(--ink-2); max-width: 52ch; margin: 0 0 1.5rem; }

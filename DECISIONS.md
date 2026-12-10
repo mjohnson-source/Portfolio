@@ -50,3 +50,4 @@ Routine choices made along the way, recorded so Morris can see them.
 - Morris asked for captions that fit the site's flow and tone instead of the shortlist titles. New captions describe only what is visible (e.g. the "Go 8th Graders" signs support "cheering on the graduating class"); no event names or dates.
 - School life groups retitled: "The adults who make it work" (intro: "Every adult in the building is part of the system around a child.") and "Milestones and places".
 - Abigail Akano's "dependable and dedicated leader" quote moved from "In their words" to the opening, beside the portrait; the other quote stays in "In their words".
+- Revised the same day at Morris's request: captions are now short ethos lines in his voice rather than descriptions, drawn from his principles and the Lead Learner Letter ("Build the routine, not the rescue", "Build for becoming"). Set in serif italic.
