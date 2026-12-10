@@ -780,3 +780,46 @@ figure.pc { margin: 0; }
   .principle { grid-template-columns: 1fr; }
   .principle .ex { border-left: 0; padding-left: 0; }
 }
+
+/* ==========================================================================
+   Loom preview (branch claude/loom-preview only; Hallmark's Loom theme).
+   Ecru paper, warm near-black ink, Libre Caslon Display heads over Hanken
+   Grotesk, one deep indigo. The opening, the contact section and the case
+   study title bands stay dark, in Loom's indigo colourway.
+   ========================================================================== */
+@font-face { font-family: "Libre Caslon Display"; src: url("/fonts/libre-caslon-display.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Libre Caslon Display"; src: url("/fonts/instrument-serif-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Hanken Grotesk"; src: url("/fonts/hanken-grotesk-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Hanken Grotesk"; src: url("/fonts/hanken-grotesk-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Hanken Grotesk"; src: url("/fonts/hanken-grotesk-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+:root {
+  --midnight: oklch(27% 0.085 266);
+  --navy: oklch(34% 0.10 266);
+  --royal: oklch(34% 0.115 267);
+  --cream: oklch(95.5% 0.014 85);
+  --creme: oklch(92% 0.022 84);
+  --mist: oklch(85% 0.03 266);
+  --dusk: oklch(44% 0.014 62);
+  --persimmon: oklch(95.5% 0.014 85);
+  --persimmon-deep: oklch(34% 0.115 267);
+  --loom-ink: oklch(21% 0.012 60);
+  --loom-rule: oklch(83% 0.022 84);
+  --serif: "Libre Caslon Display", "Libre Caslon Text", Georgia, serif;
+  --sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --mono: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --cream-16: color-mix(in oklab, var(--cream) 18%, transparent);
+  --cream-18: color-mix(in oklab, var(--cream) 22%, transparent);
+  --navy-16: var(--loom-rule);
+  --navy-18: oklch(80% 0.026 82);
+  --midnight-94: color-mix(in oklab, var(--midnight) 95%, transparent);
+}
+body { color: var(--loom-ink); }
+.g-cream, .g-creme { --ink: var(--loom-ink); }
+h1, h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.01em; font-synthesis: none; }
+h3, h4 { font-weight: 500; }
+.mix em, .mix i, .opening h1 em { font-family: var(--serif); font-style: normal; font-size: 1em; letter-spacing: -0.01em; }
+.g-cream .mix em, .g-creme .mix em, .g-cream h2 em, .g-creme h2 em { color: var(--persimmon-deep); }
+.label, .role-body h4 { letter-spacing: 0; }
+.btn--primary:hover { background: var(--ink); border-color: var(--ink); }
+.g-navy .mix em, .g-midnight .mix em, .g-navy h2 em, .g-midnight h2 em { color: inherit; }
+.work-link h3 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.01em; }

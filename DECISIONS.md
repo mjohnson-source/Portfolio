@@ -77,3 +77,7 @@ Routine choices made along the way, recorded so Morris can see them.
 - Ran Hallmark's sloplint over the site source and the live page (report only). 90 FAIL, 20 REFLEX, 23 WARN before; 60 FAIL after.
 - Applied only fixes that keep the approved design: every translucent and print colour lifted into named tokens in :root; search popup width uses 100% not 100vw; tabular figures on numerals; a 1px press state on buttons; unit-grid gap on the 4px scale; curly apostrophes in three template strings.
 - Deliberately not changed (Hallmark's own house style, contradicting the approved system in CLAUDE.md): small mono labels above headings ("eyebrows"), one serif italic word in headlines, arrows on link labels, en dashes in date ranges. Several other FAILs were false positives: focus rings and overflow-x: clip are set globally in global.css, which the linter checks per file; #fff in print is paper; og.astro is a fixed-size capture.
+
+## 2026-12-10: Loom design preview (branch claude/loom-preview, not live)
+- Hallmark's Loom theme applied as a restyle on its own branch: ecru paper, warm near-black ink, Libre Caslon Display headings over Hanken Grotesk, one deep indigo. Opening, contact, footer and case-study title bands stay dark in Loom's indigo. Italic text uses Instrument Serif italic (Caslon Display has no italic). Straight apostrophes in YAML content curled.
+- Layout, words, photos, figures and links unchanged. Accessibility 100 (Lighthouse); all Zeta figures match. Awaiting Morris's decision.

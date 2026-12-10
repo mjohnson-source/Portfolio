@@ -1,4 +1,4 @@
-- { id: iep, term: "IEP", plain: "an individualized education plan: the legal plan setting out a student's special education services" }
+- { id: iep, term: "IEP", plain: "an individualized education plan: the legal plan setting out a student’s special education services" }
 - { id: cse, term: "Committee on Special Education", plain: "the New York City body that approves special education plans and services" }
 - { id: map, term: "MAP Growth", plain: "a national reading and math test given several times a year to track progress" }
 - { id: title1, term: "Title I", plain: "federal funding for schools serving many low-income families" }
