@@ -10,7 +10,7 @@ For each figure: the value as supplied (EVIDENCE-ZETA and the 16 exhibits), the 
 ## Sign-off
 
 - [x] Morris has checked this table against his exhibits (before the chapter is built into the live site) (2026-12-08)
-- [ ] Morris has checked it again before launch
+- [x] Morris has checked it again before launch (2026-12-10)
 - [x] Introduction wording changes approved (school name removed; "Brilla Charter Schools") (2026-12-08)
 - [x] Draft wording on the chapter page approved (step text, "What transfers", measure definitions) (2026-12-08)
 
