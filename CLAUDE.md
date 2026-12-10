@@ -41,6 +41,9 @@ Flags: `draft` (left out of the build), `featured`, `order`. Empty sections don'
 ## Security headers
 `netlify.toml` sets a strict CSP. The one inline script in `Base.astro` (adds the `js` class) is allowed by its hash; if you change that script, update the hash (see README).
 
+## Astryx (installed, not used on the public site)
+Astryx was installed at Morris's request and reviewed on 2026-12-10 (see DECISIONS.md). The public site does not use it: it is Astro with plain CSS and no React, and its own design rules above win. Do not import Astryx components or stylesheets into the public site, and ignore the Astryx block below when editing it. The block applies only to a separate React tool, if one is built.
+
 <!-- ASTRYX:START -->
 Astryx v0.7.22 · 178 components
 CLI: run every command as `npx astryx <cmd>` (shown below as `astryx ...`).

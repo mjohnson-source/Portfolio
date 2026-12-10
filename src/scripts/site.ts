@@ -86,13 +86,15 @@ if (palette) {
   const items = [...list.querySelectorAll<HTMLLIElement>('li')];
   let active = 0;
   const visible = () => items.filter((li) => !li.hidden);
+  const status = palette.querySelector<HTMLElement>('[data-palette-status]');
   const paint = () => {
     const vis = visible();
-    active = Math.max(0, Math.min(active, vis.length - 1));
+    active = vis.length ? (active + vis.length) % vis.length : 0;
     items.forEach((li) => li.querySelector('a')!.setAttribute('aria-selected', 'false'));
     const cur = vis[active]?.querySelector('a');
     if (cur) { cur.setAttribute('aria-selected', 'true'); input.setAttribute('aria-activedescendant', cur.id); cur.scrollIntoView({ block: 'nearest' }); }
     none.hidden = vis.length > 0;
+    if (status) status.textContent = vis.length ? `${vis.length} ${vis.length === 1 ? 'result' : 'results'}` : 'No results';
   };
   const filter = () => {
     const q = input.value.trim().toLowerCase();
@@ -103,7 +105,9 @@ if (palette) {
   input.addEventListener('input', filter);
   input.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowDown') { active++; paint(); e.preventDefault(); }
-    else if (e.key === 'ArrowUp') { active = Math.max(0, active - 1); paint(); e.preventDefault(); }
+    else if (e.key === 'ArrowUp') { active--; paint(); e.preventDefault(); }
+    else if (e.key === 'Home' && e.ctrlKey) { active = 0; paint(); e.preventDefault(); }
+    else if (e.key === 'End' && e.ctrlKey) { active = -1; paint(); e.preventDefault(); }
     else if (e.key === 'Enter') { visible()[active]?.querySelector('a')?.click(); e.preventDefault(); }
   });
   list.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('a')) palette.close(); });

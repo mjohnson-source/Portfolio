@@ -62,3 +62,9 @@ Routine choices made along the way, recorded so Morris can see them.
 ## 2026-12-10: Contact background video
 - Generated on Morris's Artlist account (AI, 12 s, 1080p, no audio, 1,200 credits, approved by Morris): a slow aerial drift over Baltimore rowhouses toward the harbor at blue hour. No people, text or logos. It is an atmospheric backdrop, not a claim about any place Morris worked.
 - Made into a 20-second forward-and-back loop (1280px, ~1.7 MB, silent) with a still frame. It plays only while on screen, never under reduced motion or data saver, and is hidden in print. The watermarked stock preview is no longer used; `public/media/` is now committed.
+
+## 2026-12-10: Astryx design system
+- Installed @astryxdesign/core, @astryxdesign/theme-neutral, @astryxdesign/cli and @stylexjs/stylex, and ran `astryx init` (wrote AGENTS.md, GEMINI.md and a block in CLAUDE.md), at Morris's request.
+- Asked to apply it where it would meaningfully improve the site. Reviewed the two interactive candidates (the ⌘K jump search and the Work filter): both already use native, accessible patterns, and Astryx would add React and a 328 KB stylesheet to a site scoring 98–100 on speed. Not used on the public site.
+- Instead, fixed the small gaps natively in the jump search: arrow keys wrap, Ctrl+Home/End jump to the first and last result, and the number of results is announced to screen readers.
+- A note above the Astryx block in CLAUDE.md and AGENTS.md says the site's own design rules win.
