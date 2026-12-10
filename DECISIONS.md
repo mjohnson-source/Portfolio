@@ -38,3 +38,10 @@ Routine choices made along the way, recorded so Morris can see them.
 - Hero portrait: the graduation photo in the suit, cropped to Morris alone, shown large (his request).
 - Story: balloons selfie. Experience: the "ICS Forever" gym photo as a full-width band (his pick), then a strip of four (classroom birthday, church celebration, ivy selfie, community event close-up).
 - No captions. Location data is stripped from every photo.
+
+## 2026-12-10 · Photo shortlist (Morris's PDF)
+- Twelve photos from Morris's "Lead with students" shortlist, framed with its titles and alt text.
+- Lead image under the opening: 02 "Principal among students" (the PDF's alternate). His recommended lead, 01, shows students only, no adult, so its title "A principal with his students" would be untrue; 01 sits in the School life section captioned "Students in jackets and ties", with the PDF's alt text minus "a school leader".
+- A student's first name on a sign in 02 is blurred.
+- School life section (after Experience): "Lead with students" (01, 03, 04), "Show how a school works" (05–08, with the PDF's intro line), "Round out the story" (09–12). No event names or dates, per the PDF.
+- Contact background video is built in but only renders when public/media/baltimore.mp4 exists; that folder is git-ignored until the licensed, unwatermarked Artlist file replaces the preview copy.

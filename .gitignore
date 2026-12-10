@@ -3,3 +3,6 @@ dist/
 .astro/
 .env
 .DS_Store
+
+# Background video: add only the licensed, unwatermarked file
+public/media/

@@ -444,6 +444,14 @@ figure.pc { margin: 0; }
 
 /* ---- Contact (statement) ------------------------------------------------- */
 .contact { min-height: 80svh; display: flex; align-items: center; }
+.contact.has-media { position: relative; overflow: hidden; isolation: isolate; }
+.contact-media { position: absolute; inset: 0; z-index: -1; background: var(--navy); }
+.contact-media video { width: 100%; height: 100%; object-fit: cover; opacity: .2; filter: grayscale(.5); }
+.contact.has-media .lead, .contact.has-media .email-line, .contact.has-media .email-line a, .contact.has-media .label { color: var(--ink); }
+.contact .wrap { position: relative; }
+.video-toggle { position: absolute; right: clamp(1rem, 3vw, 2rem); bottom: clamp(1rem, 3vw, 2rem); background: none; border: 1px solid var(--rule); color: var(--ink-2); font-family: var(--mono, monospace); font-size: var(--t-xs, .75rem); padding: .5rem .75rem; min-height: 2.75rem; cursor: pointer; }
+.video-toggle:hover, .video-toggle:focus-visible { color: var(--ink); border-color: var(--ink); }
+@media print { .contact-media, .video-toggle { display: none; } }
 .contact h2 { font-size: clamp(2.75rem, 1.6rem + 5vw, 6.5rem); letter-spacing: -0.04em; line-height: .96; max-width: 14ch; }
 .contact .lead { color: var(--ink-2); max-width: 46ch; margin: 2rem 0 2.5rem; }
 .contact-actions { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
@@ -691,3 +699,17 @@ figure.pc { margin: 0; }
 .db-track { margin-inline: 3.25rem; }
 .db-scale .ticks { margin-inline: 3.25rem; }
 .r-contact .arrow { display: none; }
+
+/* ---- Photographs: lead image and School life ---------------------------- */
+.lead-photo { margin: 0 0 clamp(3rem, 6vw, 5rem); }
+.lead-photo img { display: block; width: 100%; height: auto; }
+.lead-photo figcaption, .life-grid figcaption { font-family: var(--mono); font-size: var(--t-xs); color: var(--ink-2); margin-top: .75rem; letter-spacing: .02em; }
+.life-group + .life-group { margin-top: clamp(3rem, 6vw, 5rem); }
+.life-group h3 { font-size: clamp(1.375rem, 1.1rem + 1vw, 2rem); letter-spacing: -0.02em; margin: 0 0 .5rem; }
+.life-intro { color: var(--ink-2); max-width: 52ch; margin: 0 0 1.5rem; }
+.life-grid { display: grid; grid-template-columns: 1fr; gap: clamp(1rem, 2vw, 1.5rem); }
+.life-grid figure { margin: 0; }
+.life-grid img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+@media (min-width: 40rem) { .life-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 64rem) { .life-grid { grid-template-columns: repeat(4, 1fr); } .life-grid--3 { grid-template-columns: repeat(3, 1fr); } }
+.life-group h3 + .life-grid { margin-top: 1.5rem; }

@@ -172,3 +172,20 @@ if (bar && !CSS.supports('animation-timeline: scroll()') && !reduced.matches) {
   addEventListener('scroll', upd, { passive: true }); upd();
 }
 
+
+/* ---- Contact background video: only with motion allowed and no data saver - */
+const bgv = document.querySelector<HTMLVideoElement>('[data-bg-video]');
+const vbtn = document.querySelector<HTMLButtonElement>('[data-video-toggle]');
+const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
+if (bgv && vbtn && !reduced.matches && !saveData) {
+  let userPaused = false;
+  bgv.src = bgv.dataset.src || '';
+  vbtn.hidden = false;
+  const label = () => { vbtn.textContent = bgv.paused ? 'Play background video' : 'Pause background video'; vbtn.setAttribute('aria-pressed', String(bgv.paused)); };
+  bgv.addEventListener('play', label); bgv.addEventListener('pause', label);
+  vbtn.addEventListener('click', () => { if (bgv.paused) { userPaused = false; bgv.play().catch(() => {}); } else { userPaused = true; bgv.pause(); } });
+  new IntersectionObserver(([en]) => {
+    if (en.isIntersecting && !userPaused) bgv.play().catch(() => {}); else if (!en.isIntersecting) bgv.pause();
+  }, { rootMargin: '200px 0px' }).observe(bgv);
+  reduced.addEventListener?.('change', (e) => { if (e.matches) { userPaused = true; bgv.pause(); } });
+}

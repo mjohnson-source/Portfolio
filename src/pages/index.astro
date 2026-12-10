@@ -4,6 +4,8 @@ import Email from '../components/Email.astro';
 import ProofChart from '../components/ProofChart.astro';
 import Circle from '../components/Circle.astro';
 import { Image } from 'astro:assets';
+import { existsSync } from 'node:fs';
+const hasVideo = existsSync('public/media/baltimore.mp4');
 import portrait from '../assets/photos/portrait-suit.jpg';
 import balloons from '../assets/photos/balloons.jpg';
 import community from '../assets/photos/community.jpg';
@@ -11,6 +13,18 @@ import birthday from '../assets/photos/birthday.jpg';
 import celebration from '../assets/photos/celebration.jpg';
 import trip from '../assets/photos/trip.jpg';
 import gathering from '../assets/photos/gathering.jpg';
+import p01 from '../assets/photos/01-students-in-jackets.jpg';
+import p02 from '../assets/photos/02-principal-among-students.jpg';
+import p03 from '../assets/photos/03-learning-side-by-side.jpg';
+import p04 from '../assets/photos/04-students-lead-celebration.jpg';
+import p05 from '../assets/photos/05-educator-at-board.jpg';
+import p06 from '../assets/photos/06-adults-who-make-school-work.jpg';
+import p07 from '../assets/photos/07-work-behind-scenes.jpg';
+import p08 from '../assets/photos/08-gathering-participation.jpg';
+import p09 from '../assets/photos/09-beyond-classroom.jpg';
+import p10 from '../assets/photos/10-taking-responsibility.jpg';
+import p11 from '../assets/photos/11-graduation-milestone.jpg';
+import p12 from '../assets/photos/12-visual-identity.jpg';
 import { getCollection } from 'astro:content';
 import { CAPABILITIES } from '../content.config';
 import { published, site as getSite, mix, plain, range, ymNum, monthYear } from '../lib/content';
@@ -67,6 +81,10 @@ const nameParts = s.name.split(s.nameItalic);
   <!-- 2 · Proof at a glance (draws itself) -->
   <section class="section g-midnight" id="proof" aria-labelledby="proof-h" style="padding-top:0">
     <div class="wrap">
+      <figure class="lead-photo">
+        <Image src={p02} alt="A suited school leader stands in a decorated hallway as students pass." widths={[800, 1400, 2000]} sizes="(min-width: 80rem) 76rem, 100vw" />
+        <figcaption>Principal among students</figcaption>
+      </figure>
       <div class="section-head">
         <p class="label">Proof at a glance</p>
         <h2 class="h2 mix" id="proof-h">Results, and <em>exactly</em> what they measured.</h2>
@@ -218,6 +236,42 @@ const nameParts = s.name.split(s.nameItalic);
     </div>
   </section>
 
+  <!-- 5b · School life (photographs, framed by Morris's shortlist) -->
+  <section class="section g-cream" id="school-life" aria-labelledby="life-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">School life</p>
+        <h2 class="h2 mix" id="life-h">Lead with <em>students</em>.</h2>
+      </div>
+      <div class="life-group">
+        <div class="life-grid life-grid--3">
+            <figure><Image src={p01} alt="Students dressed in jackets and ties pose together in a school hallway." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Students in jackets and ties</figcaption></figure>
+            <figure><Image src={p03} alt="An older and a younger student work together at a classroom table." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Learning side by side</figcaption></figure>
+            <figure><Image src={p04} alt="Students carry colorful handmade signs through a decorated school hallway." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Students lead the celebration</figcaption></figure>
+        </div>
+      </div>
+      <div class="life-group">
+        <h3>Show how a school works</h3>
+        <p class="life-intro">Classroom practice, the adults who support it, the work behind events, and community participation.</p>
+        <div class="life-grid">
+            <figure><Image src={p05} alt="An educator smiles with one hand raised toward a whiteboard." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>An educator at the board</figcaption></figure>
+            <figure><Image src={p06} alt="Three staff members in matching maroon uniforms pose together." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>The adults who make school work</figcaption></figure>
+            <figure><Image src={p07} alt="Several adults prepare a school hallway with a ladder and supplies nearby." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" style="object-position:50% 65%" /><figcaption>The work behind the scenes</figcaption></figure>
+            <figure><Image src={p08} alt="Adults and children gather around a long table covered with supplies." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>A gathering built around participation</figcaption></figure>
+        </div>
+      </div>
+      <div class="life-group">
+        <h3>Round out the story</h3>
+        <div class="life-grid">
+            <figure><Image src={p09} alt="Students line a railing and look into the space below on an excursion." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" style="object-position:50% 70%" /><figcaption>Learning beyond the classroom</figcaption></figure>
+            <figure><Image src={p10} alt="A line of students walks along a sidewalk carrying large bags." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Students taking responsibility</figcaption></figure>
+            <figure><Image src={p11} alt="Graduates in blue and gold gather inside a church." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>A graduation milestone</figcaption></figure>
+            <figure><Image src={p12} alt="A blue-and-gold eagle mural fills a school hallway wall." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>The school’s visual identity</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- 6 · How I lead (statement screens) -->
   {principles.length > 0 && (
     <section class="section g-creme" id="lead" aria-labelledby="lead-h" data-long>
@@ -299,7 +353,11 @@ const nameParts = s.name.split(s.nameItalic);
   )}
 
   <!-- 11 · Contact (statement) -->
-  <section class="contact section g-navy" id="contact" aria-labelledby="contact-h">
+  <section class={`contact section g-navy${hasVideo ? ' has-media' : ''}`} id="contact" aria-labelledby="contact-h">
+    {hasVideo && <div class="contact-media" aria-hidden="true">
+      <video muted loop playsinline preload="none" poster="/media/baltimore-poster.jpg" data-bg-video data-src="/media/baltimore.mp4"></video>
+    </div>}
+    {hasVideo && <button class="video-toggle" type="button" data-video-toggle aria-pressed="false" hidden>Pause background video</button>}
     <div class="wrap">
       <p class="label">Contact</p>
       <h2 class="mix" id="contact-h" set:html={mix(s.contactHeading)} />
