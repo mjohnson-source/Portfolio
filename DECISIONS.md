@@ -117,3 +117,5 @@ Routine choices made along the way, recorded so Morris can see them.
 - The old home sections moved to their own pages, unchanged in wording: /work/ (results and case studies), /about/ (story, career path, school life photos, In their words), /experience/ (roles and credentials), /leadership/ (How I lead, expertise, roles pursued), /contact/.
 - Each section page opens with a title band (PageHead) and ends with a "Next" link (PageNext). Header, menu, footer and the Jump search point at the new pages. The one-minute toggle and the home Writing teaser were dropped: the page split does that job.
 - Checked: 16 pages load with one h1 and no heading gaps, no broken links or anchors, no console errors, no overlapping text at seven widths, keyboard order and focus, reduced motion, JavaScript off. Lighthouse home: mobile 97/100/100/100, desktop 100 across.
+
+- Published 2026-12-28 at Morris's request ("Put it on the website"); main = 77a09d2.
