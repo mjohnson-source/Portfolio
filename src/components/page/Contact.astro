@@ -1,0 +1,30 @@
+---
+/** Contact statement with the Baltimore background video. Used at the foot of the home page and as /contact/. */
+import Email from '../Email.astro';
+import { existsSync } from 'node:fs';
+import { site as getSite, mix } from '../../lib/content';
+interface Props { level?: 'h1' | 'h2'; full?: boolean }
+const { level = 'h2', full = false } = Astro.props;
+const Heading = level;
+const s = await getSite();
+const hasVideo = existsSync('public/media/baltimore.mp4');
+---
+    <section class={`contact section g-navy${hasVideo ? ' has-media' : ''}${full ? ' contact--full' : ''}`} id="contact" aria-labelledby="contact-h">
+    {hasVideo && <div class="contact-media" aria-hidden="true">
+      <video muted loop playsinline preload="none" poster="/media/baltimore-poster.webp" data-bg-video data-src="/media/baltimore.mp4"></video>
+    </div>}
+    {hasVideo && <button class="video-toggle" type="button" data-video-toggle aria-pressed="false" hidden>Pause background video</button>}
+    <div class="wrap">
+      <p class="label">Contact</p>
+      <Heading class="mix" id="contact-h" set:html={mix(s.contactHeading)} />
+      <p class="lead">{s.contactLead}</p>
+      <div class="contact-actions">
+        <Email email={s.email} label="Email me" />
+        <button class="btn" type="button" data-copy-email={s.email.replace('@', '|')} aria-controls="copy-status" hidden>Copy address</button>
+        <a class="btn" href={s.linkedin} rel="me noopener">LinkedIn</a>
+        <a class="btn" href="/morris-johnson-resume.pdf">Résumé PDF</a>
+      </div>
+      <p class="email-line"><Email email={s.email} class="" /></p>
+      <p class="copy-status" id="copy-status" role="status"></p>
+    </div>
+  </section>

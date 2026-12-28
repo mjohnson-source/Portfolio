@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { published, site as getSite, plain, updatedLabel, SHOW_DRAFTS } from '../lib/content';
+import { published, site as getSite, plain, mix, updatedLabel, SHOW_DRAFTS } from '../lib/content';
 
 interface Props {
   title?: string;
@@ -19,28 +19,36 @@ const fullDesc = description ?? s.description;
 const desc = fullDesc.length > 160 ? fullDesc.slice(0, fullDesc.lastIndexOf(' ', 155)).replace(/[,;:]$/, '') + '…' : fullDesc;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const ogImage = new URL('/og.png', Astro.site).href;
-const isHome = Astro.url.pathname === '/';
-const home = isHome ? '' : '/';
 
 // The jump menu: every section, study, role and download.
 const work = await published('work');
 const roles = await published('roles');
+const NAV = [
+  { t: 'Work', big: 'Selected *work*', href: '/work/' },
+  { t: 'About', big: 'About', href: '/about/' },
+  { t: 'Experience', big: 'Experience', href: '/experience/' },
+  { t: 'How I lead', big: 'How I lead', href: '/leadership/' },
+  { t: 'Writing', big: 'Writing', href: '/writing/' },
+  { t: 'Contact', big: 'Contact', href: '/contact/' },
+];
+const here = (href: string) => Astro.url.pathname.startsWith(href);
 const jump = [
   { t: 'Home', k: 'Page', href: '/' },
-  { t: 'Proof at a glance', k: 'Section', href: `${home}#proof` },
-  { t: 'My story and career path', k: 'Section', href: `${home}#story` },
-  { t: 'Selected work', k: 'Section', href: `${home}#work` },
-  { t: 'Experience', k: 'Section', href: `${home}#experience` },
-  { t: 'How I lead', k: 'Section', href: `${home}#lead` },
+  { t: 'Results: proof at a glance', k: 'Section', href: '/work/#proof' },
+  { t: 'Selected work: case studies', k: 'Page', href: '/work/' },
+  { t: 'About: my story and career path', k: 'Page', href: '/about/' },
+  { t: 'School life photographs', k: 'Section', href: '/about/#school-life' },
+  { t: 'In their words', k: 'Section', href: '/about/#words' },
+  { t: 'Experience', k: 'Page', href: '/experience/' },
+  { t: 'Credentials', k: 'Section', href: '/experience/#credentials' },
+  { t: 'How I lead', k: 'Page', href: '/leadership/' },
+  { t: 'Expertise and roles I’m pursuing', k: 'Section', href: '/leadership/#expertise' },
   { t: 'Leadership philosophy: Leadership Is Love in Action', k: 'Page', href: '/leadership-philosophy/' },
-  { t: 'Expertise', k: 'Section', href: `${home}#expertise` },
-  { t: 'Credentials', k: 'Section', href: `${home}#credentials` },
-  { t: 'Writing: The Lead Learner Letter', k: 'Section', href: '/writing/' },
-  { t: 'In their words', k: 'Section', href: `${home}#words` },
-  { t: 'Get in touch', k: 'Section', href: `${home}#contact` },
+  { t: 'Writing: The Lead Learner Letter', k: 'Page', href: '/writing/' },
+  { t: 'Get in touch', k: 'Page', href: '/contact/' },
   ...work.map((w) => ({ t: plain(w.data.title), k: 'Case study', href: `/work/${w.id}/`, extra: w.data.where + ' ' + w.data.capabilities.join(' ') })),
   ...(work.some((w) => w.id === 'the-architecture-of-improvement') ? [{ t: 'Evidence and method', k: 'Reference', href: '/work/the-architecture-of-improvement/evidence/' }] : []),
-  ...roles.map((r) => ({ t: `${r.data.positions[0].title}, ${r.data.org}`, k: 'Role', href: `${home}#role-${r.id}`, extra: r.data.positions.map((p) => p.title).join(' ') })),
+  ...roles.map((r) => ({ t: `${r.data.positions[0].title}, ${r.data.org}`, k: 'Role', href: `/experience/#role-${r.id}`, extra: r.data.positions.map((p) => p.title).join(' ') })),
   { t: 'Résumé', k: 'Page', href: '/resume/' },
   { t: 'Download the résumé (PDF)', k: 'PDF', href: '/morris-johnson-resume.pdf' },
 ];
@@ -98,11 +106,7 @@ const jump = [
       <a class="site-name" href="/" aria-label={`${s.name}, home`}>Morris <i>Johnson</i></a>
       <nav class="nav" aria-label="Main">
         <ul>
-          <li><a href={`${home}#work`}>Work</a></li>
-          <li><a href={`${home}#experience`}>Experience</a></li>
-          <li><a href={`${home}#lead`}>How I lead</a></li>
-          <li><a href="/writing/" aria-current={Astro.url.pathname.startsWith('/writing') ? 'page' : undefined}>Writing</a></li>
-          <li><a href={`${home}#contact`}>Contact</a></li>
+          {NAV.map((n) => <li><a href={n.href} aria-current={here(n.href) ? 'page' : undefined}>{n.t}</a></li>)}
         </ul>
       </nav>
       <div class="header-tools">
@@ -118,11 +122,8 @@ const jump = [
     <button class="btn menu-close" type="button" data-menu-close>Close</button>
     <nav aria-label="Menu">
       <ul>
-        <li><a class="big" href={`${home}#work`}>Selected <em>work</em></a></li>
-        <li><a class="big" href={`${home}#experience`}>Experience</a></li>
-        <li><a class="big" href={`${home}#lead`}>How I lead</a></li>
-        <li><a class="big" href="/writing/">Writing</a></li>
-        <li><a class="big" href={`${home}#contact`}>Contact</a></li>
+        <li><a class="big" href="/">Home</a></li>
+        {NAV.map((n) => <li><a class="big" href={n.href} aria-current={here(n.href) ? 'page' : undefined} set:html={mix(n.big)} /></li>)}
         <li><a class="big" href="/resume/">Résumé</a></li>
       </ul>
     </nav>
@@ -140,7 +141,7 @@ const jump = [
     <div class="wrap">
       <p>© {new Date().getFullYear()} {s.name}. No trackers, no cookies.</p>
       <p class="muted">Last updated <time>{updatedLabel()}</time></p>
-      <p><a href={s.linkedin} rel="me noopener">LinkedIn</a> · <a href="/resume/">Résumé</a> · <a href="/writing/">Writing</a></p>
+      <p><a href={s.linkedin} rel="me noopener">LinkedIn</a> · <a href="/resume/">Résumé</a> · <a href="/contact/">Contact</a></p>
     </div>
   </footer>
 

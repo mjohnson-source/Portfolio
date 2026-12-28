@@ -36,6 +36,9 @@ Morris Johnson's portfolio. Astro (static), content collections, plain CSS. Read
 
 Flags: `draft` (left out of the build), `featured`, `order`. Empty sections don't render.
 
+## Pages
+`/` is a hero plus an Explore index (`src/pages/index.astro`); keep it short. Section pages: `/work/`, `/about/`, `/experience/`, `/leadership/`, `/contact/`, each with `PageHead` at the top and `PageNext` at the foot (`src/components/page/`). The order of the Next links lives in `PageNext.astro`; the header links in `NAV` in `Base.astro`.
+
 ## Zeta fidelity
 `scripts/evidence-check.mjs` compares every figure three ways (supplied, data file, rendered) and fails the build on a mismatch. Rendered figures carry `data-fig`. Keep it that way when editing `src/components/Exhibit.astro`.
 

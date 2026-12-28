@@ -1,4 +1,5 @@
 ---
+import PageNext from '../components/page/PageNext.astro';
 import Base from '../layouts/Base.astro';
 import { Content } from '../data/leadership-philosophy.md';
 ---
@@ -6,7 +7,7 @@ import { Content } from '../data/leadership-philosophy.md';
   <article>
     <header class="cs-title g-midnight" style="min-height:70svh">
       <div class="wrap reveal">
-        <p class="label"><a href="/#lead" style="text-decoration:none">How I lead</a> · Leadership philosophy</p>
+        <p class="label"><a href="/leadership/" style="text-decoration:none">How I lead</a> · Leadership philosophy</p>
         <h1 class="serif" style="font-weight:400;letter-spacing:-.035em">Leadership Is Love in Action</h1>
         <p class="result muted">A philosophy of service to young people and families.</p>
       </div>
@@ -15,4 +16,5 @@ import { Content } from '../data/leadership-philosophy.md';
       <div class="wrap"><div class="prose" style="max-width:42rem"><Content /></div></div>
     </div>
   </article>
+  <PageNext />
 </Base>

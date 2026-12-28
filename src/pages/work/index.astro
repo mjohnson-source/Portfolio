@@ -1,0 +1,121 @@
+---
+import PageNext from '../../components/page/PageNext.astro';
+import Base from '../../layouts/Base.astro';
+import Email from '../../components/Email.astro';
+import PageHead from '../../components/page/PageHead.astro';
+import Contact from '../../components/page/Contact.astro';
+import { Image } from 'astro:assets';
+import { existsSync } from 'node:fs';
+const hasVideo = existsSync('public/media/baltimore.mp4');
+import portrait from '../../assets/photos/portrait-suit.jpg';
+import balloons from '../../assets/photos/balloons.jpg';
+import community from '../../assets/photos/community.jpg';
+import birthday from '../../assets/photos/birthday.jpg';
+import celebration from '../../assets/photos/celebration.jpg';
+import trip from '../../assets/photos/trip.jpg';
+import gathering from '../../assets/photos/gathering.jpg';
+import p01 from '../../assets/photos/01-students-in-jackets.jpg';
+import p02 from '../../assets/photos/02-principal-among-students.jpg';
+import p03 from '../../assets/photos/03-learning-side-by-side.jpg';
+import p04 from '../../assets/photos/04-students-lead-celebration.jpg';
+import p05 from '../../assets/photos/05-educator-at-board.jpg';
+import p06 from '../../assets/photos/06-adults-who-make-school-work.jpg';
+import p07 from '../../assets/photos/07-work-behind-scenes.jpg';
+import p08 from '../../assets/photos/08-gathering-participation.jpg';
+import p09 from '../../assets/photos/09-beyond-classroom.jpg';
+import p10 from '../../assets/photos/10-taking-responsibility.jpg';
+import p11 from '../../assets/photos/11-graduation-milestone.jpg';
+import p12 from '../../assets/photos/12-visual-identity.jpg';
+import { getCollection } from 'astro:content';
+import { CAPABILITIES } from '../../content.config';
+import { published, site as getSite, mix, plain, range, ymNum, monthYear } from '../../lib/content';
+
+const s = await getSite();
+const results = await published('results');
+const work = await published('work');
+const roles = await published('roles');
+const principles = await published('principles');
+const expertise = await published('expertise');
+const credentials = await published('credentials');
+const allEndorsements = await published('endorsements');
+const heroQuote = allEndorsements.find((e) => e.id === 'akano-2');
+const endorsements = allEndorsements;
+const writing = (await published('writing')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime()).slice(0, 3);
+const rings = (await getCollection('circle')).sort((a, b) => a.data.ring - b.data.ring).filter((r) => !r.data.open);
+
+const longResults = results.filter((r) => r.data.span !== 'short-cycle');
+const usedCaps = CAPABILITIES.filter((c) => work.some((w) => w.data.capabilities.includes(c)));
+
+const span = (r: (typeof roles)[number]) => {
+  const p = r.data.positions;
+  return { start: Math.min(...p.map((x) => ymNum(x.start))), end: Math.max(...p.map((x) => ymNum(x.end, true))) };
+};
+const alongside = (r: (typeof roles)[number]) =>
+  roles.filter((o) => o.id !== r.id).filter((o) => {
+    const a = span(r), b = span(o);
+    return (r.data.concurrent || o.data.concurrent) && Math.min(a.end, b.end) - Math.max(a.start, b.start) > 0.75;
+  }).map((o) => o.data.org.split(',')[0]);
+const credGroups = ['Education', 'Training', 'License', 'Certification', 'Affiliation', 'Award'].map((k) => ({ k, items: credentials.filter((c) => c.data.kind === k) })).filter((g) => g.items.length);
+const nameParts = s.name.split(s.nameItalic);
+---
+<Base title="Selected work" description="Results and case studies from Morris Johnson: a school turnaround, a school for children in foster care, a school closing, and coaching teachers.">
+  <PageHead label="Selected work" title="Decisions, and what *came* of them." dek="Three results, then four case studies: the situation, what I decided and did, and what changed." />
+  <section class="section g-midnight" id="proof" aria-labelledby="proof-h" style="padding-top:0">
+    <div class="wrap">
+      <figure class="lead-photo">
+        <Image src={p02} alt="A suited school leader stands in a decorated hallway as students pass." widths={[800, 1400, 2000]} sizes="(min-width: 80rem) 76rem, 100vw" />
+        <figcaption>Culture is built in the hallway, not the handbook.</figcaption>
+      </figure>
+      <div class="section-head">
+        <p class="label">Proof at a glance</p>
+        <h2 class="h2 mix" id="proof-h">Results, and <em>exactly</em> what they measured.</h2>
+      </div>
+      <ol class="stat-row">
+        {longResults.map((r) => (
+          <li class="stat">
+            <div class="numeral">{r.data.figure}<span class="unit">{r.data.unit}</span></div>
+            <h3>{r.data.headline}</h3>
+            <p class="ctx">{r.data.context}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  {work.length > 0 && (
+    <section class="section g-cream" id="work" aria-labelledby="work-h">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="label">Selected work</p>
+          <h2 class="h2 mix" id="work-h">The case <em>studies</em>.</h2>
+          <p>Each study covers the situation, what I decided and did, and the result. Filter by the capability you’re hiring for.</p>
+        </div>
+        <div class="filters" data-filters hidden role="group" aria-label="Filter studies by capability">
+          <button class="chip" type="button" data-cap="" aria-pressed="true">All</button>
+          {usedCaps.map((c) => <button class="chip" type="button" data-cap={c} aria-pressed="false">{c}</button>)}
+        </div>
+        <p class="sr-only" aria-live="polite" id="filter-status"></p>
+        <ol class="work-list">
+          {work.map((w, i) => (
+            <li class={`work-item${w.data.featured ? ' is-featured' : ''}`} data-caps={w.data.capabilities.join('|')}>
+              <a class="work-link" href={`/work/${w.id}/`}>
+                <span class="no">{String(i + 1).padStart(2, '0')}{w.data.featured ? ' · Featured' : ''}</span>
+                <span>
+                  <h3 class="mix" set:html={mix(w.data.title)} />
+                  <p class="res">{w.data.summary}</p>
+                </span>
+                <span class="meta">
+                  <span>{w.data.where}</span><span>{w.data.when}</span>
+                  {w.data.draft && <span class="draft-flag">Draft · not published</span>}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ol>
+        <p class="filter-empty" data-filter-empty hidden>No study is tagged with that yet.</p>
+      </div>
+    </section>
+  )}
+
+  <PageNext />
+</Base>

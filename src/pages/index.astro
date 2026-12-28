@@ -1,373 +1,97 @@
 ---
 import Base from '../layouts/Base.astro';
-import Email from '../components/Email.astro';
+import Contact from '../components/page/Contact.astro';
 import { Image } from 'astro:assets';
-import { existsSync } from 'node:fs';
-const hasVideo = existsSync('public/media/baltimore.mp4');
 import portrait from '../assets/photos/portrait-suit.jpg';
 import balloons from '../assets/photos/balloons.jpg';
 import community from '../assets/photos/community.jpg';
-import birthday from '../assets/photos/birthday.jpg';
 import celebration from '../assets/photos/celebration.jpg';
-import trip from '../assets/photos/trip.jpg';
 import gathering from '../assets/photos/gathering.jpg';
-import p01 from '../assets/photos/01-students-in-jackets.jpg';
 import p02 from '../assets/photos/02-principal-among-students.jpg';
-import p03 from '../assets/photos/03-learning-side-by-side.jpg';
-import p04 from '../assets/photos/04-students-lead-celebration.jpg';
 import p05 from '../assets/photos/05-educator-at-board.jpg';
-import p06 from '../assets/photos/06-adults-who-make-school-work.jpg';
-import p07 from '../assets/photos/07-work-behind-scenes.jpg';
-import p08 from '../assets/photos/08-gathering-participation.jpg';
 import p09 from '../assets/photos/09-beyond-classroom.jpg';
-import p10 from '../assets/photos/10-taking-responsibility.jpg';
-import p11 from '../assets/photos/11-graduation-milestone.jpg';
-import p12 from '../assets/photos/12-visual-identity.jpg';
-import { getCollection } from 'astro:content';
-import { CAPABILITIES } from '../content.config';
-import { published, site as getSite, mix, plain, range, ymNum, monthYear } from '../lib/content';
+import { published, site as getSite, mix } from '../lib/content';
 
 const s = await getSite();
-const results = await published('results');
-const work = await published('work');
-const roles = await published('roles');
-const principles = await published('principles');
-const expertise = await published('expertise');
-const credentials = await published('credentials');
-const allEndorsements = await published('endorsements');
-const heroQuote = allEndorsements.find((e) => e.id === 'akano-2');
-const endorsements = allEndorsements.filter((e) => e !== heroQuote);
-const writing = (await published('writing')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime()).slice(0, 3);
-const rings = (await getCollection('circle')).sort((a, b) => a.data.ring - b.data.ring).filter((r) => !r.data.open);
-
-const longResults = results.filter((r) => r.data.span !== 'short-cycle');
-const usedCaps = CAPABILITIES.filter((c) => work.some((w) => w.data.capabilities.includes(c)));
-
-const span = (r: (typeof roles)[number]) => {
-  const p = r.data.positions;
-  return { start: Math.min(...p.map((x) => ymNum(x.start))), end: Math.max(...p.map((x) => ymNum(x.end, true))) };
-};
-const alongside = (r: (typeof roles)[number]) =>
-  roles.filter((o) => o.id !== r.id).filter((o) => {
-    const a = span(r), b = span(o);
-    return (r.data.concurrent || o.data.concurrent) && Math.min(a.end, b.end) - Math.max(a.start, b.start) > 0.75;
-  }).map((o) => o.data.org.split(',')[0]);
-const credGroups = ['Education', 'Training', 'License', 'Certification', 'Affiliation', 'Award'].map((k) => ({ k, items: credentials.filter((c) => c.data.kind === k) })).filter((g) => g.items.length);
+const results = (await published('results')).filter((r) => r.data.span !== 'short-cycle');
+const quote = (await published('endorsements')).find((e) => e.id === 'akano-2');
 const nameParts = s.name.split(s.nameItalic);
----
-<Base ground="g-cream" personSchema>
-  <!-- 1 · Opening (statement) -->
-  <section class="opening g-midnight" aria-labelledby="name">
-    <div class="wrap">
-      <div class="grid reveal">
-        <p class="label where"><span class="dot">●</span> {s.roleLabel} · {s.location} · {s.availability}</p>
-        <h1 id="name">{nameParts[0]}<em>{s.nameItalic}</em>{nameParts[1]}</h1>
-        <p class="pos">{s.positioning}</p>
-        <div class="hero-cta">
-          <p class="now">{s.now}</p>
-          <div class="actions">
-            <a class="btn btn--primary" href="#contact">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
-            <a class="btn" href="/resume/">Résumé</a>
-          </div>
-        </div>
-        {heroQuote && (
-          <figure class="hero-quote">
-            <blockquote><p>{heroQuote.data.quote}</p></blockquote>
-            <figcaption><b>{heroQuote.data.name}</b>, {heroQuote.data.role.split(';')[0]}</figcaption>
-          </figure>
-        )}
-        <div class="side">
-          <Image class="portrait" src={portrait} alt="Morris Johnson, smiling, in a mauve suit and floral tie." widths={[420, 840]} sizes="(min-width: 64rem) 30vw, 80vw" loading="eager" fetchpriority="high" />
-          <p class="pos2">{s.positioningSupport}</p>
-          <button class="brief-toggle" type="button" data-brief-toggle aria-pressed="false" hidden><span class="track" aria-hidden="true"></span>One-minute version</button>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- 2 · Proof at a glance (draws itself) -->
-  <section class="section g-midnight" id="proof" aria-labelledby="proof-h" style="padding-top:0">
-    <div class="wrap">
-      <figure class="lead-photo">
-        <Image src={p02} alt="A suited school leader stands in a decorated hallway as students pass." widths={[800, 1400, 2000]} sizes="(min-width: 80rem) 76rem, 100vw" />
-        <figcaption>Culture is built in the hallway, not the handbook.</figcaption>
-      </figure>
-      <div class="section-head">
-        <p class="label">Proof at a glance</p>
-        <h2 class="h2 mix" id="proof-h">Results, and <em>exactly</em> what they measured.</h2>
+// The explore index: every part of the site, one line each, with a picture.
+const explore = [
+  { title: 'Selected *work*', dek: 'Three results and four case studies, from a school turnaround to a school closing.', href: '/work/', img: p02, alt: 'Morris in a hallway as students celebrate.' },
+  { title: 'My *story*', dek: 'Where I come from, my career path, and life inside a school.', href: '/about/', img: balloons, alt: 'Morris holding navy and white balloons.' },
+  { title: '*Experience*', dek: 'Fifteen years in three cities, role by role, with credentials.', href: '/experience/', img: community, alt: 'Morris with staff at the front of a full school gym.' },
+  { title: 'How I *lead*', dek: 'Four habits with their proof, what I can do for you, and the roles I’m pursuing.', href: '/leadership/', img: p05, alt: 'A teacher at a whiteboard, mid-lesson.' },
+  { title: 'Leadership *philosophy*', dek: '“Leadership Is Love in Action,” in my own words.', href: '/leadership-philosophy/', img: gathering, alt: 'Morris smiling at a school community event.' },
+  { title: 'The Lead Learner *Letter*', dek: 'Monthly writing on leadership and school culture.', href: '/writing/', img: p09, alt: 'Students on a trip to a historic site.' },
+  { title: '*Résumé*', dek: 'Two pages, on the page or as a PDF.', href: '/resume/', img: celebration, alt: 'Morris cheering with students after a celebration.' },
+];
+---
+<Base>
+  <!-- 1 · Hero -->
+  <section class="hero g-midnight" aria-labelledby="name">
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
+        <p class="label where"><span class="dot">●</span> {s.roleLabel} · {s.location} · {s.availability}</p>
+        <h1 id="name" class="hero-name">{nameParts[0]}<em>{s.nameItalic}</em>{nameParts[1]}</h1>
+        <p class="hero-pos">{s.positioning}</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#explore">Explore my work <span class="arrow" aria-hidden="true">↓</span></a>
+          <a class="btn" href="/contact/">Get in touch</a>
+          <a class="btn" href="/resume/">Résumé</a>
+        </div>
       </div>
-      <ol class="stat-row">
-        {longResults.map((r) => (
-          <li class="stat">
-            <div class="numeral">{r.data.figure}<span class="unit">{r.data.unit}</span></div>
-            <h3>{r.data.headline}</h3>
-            <p class="ctx">{r.data.context}</p>
-          </li>
+      <figure class="hero-portrait">
+        <div class="frame"><Image src={portrait} alt="Morris Johnson, smiling, in a mauve suit and floral tie." widths={[420, 840]} sizes="(min-width: 64rem) 27rem, 80vw" loading="eager" fetchpriority="high" /></div>
+        <figcaption>{s.positioningSupport}</figcaption>
+      </figure>
+      <ol class="hero-proof" aria-label="Results as principal">
+        {results.map((r) => (
+          <li><a href="/work/#proof"><span class="fig">{r.data.figure}<span class="unit">{r.data.unit}</span></span><span class="what">{r.data.headline}</span></a></li>
         ))}
       </ol>
-      <div class="brief-only" style="margin-top:3rem">
-        <p class="label">In one minute</p>
-        <ul class="lead" style="list-style:none;display:grid;gap:.75rem;max-width:52ch">
-          <li>15 years serving children, youth and families in Baltimore, Washington, DC and New York City.</li>
-          <li>Principal of a school of about 400 students, 24 educators and 27 other staff, with a $2.5 million budget.</li>
-          <li>Five years at a school for children in foster care. I aged out of foster care myself.</li>
-          <li>Available now, across the Baltimore–Washington corridor, remote or hybrid.</li>
-        </ul>
-      </div>
     </div>
+    <a class="hero-cue" href="#explore">Explore <span aria-hidden="true">↓</span></a>
   </section>
 
-  <!-- 3 · Narrative and career path -->
-  <section class="section g-midnight" id="story" aria-labelledby="story-h" data-long style="padding-top:0">
+  <!-- 2 · Explore -->
+  <section class="explore g-cream" id="explore" aria-labelledby="explore-h">
     <div class="wrap">
-      <div class="section-head" style="margin-bottom:clamp(2rem,4vw,3rem)">
-        <p class="label">The through line</p>
-        <h2 class="h2 mix" id="story-h">From one classroom to a network of <em>schools</em>.</h2>
-      </div>
-      <div class="story-grid">
-        <div class="narrative-col">
-          <div class="narrative">{s.narrative.map((p) => <p>{p}</p>)}</div>
-          <Image class="photo photo--story" src={balloons} alt="Morris in a red patterned shirt, holding a bunch of navy and white balloons." widths={[480, 960]} sizes="(min-width: 64rem) 24rem, 90vw" />
+      <div class="explore-head">
+        <div>
+          <p class="label">Explore</p>
+          <h2 class="h2 mix" id="explore-h">Where would you like to <em>start</em>?</h2>
         </div>
-        <ol class="path">
-          {rings.map((r) => (
+        {quote && (
+          <figure class="explore-quote">
+            <blockquote><p>{quote.data.quote}</p></blockquote>
+            <figcaption><b>{quote.data.name}</b>, {quote.data.role.split(';')[0]}</figcaption>
+          </figure>
+        )}
+      </div>
+      <div class="explore-grid" data-explore>
+        <ol class="explore-list">
+          {explore.map((it, i) => (
             <li>
-              <p class="label">{r.data.when}</p>
-              <div>
-                <h3>{r.data.title}</h3>
-                <p class="where">{r.data.where}</p>
-                <p>{r.data.body}</p>
-                {r.data.facts.length > 0 && <ul class="ring-facts">{r.data.facts.map((f) => <li><b>{f.n}</b>{f.what}</li>)}</ul>}
-              </div>
-            </li>
-          ))}
-        </ol>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4 · Selected work (reference index, filterable) -->
-  {work.length > 0 && (
-    <section class="section g-cream" id="work" aria-labelledby="work-h">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="label">Selected work</p>
-          <h2 class="h2 mix" id="work-h">Decisions, and what <em>came</em> of them.</h2>
-          <p>Each study covers the situation, what I decided and did, and the result. Filter by the capability you’re hiring for.</p>
-        </div>
-        <div class="filters" data-filters hidden role="group" aria-label="Filter studies by capability">
-          <button class="chip" type="button" data-cap="" aria-pressed="true">All</button>
-          {usedCaps.map((c) => <button class="chip" type="button" data-cap={c} aria-pressed="false">{c}</button>)}
-        </div>
-        <p class="sr-only" aria-live="polite" id="filter-status"></p>
-        <ol class="work-list">
-          {work.map((w, i) => (
-            <li class={`work-item${w.data.featured ? ' is-featured' : ''}`} data-caps={w.data.capabilities.join('|')}>
-              <a class="work-link" href={`/work/${w.id}/`}>
-                <span class="no">{String(i + 1).padStart(2, '0')}{w.data.featured ? ' · Featured' : ''}</span>
-                <span>
-                  <h3 class="mix" set:html={mix(w.data.title)} />
-                  <p class="res">{w.data.summary}</p>
-                </span>
-                <span class="meta">
-                  <span>{w.data.where}</span><span>{w.data.when}</span>
-                  {w.data.draft && <span class="draft-flag">Draft · not published</span>}
-                </span>
+              <a class="ex-link" href={it.href} data-ex={String(i)}>
+                <span class="ex-no" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                <span class="ex-text"><span class="ex-title mix" set:html={mix(it.title)} /><span class="ex-dek">{it.dek}</span></span>
+                <Image class="ex-thumb" src={it.img} alt="" widths={[160]} sizes="5rem" />
+                <span class="ex-arrow" aria-hidden="true">→</span>
               </a>
             </li>
           ))}
         </ol>
-        <p class="filter-empty" data-filter-empty hidden>No study is tagged with that yet.</p>
-      </div>
-    </section>
-  )}
-
-  <!-- 5 · Experience (reference) -->
-  <section class="section g-cream" id="experience" aria-labelledby="exp-h" style="padding-top:0">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="label">Experience</p>
-        <h2 class="h2 mix" id="exp-h">Fifteen years in <em>three</em> cities.</h2>
-        <p>Most recent first. Open a role for its scope and outcomes.</p>
-      </div>
-      <figure class="photo-band">
-        <Image src={community} alt="A full school gym: Morris stands with the staff at the front while the audience raises their hands toward them." widths={[800, 1400, 2000]} sizes="(min-width: 80rem) 76rem, 100vw" />
-      </figure>
-      <ol class="roles">
-        {roles.map((r) => {
-          const p = r.data.positions;
-          const with_ = alongside(r);
-          return (
-            <li class="role" id={`role-${r.id}`}>
-              <details>
-                <summary>
-                  <span class="when">{range(p[p.length - 1].start, p[0].end, true)}{with_.length > 0 && <span class="conc">Alongside {with_.join(', ')}</span>}</span>
-                  <span>
-                    <h3>{p[0].title} <span class="org">· {r.data.org}</span></h3>
-                    <p class="desc">{r.data.descriptor}</p>
-                  </span>
-                  <span class="plus" aria-hidden="true">+</span>
-                </summary>
-                <div class="role-body">
-                  {p.length > 1 && <div><h4>Positions</h4><ul class="positions">{p.map((x) => <li>{x.title} · {range(x.start, x.end)}</li>)}</ul></div>}
-                  {r.data.orgNote && <p class="small muted" style="margin:0">{r.data.org.split(',')[0]} was {r.data.orgNote}.</p>}
-                  {r.data.scope.length > 0 && <div><h4>Scope</h4><ul class="scope">{r.data.scope.map((x) => <li>{x}</li>)}</ul></div>}
-                  {r.data.outcomes.length > 0 && <div><h4>Outcomes</h4><ul>{r.data.outcomes.map((x) => <li>{x}</li>)}</ul></div>}
-                  {r.data.more.length > 0 && <div><h4>More</h4><ul>{r.data.more.map((x) => <li>{x}</li>)}</ul></div>}
-                  {r.data.caseStudy && work.some((w) => w.id === r.data.caseStudy!.id) && <p style="margin:0"><a class="textlink" href={`/work/${r.data.caseStudy.id}/`}>Read the case study →</a></p>}
-                </div>
-              </details>
-            </li>
-          );
-        })}
-      </ol>
-      <ul class="photo-strip" aria-label="Photographs from school life">
-        <li><Image src={birthday} alt="Morris at his desk holding a handmade birthday card, surrounded by laughing students." widths={[500, 1000]} sizes="(min-width: 64rem) 25vw, 50vw" /></li>
-        <li><Image style="object-position:75% 15%" src={celebration} alt="Morris cheering with a crowd of students in a church after a celebration." widths={[500, 1000]} sizes="(min-width: 64rem) 25vw, 50vw" /></li>
-        <li><Image src={trip} alt="Morris and a student taking a selfie in front of an ivy wall on a trip." widths={[500, 1000]} sizes="(min-width: 64rem) 25vw, 50vw" /></li>
-        <li><Image src={gathering} alt="Morris smiling at a school community event." widths={[500, 1000]} sizes="(min-width: 64rem) 25vw, 50vw" /></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- 5b · School life (photographs, framed by Morris's shortlist) -->
-  <section class="section g-cream" id="school-life" aria-labelledby="life-h" style="padding-top:0">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="label">School life</p>
-        <h2 class="h2 mix" id="life-h">Lead with <em>students</em>.</h2>
-      </div>
-      <div class="life-group">
-        <div class="life-grid life-grid--3">
-            <figure><Image src={p01} alt="Students dressed in jackets and ties pose together in a school hallway." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>High expectations are a form of respect.</figcaption></figure>
-            <figure><Image src={p03} alt="An older and a younger student work together at a classroom table." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>The strongest systems let students lift each other.</figcaption></figure>
-            <figure><Image src={p04} alt="Students carry colorful handmade signs through a decorated school hallway." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>When students lead, the culture is real.</figcaption></figure>
-        </div>
-      </div>
-      <div class="life-group">
-        <h3>The adults who make it work</h3>
-        <p class="life-intro">Every adult in the building is part of the system around a child.</p>
-        <div class="life-grid">
-            <figure><Image src={p05} alt="An educator smiles with one hand raised toward a whiteboard." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Support the teacher, and you reach every child in the room.</figcaption></figure>
-            <figure><Image src={p06} alt="Three staff members in matching maroon uniforms pose together." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>No role is small when a child is counting on it.</figcaption></figure>
-            <figure><Image src={p07} alt="Several adults prepare a school hallway with a ladder and supplies nearby." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" style="object-position:50% 65%" /><figcaption>Build the routine, not the rescue.</figcaption></figure>
-            <figure><Image src={p08} alt="Adults and children gather around a long table covered with supplies." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>A school is a community before it is a building.</figcaption></figure>
-        </div>
-      </div>
-      <div class="life-group">
-        <h3>Milestones and places</h3>
-        <div class="life-grid">
-            <figure><Image src={p09} alt="Students line a railing and look into the space below on an excursion." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" style="object-position:50% 70%" /><figcaption>Learning should travel further than the classroom walls.</figcaption></figure>
-            <figure><Image src={p10} alt="A line of students walks along a sidewalk carrying large bags." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Responsibility is learned by carrying something real.</figcaption></figure>
-            <figure><Image src={p11} alt="Graduates in blue and gold gather inside a church." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Build for becoming.</figcaption></figure>
-            <figure><Image src={p12} alt="A blue-and-gold eagle mural fills a school hallway wall." widths={[480, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" /><figcaption>Identity is part of the infrastructure.</figcaption></figure>
+        <div class="explore-stage" aria-hidden="true">
+          {explore.map((it, i) => (
+            <Image class={`ex-img${i === 0 ? ' is-on' : ''}`} data-ex-img={String(i)} src={it.img} alt="" widths={[560, 1120]} sizes="(min-width: 64rem) 32vw, 1px" />
+          ))}
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 6 · How I lead (statement screens) -->
-  {principles.length > 0 && (
-    <section class="section g-creme" id="lead" aria-labelledby="lead-h" data-long>
-      <div class="wrap">
-        <div class="section-head">
-          <p class="label">How I lead</p>
-          <h2 class="h2 mix" id="lead-h">Four habits, each with its <em>proof</em>.</h2>
-          <p><a href="/leadership-philosophy/">Read my leadership philosophy, “Leadership Is Love in Action” →</a></p>
-        </div>
-        <ol class="principles">
-          {principles.map((p) => (
-            <li class="principle">
-              <div><h3 class="mix" set:html={mix(p.data.title)} /><p class="lead muted" style="margin-top:1.25rem">{p.data.body}</p></div>
-              <div class="ex">
-                <p class="label">{p.data.exampleLabel}</p>
-                <p>{p.data.example}</p>
-              </div>
-            </li>
-          ))}
-        </ol>
-      </div>
-    </section>
-  )}
-
-  <!-- 7 · Expertise (reference) -->
-  {expertise.length > 0 && (
-    <section class="section g-cream" id="expertise" aria-labelledby="xp-h" data-long>
-      <div class="wrap">
-        <div class="section-head"><p class="label">Expertise</p><h2 class="h2 mix" id="xp-h">What I can <em>do</em> for you.</h2></div>
-        <div class="fit">
-          <h3 class="fit-h">Roles I’m pursuing</h3>
-          <ul class="fit-list">{s.roleFamilies.map((f) => <li>{f}</li>)}</ul>
-        </div>
-        <div class="ref-grid">
-          {expertise.map((x) => <div><h3>{x.data.capability}</h3>{x.data.translation && <p class="xlate">{x.data.translation}</p>}<ul>{x.data.items.map((i) => <li>{i}</li>)}</ul></div>)}
-        </div>
-      </div>
-    </section>
-  )}
-
-  <!-- 8 · Credentials (reference) -->
-  {credGroups.length > 0 && (
-    <section class="section g-cream" id="credentials" aria-labelledby="cr-h" data-long style="padding-top:0">
-      <div class="wrap">
-        <div class="section-head"><p class="label">Credentials</p><h2 class="h2" id="cr-h">Education and training</h2></div>
-        {credGroups.map((g) => (
-          <div style="margin-bottom:2.5rem">
-            <h3 class="label">{g.k}</h3>
-            <ul class="cred-list">{g.items.map((c) => <li><span class="what">{c.data.what}</span><span class="where">{c.data.where}</span><span class="yr">{c.data.year}</span></li>)}</ul>
-          </div>
-        ))}
-      </div>
-    </section>
-  )}
-
-  <!-- 9 · Writing -->
-  {writing.length > 0 && (
-    <section class="section g-cream" id="writing" aria-labelledby="wr-h" data-long style="padding-top:0">
-      <div class="wrap">
-        <div class="section-head"><p class="label">Writing</p><h2 class="h2 mix" id="wr-h">The Lead Learner <em>Letter</em></h2><p>A monthly letter on leadership and school culture. Lead with clarity. Learn with humility. Build for becoming.</p></div>
-        <ol class="issues">
-          {writing.map((w) => (
-            <li class="issue"><a href={`/writing/${w.id}/`}><span class="label" style="margin:0">{monthYear(w.data.date)}</span><span><h3>{w.data.title}</h3><p>{w.data.dek}</p></span></a></li>
-          ))}
-        </ol>
-        <p style="margin-top:2rem"><a class="textlink" href="/writing/">All issues →</a></p>
-      </div>
-    </section>
-  )}
-
-  <!-- 10 · In their words -->
-  {endorsements.length > 0 && (
-    <section class="section g-cream" id="words" aria-labelledby="words-h" data-long style="padding-top:0">
-      <div class="wrap">
-        <div class="section-head"><p class="label" id="words-h">In their words</p></div>
-        <ul class="quotes">
-          {endorsements.map((e, i) => (
-            <li class="quote"><figure style="margin:0"><blockquote><p style="margin:0;max-width:none">{e.data.quote}</p></blockquote>{(i === endorsements.length - 1 || endorsements[i + 1].data.name !== e.data.name) && <figcaption><b>{e.data.name}</b>, {e.data.role}. {e.data.relationship}.</figcaption>}</figure></li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  )}
-
-  <!-- 11 · Contact (statement) -->
-  <section class={`contact section g-navy${hasVideo ? ' has-media' : ''}`} id="contact" aria-labelledby="contact-h">
-    {hasVideo && <div class="contact-media" aria-hidden="true">
-      <video muted loop playsinline preload="none" poster="/media/baltimore-poster.webp" data-bg-video data-src="/media/baltimore.mp4"></video>
-    </div>}
-    {hasVideo && <button class="video-toggle" type="button" data-video-toggle aria-pressed="false" hidden>Pause background video</button>}
-    <div class="wrap">
-      <p class="label">Contact</p>
-      <h2 class="mix" id="contact-h" set:html={mix(s.contactHeading)} />
-      <p class="lead">{s.contactLead}</p>
-      <div class="contact-actions">
-        <Email email={s.email} label="Email me" />
-        <button class="btn" type="button" data-copy-email={s.email.replace('@', '|')} aria-controls="copy-status" hidden>Copy address</button>
-        <a class="btn" href={s.linkedin} rel="me noopener">LinkedIn</a>
-        <a class="btn" href="/morris-johnson-resume.pdf">Résumé PDF</a>
-      </div>
-      <p class="email-line"><Email email={s.email} class="" /></p>
-      <p class="copy-status" id="copy-status" role="status"></p>
-    </div>
-  </section>
+  <!-- 3 · Contact -->
+  <Contact />
 </Base>

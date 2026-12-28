@@ -194,3 +194,15 @@ if (bgv && vbtn && !reduced.matches && !saveData) {
   }, { rootMargin: '200px 0px' }).observe(bgv);
   reduced.addEventListener?.('change', (e) => { if (e.matches) { userPaused = true; bgv.pause(); } });
 }
+
+/* ---- Home: the explore index swaps its preview picture on hover or focus -- */
+const explore = document.querySelector<HTMLElement>('[data-explore]');
+if (explore) {
+  const pics = [...explore.querySelectorAll<HTMLElement>('[data-ex-img]')];
+  const show = (i: string) => pics.forEach((p) => p.classList.toggle('is-on', p.dataset.exImg === i));
+  explore.querySelectorAll<HTMLElement>('[data-ex]').forEach((a) => {
+    const on = () => show(a.dataset.ex!);
+    a.addEventListener('pointerenter', on);
+    a.addEventListener('focus', on);
+  });
+}

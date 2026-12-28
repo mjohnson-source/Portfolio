@@ -1,0 +1,14 @@
+---
+/** The title band at the top of each section page: label, headline, one-line summary. */
+import { mix } from '../../lib/content';
+interface Props { label: string; title: string; dek?: string }
+const { label, title, dek } = Astro.props;
+---
+<header class="page-head g-midnight">
+  <div class="wrap reveal">
+    <p class="label"><a href="/">Home</a> <span aria-hidden="true">/</span> {label}</p>
+    <h1 class="page-h1" set:html={mix(title)} />
+    {dek && <p class="page-dek">{dek}</p>}
+    <slot />
+  </div>
+</header>

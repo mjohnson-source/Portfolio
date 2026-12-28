@@ -1,0 +1,63 @@
+---
+import Base from '../layouts/Base.astro';
+import Email from '../components/Email.astro';
+import PageHead from '../components/page/PageHead.astro';
+import Contact from '../components/page/Contact.astro';
+import { Image } from 'astro:assets';
+import { existsSync } from 'node:fs';
+const hasVideo = existsSync('public/media/baltimore.mp4');
+import portrait from '../assets/photos/portrait-suit.jpg';
+import balloons from '../assets/photos/balloons.jpg';
+import community from '../assets/photos/community.jpg';
+import birthday from '../assets/photos/birthday.jpg';
+import celebration from '../assets/photos/celebration.jpg';
+import trip from '../assets/photos/trip.jpg';
+import gathering from '../assets/photos/gathering.jpg';
+import p01 from '../assets/photos/01-students-in-jackets.jpg';
+import p02 from '../assets/photos/02-principal-among-students.jpg';
+import p03 from '../assets/photos/03-learning-side-by-side.jpg';
+import p04 from '../assets/photos/04-students-lead-celebration.jpg';
+import p05 from '../assets/photos/05-educator-at-board.jpg';
+import p06 from '../assets/photos/06-adults-who-make-school-work.jpg';
+import p07 from '../assets/photos/07-work-behind-scenes.jpg';
+import p08 from '../assets/photos/08-gathering-participation.jpg';
+import p09 from '../assets/photos/09-beyond-classroom.jpg';
+import p10 from '../assets/photos/10-taking-responsibility.jpg';
+import p11 from '../assets/photos/11-graduation-milestone.jpg';
+import p12 from '../assets/photos/12-visual-identity.jpg';
+import { getCollection } from 'astro:content';
+import { CAPABILITIES } from '../content.config';
+import { published, site as getSite, mix, plain, range, ymNum, monthYear } from '../lib/content';
+
+const s = await getSite();
+const results = await published('results');
+const work = await published('work');
+const roles = await published('roles');
+const principles = await published('principles');
+const expertise = await published('expertise');
+const credentials = await published('credentials');
+const allEndorsements = await published('endorsements');
+const heroQuote = allEndorsements.find((e) => e.id === 'akano-2');
+const endorsements = allEndorsements;
+const writing = (await published('writing')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime()).slice(0, 3);
+const rings = (await getCollection('circle')).sort((a, b) => a.data.ring - b.data.ring).filter((r) => !r.data.open);
+
+const longResults = results.filter((r) => r.data.span !== 'short-cycle');
+const usedCaps = CAPABILITIES.filter((c) => work.some((w) => w.data.capabilities.includes(c)));
+
+const span = (r: (typeof roles)[number]) => {
+  const p = r.data.positions;
+  return { start: Math.min(...p.map((x) => ymNum(x.start))), end: Math.max(...p.map((x) => ymNum(x.end, true))) };
+};
+const alongside = (r: (typeof roles)[number]) =>
+  roles.filter((o) => o.id !== r.id).filter((o) => {
+    const a = span(r), b = span(o);
+    return (r.data.concurrent || o.data.concurrent) && Math.min(a.end, b.end) - Math.max(a.start, b.start) > 0.75;
+  }).map((o) => o.data.org.split(',')[0]);
+const credGroups = ['Education', 'Training', 'License', 'Certification', 'Affiliation', 'Award'].map((k) => ({ k, items: credentials.filter((c) => c.data.kind === k) })).filter((g) => g.items.length);
+const nameParts = s.name.split(s.nameItalic);
+---
+<Base title="Contact" description="Get in touch with Morris Johnson: email, LinkedIn and résumé. Based in Baltimore–Washington and available now.">
+
+  <Contact level="h1" full />
+</Base>

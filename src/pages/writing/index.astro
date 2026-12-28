@@ -1,4 +1,5 @@
 ---
+import PageNext from '../../components/page/PageNext.astro';
 import Base from '../../layouts/Base.astro';
 import { published, monthYear } from '../../lib/content';
 const issues = (await published('writing')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
@@ -14,4 +15,5 @@ const issues = (await published('writing')).sort((a, b) => b.data.date.getTime()
       </ol>
     </div>
   </section>
+  <PageNext />
 </Base>

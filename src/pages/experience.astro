@@ -1,0 +1,121 @@
+---
+import PageNext from '../components/page/PageNext.astro';
+import Base from '../layouts/Base.astro';
+import Email from '../components/Email.astro';
+import PageHead from '../components/page/PageHead.astro';
+import Contact from '../components/page/Contact.astro';
+import { Image } from 'astro:assets';
+import { existsSync } from 'node:fs';
+const hasVideo = existsSync('public/media/baltimore.mp4');
+import portrait from '../assets/photos/portrait-suit.jpg';
+import balloons from '../assets/photos/balloons.jpg';
+import community from '../assets/photos/community.jpg';
+import birthday from '../assets/photos/birthday.jpg';
+import celebration from '../assets/photos/celebration.jpg';
+import trip from '../assets/photos/trip.jpg';
+import gathering from '../assets/photos/gathering.jpg';
+import p01 from '../assets/photos/01-students-in-jackets.jpg';
+import p02 from '../assets/photos/02-principal-among-students.jpg';
+import p03 from '../assets/photos/03-learning-side-by-side.jpg';
+import p04 from '../assets/photos/04-students-lead-celebration.jpg';
+import p05 from '../assets/photos/05-educator-at-board.jpg';
+import p06 from '../assets/photos/06-adults-who-make-school-work.jpg';
+import p07 from '../assets/photos/07-work-behind-scenes.jpg';
+import p08 from '../assets/photos/08-gathering-participation.jpg';
+import p09 from '../assets/photos/09-beyond-classroom.jpg';
+import p10 from '../assets/photos/10-taking-responsibility.jpg';
+import p11 from '../assets/photos/11-graduation-milestone.jpg';
+import p12 from '../assets/photos/12-visual-identity.jpg';
+import { getCollection } from 'astro:content';
+import { CAPABILITIES } from '../content.config';
+import { published, site as getSite, mix, plain, range, ymNum, monthYear } from '../lib/content';
+
+const s = await getSite();
+const results = await published('results');
+const work = await published('work');
+const roles = await published('roles');
+const principles = await published('principles');
+const expertise = await published('expertise');
+const credentials = await published('credentials');
+const allEndorsements = await published('endorsements');
+const heroQuote = allEndorsements.find((e) => e.id === 'akano-2');
+const endorsements = allEndorsements;
+const writing = (await published('writing')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime()).slice(0, 3);
+const rings = (await getCollection('circle')).sort((a, b) => a.data.ring - b.data.ring).filter((r) => !r.data.open);
+
+const longResults = results.filter((r) => r.data.span !== 'short-cycle');
+const usedCaps = CAPABILITIES.filter((c) => work.some((w) => w.data.capabilities.includes(c)));
+
+const span = (r: (typeof roles)[number]) => {
+  const p = r.data.positions;
+  return { start: Math.min(...p.map((x) => ymNum(x.start))), end: Math.max(...p.map((x) => ymNum(x.end, true))) };
+};
+const alongside = (r: (typeof roles)[number]) =>
+  roles.filter((o) => o.id !== r.id).filter((o) => {
+    const a = span(r), b = span(o);
+    return (r.data.concurrent || o.data.concurrent) && Math.min(a.end, b.end) - Math.max(a.start, b.start) > 0.75;
+  }).map((o) => o.data.org.split(',')[0]);
+const credGroups = ['Education', 'Training', 'License', 'Certification', 'Affiliation', 'Award'].map((k) => ({ k, items: credentials.filter((c) => c.data.kind === k) })).filter((g) => g.items.length);
+const nameParts = s.name.split(s.nameItalic);
+---
+<Base title="Experience" description="Morris Johnson’s roles across Baltimore, Washington, DC and New York City: principal, network principal, coach and adjunct professor, with credentials.">
+  <PageHead label="Experience" title="Fifteen years in *three* cities." dek="Most recent first. Open a role for its scope and outcomes." />
+  <section class="section g-cream" id="experience" aria-labelledby="exp-h">
+    <div class="wrap">
+      <h2 class="sr-only" id="exp-h">Roles, most recent first</h2>
+      <figure class="photo-band">
+        <Image src={community} alt="A full school gym: Morris stands with the staff at the front while the audience raises their hands toward them." widths={[800, 1400, 2000]} sizes="(min-width: 80rem) 76rem, 100vw" />
+      </figure>
+      <ol class="roles">
+        {roles.map((r) => {
+          const p = r.data.positions;
+          const with_ = alongside(r);
+          return (
+            <li class="role" id={`role-${r.id}`}>
+              <details>
+                <summary>
+                  <span class="when">{range(p[p.length - 1].start, p[0].end, true)}{with_.length > 0 && <span class="conc">Alongside {with_.join(', ')}</span>}</span>
+                  <span>
+                    <h3>{p[0].title} <span class="org">· {r.data.org}</span></h3>
+                    <p class="desc">{r.data.descriptor}</p>
+                  </span>
+                  <span class="plus" aria-hidden="true">+</span>
+                </summary>
+                <div class="role-body">
+                  {p.length > 1 && <div><h4>Positions</h4><ul class="positions">{p.map((x) => <li>{x.title} · {range(x.start, x.end)}</li>)}</ul></div>}
+                  {r.data.orgNote && <p class="small muted" style="margin:0">{r.data.org.split(',')[0]} was {r.data.orgNote}.</p>}
+                  {r.data.scope.length > 0 && <div><h4>Scope</h4><ul class="scope">{r.data.scope.map((x) => <li>{x}</li>)}</ul></div>}
+                  {r.data.outcomes.length > 0 && <div><h4>Outcomes</h4><ul>{r.data.outcomes.map((x) => <li>{x}</li>)}</ul></div>}
+                  {r.data.more.length > 0 && <div><h4>More</h4><ul>{r.data.more.map((x) => <li>{x}</li>)}</ul></div>}
+                  {r.data.caseStudy && work.some((w) => w.id === r.data.caseStudy!.id) && <p style="margin:0"><a class="textlink" href={`/work/${r.data.caseStudy.id}/`}>Read the case study →</a></p>}
+                </div>
+              </details>
+            </li>
+          );
+        })}
+      </ol>
+      <ul class="photo-strip" aria-label="Photographs from school life">
+        <li><Image src={birthday} alt="Morris at his desk holding a handmade birthday card, surrounded by laughing students." widths={[500, 1000]} sizes="(min-width: 64rem) 25vw, 50vw" /></li>
+        <li><Image style="object-position:75% 15%" src={celebration} alt="Morris cheering with a crowd of students in a church after a celebration." widths={[500, 1000]} sizes="(min-width: 64rem) 25vw, 50vw" /></li>
+        <li><Image src={trip} alt="Morris and a student taking a selfie in front of an ivy wall on a trip." widths={[500, 1000]} sizes="(min-width: 64rem) 25vw, 50vw" /></li>
+        <li><Image src={gathering} alt="Morris smiling at a school community event." widths={[500, 1000]} sizes="(min-width: 64rem) 25vw, 50vw" /></li>
+      </ul>
+    </div>
+  </section>
+
+  {credGroups.length > 0 && (
+    <section class="section g-cream" id="credentials" aria-labelledby="cr-h" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head"><p class="label">Credentials</p><h2 class="h2" id="cr-h">Education and training</h2></div>
+        {credGroups.map((g) => (
+          <div style="margin-bottom:2.5rem">
+            <h3 class="label">{g.k}</h3>
+            <ul class="cred-list">{g.items.map((c) => <li><span class="what">{c.data.what}</span><span class="where">{c.data.where}</span><span class="yr">{c.data.year}</span></li>)}</ul>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <PageNext />
+</Base>

@@ -1,0 +1,25 @@
+---
+/** Foot of each section page: the next part of the site, so a visitor keeps exploring. */
+import { mix } from '../../lib/content';
+const ORDER = [
+  { href: '/work/', title: 'Selected *work*' },
+  { href: '/about/', title: 'My *story*' },
+  { href: '/experience/', title: '*Experience*' },
+  { href: '/leadership/', title: 'How I *lead*' },
+  { href: '/leadership-philosophy/', title: 'Leadership *philosophy*' },
+  { href: '/writing/', title: 'The Lead Learner *Letter*' },
+  { href: '/contact/', title: 'Get in *touch*' },
+];
+const path = Astro.url.pathname;
+const i = ORDER.findIndex((o) => o.href === path);
+const next = ORDER[(i + 1) % ORDER.length];
+---
+<section class="page-next g-navy" aria-label="Keep exploring">
+  <div class="wrap">
+    <a class="next-study" href={next.href}>
+      <p class="label">Next</p>
+      <p class="h2 mix" set:html={mix(next.title) + ' <span class="accent" aria-hidden="true">→</span>'} />
+    </a>
+    <p class="small muted" style="margin:0"><a href="/">Back to the start</a> · <a href="/contact/">Contact</a> · <a href="/resume/">Résumé</a></p>
+  </div>
+</section>
